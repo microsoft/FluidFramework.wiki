@@ -28,7 +28,7 @@ To quickly address the formatting problem, Christian uses the `pr` script:
 
     npm run pr
 
-This script fixes the formatting issue, so Christian commits the result and attempts to push again. This time, the push
+This script fixes the formatting issue, so Christian commits the result and pushes again. This time, the PR validation build 
 is successful.
 
 To help ensure that formatting and linting issues are fixed automatically in the future, Christian configures VSCode to
