@@ -18,7 +18,7 @@ We will establish upstream hooks later on to allow you to pull updates from the 
 
 Please go to the [repo](https://github.com/microsoft/FluidFramework) and click "Fork". Then choose your personal account.
 
-![text](contributing/fork.png)
+![Fork](contributing/fork.png)
 
 Awesome! Now you should be on a page with a URL that looks like "https://github.com/{YOUR-USER-NAME}/FluidFramework". This is your own fork of the most current version of the repo, hot off the presses!
 
@@ -108,7 +108,7 @@ This is only needed the first time you push your branch. Any subsequent pushes o
 
 4. With the branch now available on your remote fork, we can go to the official repo [website](https://github.com/microsoft/FluidFramework) and you should see a prompt requesting you to make a Pull Request
 
-<img src="PR.png">
+![PR](contributing/PR.png)
 
 Go ahead and click "Compare and Pull Request".
 
@@ -116,17 +116,17 @@ This will automatically select the official repository's `master` branch as the 
 
 Alternatively, you can also navigate to [Pull Requests](https://github.com/microsoft/FluidFramework/pulls). Here, click "New Pull Request" and you will see this.
 
-<img src="pre-PR.png">
+![Pre-PR](contributing/pre-PR.png)
 
 Here, you will need to click on "compare across forks" to start seeing the branches on your fork. Select your fork in "Head repository" and your branch in "compare" for the source:
 
-<img src="setup-PR.png">
+![Setup-PR](contributing/setup-PR.png)
 
 5. Now you can simply click "Create Pull Request" to start the review process. Alternatively, you can also create a "Draft Pull Request" if the branch is still a work-in-progress.
 
 ### Legal
 
-You will need to complete a [Contributor License Agreement (CLA)](../CLA.md) to submit changes. This agreement testifies that you are granting us permission to use the submitted change according to the terms of the project's license, and that the work being submitted is under appropriate copyright. Upon submitting a pull request, you will automatically be given instructions on how to sign the CLA.
+You will need to complete a [Contributor License Agreement (CLA)](https://github.com/microsoft/FluidFramework/wiki/CLA) to submit changes. This agreement testifies that you are granting us permission to use the submitted change according to the terms of the project's license, and that the work being submitted is under appropriate copyright. Upon submitting a pull request, you will automatically be given instructions on how to sign the CLA.
 
 ## Building and Running the Repo
 
@@ -144,7 +144,8 @@ npm run build:fast
 This will automatically install all dependency packages, and then build & compile the entire FluidFramework codebase. 
 
 When it has successfully finished, your output will look similar to this
-<img src="first-build.png">
+
+![First Build](contributing/first-build.png)
 
 The first time you run these commands, they will take some time as it is downloading all of the dependencies and setting up symlinks for the local packages to be able to use them. Any subsequent runs should be much faster.
 
