@@ -18,7 +18,7 @@ We will establish upstream hooks later on to allow you to pull updates from the 
 
 Please go to the [repo](https://github.com/microsoft/FluidFramework) and click "Fork". Then choose your personal account.
 
-![text](contributing/fork.PNG)
+![text](contributing/fork.png)
 
 Awesome! Now you should be on a page with a URL that looks like "https://github.com/{YOUR-USER-NAME}/FluidFramework". This is your own fork of the most current version of the repo, hot off the presses!
 
