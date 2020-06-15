@@ -116,11 +116,11 @@ This will automatically select the official repository's `master` branch as the 
 
 Alternatively, you can also navigate to [Pull Requests](https://github.com/microsoft/FluidFramework/pulls). Here, click "New Pull Request" and you will see this.
 
-![Pre-PR](contributing/pre-PR.png)
+![Pre-PR](contributing/pre-PR.PNG)
 
 Here, you will need to click on "compare across forks" to start seeing the branches on your fork. Select your fork in "Head repository" and your branch in "compare" for the source:
 
-![Setup-PR](contributing/setup-PR.png)
+![Setup-PR](contributing/setup-PR.PNG)
 
 5. Now you can simply click "Create Pull Request" to start the review process. Alternatively, you can also create a "Draft Pull Request" if the branch is still a work-in-progress.
 
@@ -145,7 +145,7 @@ This will automatically install all dependency packages, and then build & compil
 
 When it has successfully finished, your output will look similar to this
 
-![First Build](contributing/first-build.png)
+![First Build](contributing/first-build.PNG)
 
 The first time you run these commands, they will take some time as it is downloading all of the dependencies and setting up symlinks for the local packages to be able to use them. Any subsequent runs should be much faster.
 
