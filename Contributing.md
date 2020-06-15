@@ -108,7 +108,7 @@ This is only needed the first time you push your branch. Any subsequent pushes o
 
 4. With the branch now available on your remote fork, we can go to the official repo [website](https://github.com/microsoft/FluidFramework) and you should see a prompt requesting you to make a Pull Request
 
-![PR](contributing/PR.png)
+![PR](contributing/PR.PNG)
 
 Go ahead and click "Compare and Pull Request".
 
