@@ -10,6 +10,7 @@
   * [Repo Basics](https://github.com/microsoft/FluidFramework/wiki/Repo-Basics)
   * [Client Code](https://github.com/microsoft/FluidFramework/wiki/Client)
   * [Server Code](https://github.com/microsoft/FluidFramework/wiki/Server)
+  * [PR Guidelines](https://github.com/microsoft/FluidFramework/wiki/PR-Guidelines)
 * [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
 * [Building Documentation Locally](https://github.com/microsoft/FluidFramework/wiki/Building-documentation-locally)
 * [Coding Guidelines](https://github.com/microsoft/FluidFramework/wiki/Coding-Guidelines)
