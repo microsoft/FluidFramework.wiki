@@ -1,5 +1,3 @@
-## Building and Running Server Code
-
 ### Running a Local Tinylicious Server
 
 1.	Navigate to the `./server/tinylicious` directory and build it.  
