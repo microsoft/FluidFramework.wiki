@@ -8,6 +8,5 @@
 ### Contributing to Fluid Framework
 * [Contributing](https://github.com/microsoft/FluidFramework/wiki/Contributing)
 * [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
-* [Stylistic Code Formatting](https://github.com/microsoft/FluidFramework/wiki/Stylistic-code-formatting)
 
 
