@@ -1,6 +1,6 @@
 ### Requirements
 
-Docker 
+* [Docker](https://www.docker.com/get-started)  
 
 ### Running a Local Tinylicious Server
 
