@@ -1,5 +1,4 @@
-## Building Client Code
-
+## Requirements
 The only pre-requisites for building and running Fluid Framework code from the repo are:
 
 * [Node v12.x](https://nodejs.org/en/download/)
@@ -8,6 +7,8 @@ The only pre-requisites for building and running Fluid Framework code from the r
 Optional:
 
 * [Docker](https://www.docker.com/get-started) (only required for running the `routerlicious` server docker image locally, not needed for just running client component packages)
+
+## Building Client Code
 
 With these dependencies installed, simply navigate to the FluidFramework directory and run the following two commands:
 ```bash
