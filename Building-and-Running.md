@@ -1,4 +1,4 @@
-## Building and Running Client side code
+## Building Client Code
 
 The only pre-requisites for building and running Fluid Framework code from the repo are:
 
