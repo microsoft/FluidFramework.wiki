@@ -130,10 +130,13 @@ You will need to complete a [Contributor License Agreement (CLA)](https://github
 
 ## Building and Running the Repo
 
-The only pre-requisites for running the Fluid Framework code are:
+The only pre-requisites for building and running Fluid Framework code from the repo are:
 
-* [Git LFS](https://git-lfs.github.com/) (included by default with most Git installations)
 * [Node v12.x](https://nodejs.org/en/download/)
+* [Git LFS](https://git-lfs.github.com/) (included by default with most Git installations)
+
+Optional:
+
 * [Docker](https://www.docker.com/get-started) (only required for running the `routerlicious` server docker image locally, not needed for just running client component packages)
 
 With these dependencies installed, simply navigate to the FluidFramework directory and run the following two commands:
