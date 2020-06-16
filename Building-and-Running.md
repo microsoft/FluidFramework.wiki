@@ -1,9 +1,9 @@
-## Building and Running the Repo
+## Building and Running Client side code
 
 The only pre-requisites for building and running Fluid Framework code from the repo are:
 
 * [Node v12.x](https://nodejs.org/en/download/)
-* [Git LFS](https://git-lfs.github.com/) (included by default with most Git installations)
+* [Git LFS](https://git-lfs.github.com/) (included by default with most Git installations, for extra test collateral)
 
 Optional:
 
