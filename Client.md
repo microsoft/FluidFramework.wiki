@@ -55,7 +55,7 @@ To load a new session, simply change the string or remove it all together. You w
 
 You can dynamically edit components while they are running! Simply run the component as described above, using `npm run start` and edit away!
 
-#### Single Package Changes
+#### Single-Package Changes
 
 As long as the changes are local to the component package itself, the script running the component will automatically recompile when you save your changes and refresh with your updates.
 
