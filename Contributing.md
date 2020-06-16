@@ -1,6 +1,6 @@
 # Contributing to the Fluid Framework
 
-If you'd like to contribute to the Fluid Framework open source codebase, first of all, thank you! We'd love to see your ideas and appreciate your contributions, whether they be in the form of bug reports, idea suggestions, code submissions, or just trying out our platform.
+If you'd like to contribute to the Fluid Framework open source codebase, first of all, thank you! We'd love to see your ideas and appreciate your contributions, whether they be in the form of [bug reports, idea suggestions](https://github.com/microsoft/FluidFramework/wiki/Submitting-Issues), [code submissions](https://github.com/microsoft/FluidFramework/wiki/PR-Guidelines), or just [trying out our platform](https://github.com/microsoft/FluidFramework/wiki/Repo-Basics).
 
 We have tried to make it as easy as possible to set up your local clone of the Fluid Framework so that you can hit the ground running. Let's get started!
 

@@ -6,7 +6,7 @@ You will need to complete a [Contributor License Agreement (CLA)](https://github
 
 ### Guidelines
 
-The following are some general practices to follow when submitting PRs (Pull Requests) to the Fluid Framework repo. The PRs should:
+The following are some general practices to follow when submitting PRs (Pull Requests) to the Fluid Framework repo to contribute changes. The PRs should:
 
 1. Have a title and description that explains what the code does
 2. Refers to the issue number the change relates to if there is one 
