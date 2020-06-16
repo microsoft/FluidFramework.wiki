@@ -8,6 +8,7 @@
 ### Contributing to Fluid Framework
 * [Contributing](https://github.com/microsoft/FluidFramework/wiki/Contributing)
   * [Repo Basics](https://github.com/microsoft/FluidFramework/wiki/Repo-Basics)
+  * [Building and Running](https://github.com/microsoft/FluidFramework/wiki/Building-and-Running)
 * [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
 
 
