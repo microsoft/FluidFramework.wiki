@@ -39,7 +39,7 @@ This will download and build the image that is deployed, and run it locally.
 
 1. Go to Docker settings and allocate at least 4 cores and 4GB Memory.
 
-![Docker Setup](contributing/docker.PNG)
+![Docker Setup](contributing/docker.png)
 
 2. Navigate to the repo root. And run `npm start`  (No need to build)
 
