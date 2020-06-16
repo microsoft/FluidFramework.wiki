@@ -119,7 +119,7 @@ This will download and build the image that is deployed, and run it locally.
 
 ### Using a Local Routerlicious Server For Testing
 
-1. Navigate to the getkeys directory from the repo root and run the following commands which will ask you to authenticate
+1. Navigate to the `getkeys` directory from the repo root and run the following commands which will ask you to authenticate
 ###### (Only needs to be done once, can be skipped in the future) 
 ```bash
 cd tools/getkeys
@@ -138,7 +138,7 @@ npm run start:docker
 
 ### Using a Deployed Routerlicious Server For Testing
 
-1. Navigate to the getkeys directory from the repo root and run the following commands which will ask you to authenticate
+1. Navigate to the `getkeys` directory from the repo root and run the following commands which will ask you to authenticate
 ###### (Only needs to be done once, can be skipped in the future) 
 ```bash
 cd tools/getkeys
