@@ -1,5 +1,5 @@
-Welcome to the FluidFramework wiki!  We're glad you're here!
+Welcome to the Fluid Framework wiki! We're glad you're here! 
 
-Here you'll find all kinds of details info about working in this repo as a contributor, such as how the build script works, best practices for PRs, and how the code is structured.
+These pages are primarily intended for those who wish to contribute to the Fluid Framework project by submitting bug reports, suggesting new features, commenting on new ideas, or [contributing to the Fluid Framework codebase](https://github.com/microsoft/FluidFramework/wiki/Contributing).
 
-To get started, please take a look at our step-by-step [guide](https://github.com/microsoft/FluidFramework/wiki/Contributing) to start contributing!
+If you are after documentation on how to use Fluid Framework itself or how to building applications on it, please refer to [https://aka.ms/fluid ](https://aka.ms/fluid).
