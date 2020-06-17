@@ -19,6 +19,5 @@
 * [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
 * [Building Documentation Locally](https://github.com/microsoft/FluidFramework/wiki/Building-documentation-locally)
 * [Coding Guidelines](https://github.com/microsoft/FluidFramework/wiki/Coding-Guidelines)
-* [Stylistic Code Formatting](https://github.com/microsoft/FluidFramework/wiki/Stylistic-code-formatting)
 
 
