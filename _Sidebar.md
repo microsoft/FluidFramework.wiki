@@ -15,7 +15,6 @@
   * [Testing](https://github.com/microsoft/FluidFramework/wiki/Testing)
   * [Debugging](https://github.com/microsoft/FluidFramework/wiki/Debugging)
 * [Submitting Bugs and Suggestions](https://github.com/microsoft/FluidFramework/wiki/Submitting-Bugs-and-Suggestions)
-* [Design Goals](https://github.com/microsoft/FluidFramework/wiki/Design-Goals)
 * [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
 * [Building Documentation Locally](https://github.com/microsoft/FluidFramework/wiki/Building-documentation-locally)
 * [Coding Guidelines](https://github.com/microsoft/FluidFramework/wiki/Coding-Guidelines)
