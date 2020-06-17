@@ -89,4 +89,4 @@ As mentioned above, it is a good idea to track the follow-up work to remove this
 #### Update the Docs
 
 During the initial change, it is important to make sure the API changes are indicated somewhere in the docs.
-After making the follow-up change to remove the backwards compatible code, it should be documented in the BREAKING.md file so that it is clear that it will break.
+After making the follow-up change to remove the backwards compatible code, it should be documented in the `BREAKING.md` file so that it is clear that it will break.
