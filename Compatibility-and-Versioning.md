@@ -76,7 +76,7 @@ Add comments to indicate important changes in APIs, for example if an API is dep
 In addition to isolating backwards compatible code, adding comments can also help identify all places to change when revisiting in the future.  Using a consistent comment format can make it easier to identify these places in the future.
 ```typescript
 /**
-** back-compat: 0.11 clientType
+** back-compat: 0.19.2 client
 ** TODO #{GitHub issue number}
 */
 ```
