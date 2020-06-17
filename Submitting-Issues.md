@@ -14,7 +14,7 @@ To create a new issue,
 
 1. Open the [New Issue](https://github.com/microsoft/FluidFramework/issues/new/choose) page and pick the type of issue you are going to be creating.
 
-![New Issue](contributing/issue.png)
+![New Issue](contributing/issue.PNG)
 
 * Bug report - For reporting a defect in the Fluid Framework codebase. Use this to report an issue that is causing the code to 
     * throw an unhandled error
@@ -28,7 +28,7 @@ To create a new issue,
 
 2. Once you select a format, you will see that it wil open up a new draft issue that is pre-filled using a template based on the type of issue that you have picked. For example, on creating a bug report, we see
 
-![New Issue Template](contributing/new-issue-temp.png)
+![New Issue Template](contributing/new-issue-temp.PNG)
 
 * Description - In the main description text box under "Write", you will see that there is already some text to set up the scaffolding for a full bug report. This would include a description of the bug itself, repro steps, logs, etc. Similarly, each issue type has a template that will guide you on properly filling in that respective issue.
 
