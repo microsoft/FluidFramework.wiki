@@ -55,8 +55,10 @@ Alternatively, you can also use the VS code UI to run Jest tests. These steps wi
 1. Make sure you have installed all of your packages and fully built the codebase using the steps [here](https://github.com/microsoft/FluidFramework/wiki/Client)
 
 2. Navigate to the test file that you want to run on VS Code. Make sure that you double click the file tab after it is open to make sure that it is pinned.
+
 It should look like this:
 ![Test](contributing/test.PNG)
+
 Not like this:
 ![Italic Test](contributing/test-italic.PNG)
 
