@@ -5,7 +5,7 @@ This page describes the general guiding principles using which the Fluid Framewo
 ## Goals
 
 1. Create modular, reusable pieces of client component code that update in a synced, real-time manner
-2. Be platform agnostic. Fluid Frameworks should work with any data storage provider, rendering environment, and platform.
+2. Be platform agnostic. Fluid Frameworks should work with any data storage provider, rendering framework, and platform.
 3. Have an extremely lightweight, easy-to-deploy backend server to relay messages amongst clients
 4. Handle all ordering logic for real-time functionality on individual clients, not the server
 5. Abstract complex real-time logic from client view code using generic, multi-purpose DDS'
