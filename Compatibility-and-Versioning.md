@@ -4,7 +4,7 @@ This article is intended to guide you on best practices for making changes that 
 
 ## Version Definitions
 
-Within the Fluid Framework, there are a few different package releases for different sections of the codebase. They are defined as follows, along with the definitions file that define the version interface:
+Within the Fluid Framework, there are a few different package releases for different sections of the codebase. They are defined as follows, along with their respective definitions file that define the version interface:
 
 - Server (protocol-definitions)
 	- This is the structure of data over the network: ops, quorum, summary, etc.
