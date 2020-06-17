@@ -1,6 +1,6 @@
 ## Introduction
 
-This page describes the general guiding principles using which the Fluid Framework was developed. Its purpose is to provide some background to why certain design decisions were made, and describe the general thinking behind why certain aspects of the codebase were developed. It is by no means definitive or exhaustive, as there are many different areas of the code, from client components, distributed data structures (DDS), hosts & loaders, back-end servers, etc., that each require their own nuances. These are, however, good general guidelines to have in mind and consider while introducing any changes.
+This page describes the general design goals of the Fluid Framework. Its purpose is to provide some background to why certain design decisions were made, and describe the general thinking behind why certain aspects of the codebase were developed. It is by no means definitive or exhaustive, as there are many different areas of the code, from client components, distributed data structures (DDS), hosts & loaders, back-end servers, etc., that each require their own nuances. These are, however, good general guidelines to have in mind and consider while introducing any changes.
 
 ## Goals
 
