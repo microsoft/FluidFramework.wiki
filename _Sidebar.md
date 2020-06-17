@@ -12,6 +12,7 @@
   * [Client Code](https://github.com/microsoft/FluidFramework/wiki/Client)
   * [Server Code](https://github.com/microsoft/FluidFramework/wiki/Server)
   * [PR Guidelines](https://github.com/microsoft/FluidFramework/wiki/PR-Guidelines)
+  * [Compatibility & Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning)
 * [Submitting Bugs and Suggestions](https://github.com/microsoft/FluidFramework/wiki/Submitting-Bugs-and-Suggestions)
 * [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
 * [Building Documentation Locally](https://github.com/microsoft/FluidFramework/wiki/Building-documentation-locally)

@@ -31,7 +31,7 @@ If applicable, please include the following with each issue:
 * Errors in the Dev Tools Console (Help | Toggle Developer Tools)
 * Version of Fluid Framework 
 
-### How to Log Issues
+## How to Log Issues
 
 Prior to logging issues of any type, please search the GitHub issues list to see if it already exists or not. If so, please add information in the form of comments to the existing issue instead of creating a new one.
 
