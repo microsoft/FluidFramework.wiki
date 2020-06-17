@@ -6,6 +6,7 @@
 * [User Documentation](https://aka.ms/fluid)
 
 ### Contributing 
+* [Design Goals](https://github.com/microsoft/FluidFramework/wiki/Design-Goals)
 * [Contributing to the Repo](https://github.com/microsoft/FluidFramework/wiki/Contributing)
   * [Repo Basics](https://github.com/microsoft/FluidFramework/wiki/Repo-Basics)
   * [Client Code](https://github.com/microsoft/FluidFramework/wiki/Client)
