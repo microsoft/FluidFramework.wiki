@@ -11,8 +11,6 @@ npm i
 npm run build
 ```
 
-NOTE: You will get some errors on install from `kafka-node` if you don't have Python, Visual Studio, and Desktop Development with C++ Workload installed – these are safe to ignore, since they are from an optional dependency ([more info](https://www.npmjs.com/package/kafka-node#what-are-these-node-gyp-and-snappy-errors)).
-
 2. If the build succeeds, start the `tinylicious` server
 
 ```bash
