@@ -4,17 +4,17 @@ This article is intended to guide you on best practices for making changes that 
 
 ## Version Definitions
 
-Within the Fluid Framework, there are a few different package releases for different sections of the codebase. They are defined as follows:
+Within the Fluid Framework, there are a few different package releases for different sections of the codebase. They are defined as follows, along with the definitions file that define the version interface:
 
 - Server (protocol-definitions)
-	○ This is the structure of data over the network: ops, quorum, summary, etc.
-	○ Consumed by server, loader, drivers, runtime, etc.
+	- This is the structure of data over the network: ops, quorum, summary, etc.
+	- Consumed by server, loader, drivers, runtime, etc.
 - Driver (driver-definitions)
-	○ This is the driver API to be consumed by the loader and runtime
+	- This is the driver API to be consumed by the loader and runtime
 - Loader (container-definitions)
-	○ This is the container and loader API to be consumed by the runtime
+	- This is the container and loader API to be consumed by the runtime
 - Client Runtime (runtime-definitions)
-	○ This is the runtime API to be consumed by the components
+	- This is the runtime API to be consumed by the components
 
 The server version is decided by the server, so we want to change protocol-definitions as infrequently as possible.
 
