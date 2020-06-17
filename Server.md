@@ -49,37 +49,21 @@ This will download and build the image that is deployed, and run it locally.
 
 ## Using a Local Routerlicious Server For Testing
 
-1. Navigate to the getkeys directory from the repo root and run the following commands which will ask you to authenticate
-###### (Only needs to be done once, can be skipped in the future) 
-```bash
-cd tools/getkeys
-npm i
-npm start
-```
+1. Start the docker `routerlicious` server (see instructions above)
 
-2. After you authenticate, start the docker `routerlicious` server (see instructions above)
-
-3. Navigate to the component directory (i.e. `Clicker`) from the root and run the following
+2. Navigate to the component directory (i.e. `Clicker`) from the root and run the following
 ```bash
 cd components/examples/clicker 
 npm run start:docker
 ```
-4. Navigate to http://localhost:8080 and the component should be running against the local Docker `routerlicious` server
+3. Navigate to http://localhost:8080 and the component should be running against the local Docker `routerlicious` server
 
 ## Using a Deployed Routerlicious Server For Testing
 
-1. Navigate to the getkeys directory from the repo root and run the following commands which will ask you to authenticate
-###### (Only needs to be done once, can be skipped in the future) 
-```bash
-cd tools/getkeys
-npm i
-npm start
-```
-
-2. Navigate to the component directory (i.e. `Clicker`) from the root and run the following
+1. Navigate to the component directory (i.e. `Clicker`) from the root and run the following
 ```bash
 cd components/examples/clicker 
 npm run start:r11s
 ```
 
-3. Navigate to http://localhost:8080 and the component should be running against the deployed `routerlicious` server
+2. Navigate to http://localhost:8080 and the component should be running against the deployed `routerlicious` server
