@@ -4,6 +4,7 @@
 * [Home](https://github.com/microsoft/FluidFramework/wiki)
 * [Roadmap](https://github.com/microsoft/FluidFramework/wiki/Roadmap)
 * [User Documentation](https://aka.ms/fluid)
+* [FAQ](https://github.com/microsoft/FluidFramework/wiki/FAQ)
 
 ### Contributing 
 * [Submitting Bugs and Suggestions](https://github.com/microsoft/FluidFramework/wiki/Submitting-Bugs-and-Suggestions)
