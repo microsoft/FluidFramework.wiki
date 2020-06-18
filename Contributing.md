@@ -10,3 +10,4 @@ We have tried to make it as easy as possible to set up your local clone of the F
   * [PR Guidelines](https://github.com/microsoft/FluidFramework/wiki/PR-Guidelines)
   * [Compatibility & Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning)
   * [Testing](https://github.com/microsoft/FluidFramework/wiki/Testing)
+  * [Debugging](https://github.com/microsoft/FluidFramework/wiki/Debugging)
