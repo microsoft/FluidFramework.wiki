@@ -2,13 +2,15 @@ We have tried to make it as easy as possible to set up your local clone of the F
 
 ## Where is the Repo?
 
-The official Fluid Framework code repository resides on [GitHub](https://github.com/microsoft/fluidframework). In the next few steps, we will look at how to create our own fork of the official repository and set up a local git clone.
+The official Fluid Framework code repository is on [GitHub](https://github.com/microsoft/fluidframework).
 
-If you are not familiar with git or GitHub, please take a look at this [introduction](https://guides.github.com/introduction/git-handbook/) to familiarize yourself with fundamental git concepts such as cloning, branching, forking etc.
+If you are not familiar with git or GitHub, please take a look at this [introduction](https://guides.github.com/introduction/git-handbook/) to familiarize yourself with fundamental git concepts such as cloning, branching, forking, etc.
+
+In the next few steps, we will look at how to create a fork of the official repository and set up a local git clone.
 
 ## Forking the Repo
 
-We are now going to create your own personal fork of the entire repo. This will give you a sandbox environment to add and remove any changes as you wish. You will have full freedom to do whatever you want on this fork.
+We are now going to create a fork of the Fluid Framework repository. This will be your fork, or copy, of the Fluid Framework and you will have the complete permissions to modify the repository on your fork. If you're interested in opening PR's for the Fluid Framework, we suggest that you make the changes in your fork.
 
 We will establish upstream hooks later on to allow you to pull updates from the official repo, and submit pull requests to add changes to the official repo.
 
@@ -16,7 +18,7 @@ Please go to the [repo](https://github.com/microsoft/FluidFramework) and click "
 
 ![Fork](contributing/fork.png)
 
-Awesome! Now you should be on a page with a URL that looks like "https://github.com/{YOUR-USER-NAME}/FluidFramework". This is your own fork of the most current version of the repo, hot off the presses!
+Awesome! Now you should be on a page with a URL that looks like "https://github.com/{YOUR-USER-NAME}/FluidFramework". This is your own fork of the most current version of the repo, hot off the press!
 
 Let's get it onto your local machine now!
 
@@ -28,23 +30,23 @@ The remote you fork from is most often referred to as `upstream`, and we will us
 
 <br/>
 
-1. With our own fork available now, we can clone it using the command line tool of your choice
+1. With your own fork available now, you can clone it using the command line tool of your choice
 
 ```bash
 git clone https://github.com/{YOUR-USER-NAME}/FluidFramework.git
 ```
-2. Now, we will add the `upstream` remote to the official version of the repo.
+2. Now, you can add the `upstream` remote to the official version of the repo.
 
 ```bash
 git remote add upstream https://github.com/microsoft/FluidFramework
 ```
-3. With that added, we will fetch any new updates from the official repo.
+1. With that added, fetch new updates from the official repo
 
 ```bash
 git fetch upstream
 ```
 
-4. Now, we want our fork's `master` branch to track the official repo's `master` so that we always get the latest code there when we pull
+1. Next, set your fork's `master` branch to track the official repo's `master` so that your fork's master branch is up to date with FluidFramework/master when you pull.
 
 ```bash
 git branch master --set-upstream-to upstream/master
@@ -66,7 +68,7 @@ git remote set-url --push upstream no_push
 
 <br/>
 
-And now, we should have our personal repo all set up! We can quickly run
+And now, you should have your repo all set up! We can quickly run
 ```bash
 git remote -v
 ```
@@ -83,7 +85,7 @@ origin  https://github.com/{YOUR-USER-NAME}/FluidFramework.git (push)
 
 With your local version of the code now setup, let's walk through how to start making changes.
 
-1. Get the latest changes from the official repo using our `upstream` remote
+1. Get the latest commits from the official repo using our `upstream` remote
 ```bash
 git checkout master
 git pull
@@ -94,7 +96,7 @@ git pull
 git checkout -b {YOUR-LOCAL-BRANCH}
 ```
 
-3. At this point, you can add any changes using the normal `git add` and `git commit` commands.
+1. At this point, you can add any changes using the `git add` and `git commit` commands.
 
 When you are ready to push to your fork, use the following
 ```bash
