@@ -34,7 +34,7 @@ If you are more interested in monitoring network traffic to see what is happenin
 1. Install [Fiddler](http://fiddler2.com)
 2. On the right panel select `Filters`
 
-![Fiddler](./contributing/fiddler.PNG)
+![Fiddler](./contributing/fiddler.png)
 
 3. Select `Use Filters`
 4. Select `Show only the following Hosts` from the second dropdown
