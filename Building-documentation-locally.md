@@ -2,6 +2,8 @@
 
 ## Generating API documentation
 
+_Note: you only need to do this if you want to preview the API documentation (that is, everything in the API section of the docs). Otherwise skip this and go straight to [Building documentation site with VuePress](#building-documentation-site-with-vuepress), which will be much faster without the API docs._
+
 To build the API documentation, do the following from the root of the repository:
 
 ```bash
@@ -18,7 +20,7 @@ run from the root.
 
 ## Building documentation site with VuePress
 
-To build the docs themselves, you'll need to switch to the `docs/` folder, install the dependencies, and then build the
+To build the documentation site, you'll need to switch to the `docs/` folder, install the dependencies, and then build the
 site.
 
 ```bash
