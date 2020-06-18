@@ -51,7 +51,7 @@ To create a new issue,
 * **Report a security vulnerability** - For reporting any security leaks. These should not be logged on GitHub and will redirect you [here](https://github.com/microsoft/FluidFramework/security/policy)
 * **Question** - To ask and answer questions on [StackOverflow](https://stackoverflow.com/questions/tagged/fluidframework) related to FluidFrameworks
 
-1. Once you select a format, you will see a new issue draft that is pre-filled using a template for the type of issue that you picked. For example, on creating a bug report, we see
+2. Once you select a format, you will see a new issue draft that is pre-filled using a template for the type of issue that you picked. For example, on creating a bug report, we see
 
 ![New Issue Template](contributing/new-issue-temp.PNG)
 
@@ -67,7 +67,7 @@ To create a new issue,
 
 * **Linked pull requests** - Any code submissions that affect or close this issue should be referenced here.
 
-2. Click on submit new issue once all needed fields have been filled out to post it and add it to the [Issues](https://github.com/microsoft/FluidFramework/issues) list to be picked up by a developer.
+3. Click on submit new issue once all needed fields have been filled out to post it and add it to the [Issues](https://github.com/microsoft/FluidFramework/issues) list to be picked up by a developer.
 
 ## Contributing Fixes
 If you are interested in fixing issues and contributing directly to the code base, please see the document [Contributing to Fluid Framework](https://github.com/microsoft/FluidFramework/wiki/Contributing).
