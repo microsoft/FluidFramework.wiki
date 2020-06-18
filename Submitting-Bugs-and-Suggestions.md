@@ -67,7 +67,7 @@ To create a new issue,
 
 * **Linked pull requests** - Any code submissions that affect or close this issue should be referenced here.
 
-1. Click on submit new issue once all needed fields have been filled out to post it and add it to the [Issues](https://github.com/microsoft/FluidFramework/issues) list to be picked up by a developer.
+2. Click on submit new issue once all needed fields have been filled out to post it and add it to the [Issues](https://github.com/microsoft/FluidFramework/issues) list to be picked up by a developer.
 
 ## Contributing Fixes
 If you are interested in fixing issues and contributing directly to the code base, please see the document [Contributing to Fluid Framework](https://github.com/microsoft/FluidFramework/wiki/Contributing).
