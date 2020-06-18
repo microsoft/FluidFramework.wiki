@@ -13,7 +13,7 @@ This section is for dedicating client component code packages. We will be using 
 
 3. From here, you can navigate through your visual HTML elements in `Elements` and all of your source code in `Sources`.
 
-4. To set up breakpoints in your code, navigate to `Sources` and press `Ctrl+P` or `Cmd+P` to open the search bar. Here, just type in name of the file you want to debug. Let's do clicker/index.tsx.
+4. To set up breakpoints in your code, navigate to `Sources` and press `Ctrl+P` or `Cmd+P` to open the search bar. Here, just type in name of the file you want to debug. Let's do `clicker/index.tsx`.
 ![Debug Search](./contributing/debug-search.PNG)
 We can see that the search tool is really exhaustive and does most of the file path completion for us as we type. Just be careful to pick your `.tsx` & `.ts` files, and not the `.js` compiled versions, as the line-numbers and syntax on the `.js` files will not match your source code.
 
