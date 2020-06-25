@@ -21,6 +21,8 @@ npm run policy-check
 
 Some failures can be auto-resolved by running `npm run policy-check -- -r`
 
+_Beware that some behaviors (e.g. file path case sensitivities) differ between OS's, so running locally on Windows may yield different results than the Linux CI machines._
+
 ## CI Pipeline for master/release branch Validation
 
 Once a change is merged into `master` or a `release` branch, the CI loop kicks off several builds and other checks, similar to the PR checks.  Microsoft employees can view these runs [here](https://offnet.visualstudio.com/officenet/_build).  To monitor the official build for a particular commit, just look for the pipeline runs labeled something like "Individual CI for master" with the commit message also listed.
