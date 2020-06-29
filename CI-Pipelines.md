@@ -1,9 +1,10 @@
-_For now, we use a private instance of Azure Dev Ops to run our Continuous Integration pipelines, accessible only to Microsoft employees.  Some details of the CI loop will not be visible to contributors outside the company, until we migrate to a publicly accessible instance._
+_For now, we use a private instance of Azure Dev Ops to run our Continuous Integration pipelines, accessible only to Microsoft employees.  Some details of the CI loop will not be visible to contributors outside the company until we migrate to a publicly accessible instance._
 
 ## CI Pipeline for PR Validation
 
 With every commit pushed to an open PR branch, the following CI checks are queued:
-- `licence/cla` - Ensure you have signed Microsoft's Contributor License Agreement
+
+- `license/cla` - Ensure you have signed Microsoft's Contributor License Agreement
 - `repo-policy-check` - Ensure certain policies around file metadata, naming sorting, etc are adhered to
 - Various `Build - ...` checks - Depending on which directories are touched, the corresponding build/test tasks will be run
 
@@ -12,6 +13,7 @@ If a check failed, click the "details" link for the checks. This will take you t
 ### Repo Policy Check
 
 If `repo-policy-check` fails, you can run it locally like this:
+
 ```
 cd tools/build-tools
 npm i
