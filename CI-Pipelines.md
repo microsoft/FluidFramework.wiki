@@ -15,9 +15,6 @@ If a check failed, click the "details" link for the checks. This will take you t
 If `repo-policy-check` fails, you can run it locally like this:
 
 ```
-cd tools/build-tools
-npm i
-npm build
 npm run policy-check
 ```
 
