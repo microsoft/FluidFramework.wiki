@@ -60,7 +60,7 @@ You can also optionally set a different branch to track the official repo, if yo
 git pull
 ```
 
-6. Optional - Prevent yourself from ever pushing a branch to `upstream` by setting the `upstream` remote to an invalid URL. All developer branches should instead be merged into the official repo using the Pull Request process.
+6. Optional for those with write access to the main repo - Prevent yourself from ever pushing a branch to `upstream` by setting the `upstream` remote to an invalid URL. All developer branches should instead be merged into the official repo using the Pull Request process.
 
 ```bash
 git remote set-url --push upstream no_push
@@ -100,7 +100,7 @@ git checkout -b {YOUR-LOCAL-BRANCH}
 
 When you are ready to push to your fork, use the following
 ```bash
-git push --set-upstream origin {YOUR-LOCAL-BRANCH}
+git push origin head -u
 ```
 This is only needed the first time you push your branch. Any subsequent pushes only need a `git push`
 
