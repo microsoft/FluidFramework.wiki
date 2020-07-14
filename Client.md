@@ -13,7 +13,7 @@ Optional:
 
 ## Authenticating to the package feed (internal only)
 Until the packages are published publicly, you'll need to authenticate to pull them from the private feed.  Otherwise you'll get 401 errors when trying to install below.
-1. Navigate to the [package feed page](https://offnet.visualstudio.com/officenet/_packaging?_a=connect&feed=prague).
+1. Navigate to the [package feed page](https://offnet.visualstudio.com/officenet/_packaging?_a=connect&feed=fluid).
 2. Click "NPM".
 3. Click "Get the tools" and run the command there.
 4. Back on the "NPM" page, run the vsts-npm-auth command there.  You do not need to modify the project's .npmrc file.
