@@ -11,6 +11,14 @@ Optional:
 
 * [Docker](https://www.docker.com/get-started) (only required for running the `routerlicious` server docker image locally, not needed for just running client component packages)
 
+## Authenticating to the package feed (internal only)
+Until the packages are published publicly, you'll need to authenticate to pull them from the private feed.  Otherwise you'll get 401 errors when trying to install below.
+1. Navigate to the [package feed page](https://offnet.visualstudio.com/officenet/_packaging?_a=connect&feed=prague).
+2. Click "NPM".
+3. Click "Get the tools" and run the command there.
+4. Back on the "NPM" page, run the vsts-npm-auth command there.  You do not need to modify the project's .npmrc file.
+
+
 ## Building Client Code
 
 With these dependencies installed, simply navigate to the FluidFramework directory and run the following two commands:
