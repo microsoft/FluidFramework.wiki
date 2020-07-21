@@ -80,7 +80,7 @@ This will download and build the image that is deployed, and run it locally.
 
 ![Docker Setup](contributing/docker.png)
 
-2. Navigate to the repo root. And run `npm start`  (No need to build)
+2. Navigate to the repo root. And run `npm run start:docker`  (No need to build)
 
 3. If this succeeds, you can open your browser (preferably Chrome or new Microsoft Edge for ease of debugging) and navigate to http://localhost:3000 and test a component against it
 
