@@ -9,7 +9,7 @@ To build the API documentation, do the following from the root of the repository
 ```bash
 npm install
 npm run build:fast -- --symlink:full --install --all
-npm run build:fast -- -s build -s build:docs --nolint
+npm run build:fast -- -s build -s build:docs --nolint --all
 npm run build:gendocs
 ```
 
@@ -21,7 +21,7 @@ run from the root.
 
 ## Building documentation site with VuePress
 
-To build the documentation site, you'll need to switch to the `docs/` folder, install the dependencies, and then build the
+To build the documentation site, you'll need to switch to the `docs/` folder, install the dependencies, and then build a preview of the
 site.
 
 ```bash
@@ -31,3 +31,6 @@ npm start
 ```
 
 `npm start` will serve the local documentation from <http://localhost:8080/>.
+
+To do a full local build, run `npm run build` from the `/docs` folder.
+
