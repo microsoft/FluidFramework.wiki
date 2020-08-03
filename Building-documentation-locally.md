@@ -8,7 +8,7 @@ To build the API documentation, do the following from the root of the repository
 
 ```bash
 npm install
-npm run build:fast -- --symlink --install
+npm run build:fast -- --symlink:full --install --all
 npm run build:fast -- -s build -s build:docs --nolint
 npm run build:gendocs
 ```
