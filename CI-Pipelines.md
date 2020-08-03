@@ -12,15 +12,19 @@ If a check failed, click the "details" link for the checks. This will take you t
 
 ### Repo Policy Check
 
-If `repo-policy-check` fails, you can run it locally like this:
+If `repo-policy-check` fails, you can run it locally like this (from the repo root):
 
 ```
 npm run policy-check
 ```
 
-Some failures can be auto-resolved by running `npm run policy-check -- -r`
+Some failures can be auto-resolved by running `npm run policy-check:fix`
 
 _Beware that some behaviors (e.g. file path case sensitivities) differ between OS's, so running locally on Windows may yield different results than the Linux CI machines._
+
+### license/cla flakiness
+
+If the `license/cla` check hangs (takes more than about 1 minute), try closing/reopening your PR.
 
 ## CI Pipeline for master/release branch Validation
 
