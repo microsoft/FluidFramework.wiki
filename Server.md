@@ -1,6 +1,19 @@
+## Development Servers
+
+There are two implementations of the Fluid Service we use for development, and they are closely related: Routerlicious (aka r11s) is the official reference implementation which can be deployed via Docker, and Tinylicious is a compact incarnation of the same code for running locally, only handling requests from the local machine.
+
 ## Requirements
 
+The only pre-requisites for building and running Tinylicious is:
+
+* [Node v12.x](https://nodejs.org/en/download/)
+  * We recommend using nvm (for [Windows](https://github.com/coreybutler/nvm-windows) or
+
+In order to install, build and run Routerlicious locally, you additionally need:
+* Python etc, following [these instructions](https://github.com/nodejs/node-gyp#installation)
 * [Docker Desktop](https://www.docker.com/get-started)
+
+Tinylicious should work "out of the box" with only Node.
 
 ## Using a Local Tinylicious Server
 
