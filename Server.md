@@ -1,6 +1,6 @@
 ## Requirements
 
-* [Docker](https://www.docker.com/get-started)
+* [Docker Desktop](https://www.docker.com/get-started)
 
 ## Using a Local Tinylicious Server
 
