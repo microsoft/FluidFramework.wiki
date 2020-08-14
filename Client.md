@@ -9,7 +9,7 @@ versions of Node.js side-by-side.
 
 Optional:
 
-* [Docker](https://www.docker.com/get-started) (only required for running the `routerlicious` server docker image locally, not needed for just running client component packages)
+* [Docker](https://www.docker.com/get-started) (only required for running the `routerlicious` server docker image locally, not needed for just running client Fluid object packages)
 
 ## Authenticating to the package feed (internal only)
 Until the packages are published publicly, you'll need to authenticate to pull them from the private feed.  Otherwise you'll get 401 errors when trying to install below.
@@ -40,19 +40,19 @@ The first time you run these commands, they will take some time as it is downloa
 
 ## Running Client Code
 
-### Running a Specific Component
+### Running a Specific Fluid Object Example
 
-1. Navigate to the specific component directory from the repo root, i.e. for `Clicker` this is
+1. Navigate to the specific Fluid object example directory from the repo root, i.e. for `Clicker` this is
 ```bash
-cd ./components/examples/clicker
+cd ./examples/data-objects/clicker
 ```
-2. Start the component
+2. Start the Fluid object
 ```bash
 npm run start
 ```
 3. Open you browser and navigate to the http://localhost:8080 to see two renders of `Clicker` side-by-side. The two represent two different clients rendering `Clicker` using a local in-memory server. 
 
-You can think of the user on the left as User A and the right as User B. When one user clicks, the clicker increments for both users since it is a synced Fluid component. This allows you to quickly test cross-client behavior locally without needing a second device.
+You can think of the user on the left as User A and the right as User B. When one user clicks, the clicker increments for both users since it is a synced Fluid object. This allows you to quickly test cross-client behavior locally without needing a second device.
 
 You will also have noticed that something got added to the URL and it looks similar to "http://localhost:8080/second-hand-shop". The bit after "http://localhost:8080/" is a random string used to represent different sessions.
 
@@ -60,21 +60,21 @@ That's why, if you refresh the page using the same URL, you will see that the `C
 
 To load a new session, simply change the string or remove it all together. You will see that on the new page, `Clicker` once again starts from 0.
 
-4. To open another component simultaneously, just navigate to its directory in a separate terminal window and run `npm run start` again. It will now load the second component in http://localhost:8081 since 8080 is already in use.
+4. To open another Fluid object simultaneously, just navigate to its directory in a separate terminal window and run `npm run start` again. It will now load the second Fluid object in http://localhost:8081 since 8080 is already in use.
 
-### Editing Components
+### Editing Fluid Objects
 
-You can dynamically edit components while they are running! Simply run the component as described above, using `npm run start` and edit away!
+You can dynamically edit Fluid objects while they are running! Simply run the object as described above, using `npm run start` and edit away!
 
 #### Single-Package Changes
 
-As long as the changes are local to the component package itself, the script running the component will automatically recompile when you save your changes and refresh with your updates.
+As long as the changes are local to the Fluid object package itself, the script running the object will automatically recompile when you save your changes and refresh with your updates.
 
 It's usually a good idea to update the string at the end of your "http://localhost:8080/" URL after this as the older session storage may be corrupted from your older code. Starting a new session by changing the string will give you a clean environment.
 
 #### Cross-Package Changes
 
-If you are editing code across multiple packages, you will need to run `npm run build:fast` again to have your component pick these changes up. 
+If you are editing code across multiple packages, you will need to run `npm run build:fast` again to have your Fluid object pick these changes up. 
 
 `Clicker`, for example, has dependencies on the `@fluidframework/aqueduct` package. If we modified code in `aqueduct` and we needed `Clicker` to pick these up, simply re-run `npm run build:fast` from the repo root.
 
