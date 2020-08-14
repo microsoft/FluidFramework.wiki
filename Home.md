@@ -6,6 +6,5 @@ These pages are primarily intended for those who wish to contribute to the Fluid
 * [contributing to the Fluid Framework codebase](https://github.com/microsoft/FluidFramework/wiki/Contributing)
 
 <br>
-If you are looking for documentation on the Fluid Framework or are interested in getting started with the Fluid Framework, please refer to:
-
+If you are interested in developing with the Fluid Framework, please refer to:
  [FluidFramework.com](https://fluidframework.com) 
