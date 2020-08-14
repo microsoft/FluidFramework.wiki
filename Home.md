@@ -8,4 +8,4 @@ These pages are primarily intended for those who wish to contribute to the Fluid
 <br>
 If you are interested in developing with the Fluid Framework, please refer to:
  
-[FluidFramework.com](https://fluidframework.com) 
+[user documentation](https://fluidframework.z19.web.core.windows.net/versions/latest/) 
