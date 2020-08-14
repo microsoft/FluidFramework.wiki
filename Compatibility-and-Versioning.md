@@ -14,7 +14,7 @@ Within the Fluid Framework, there are a few different package releases for diffe
 - Loader (container-definitions)
 	- This is the container and loader API to be consumed by the runtime
 - Client Runtime (runtime-definitions)
-	- This is the runtime API to be consumed by the components
+	- This is the runtime API to be consumed by the Fluid objects
 
 The server version is decided by the server, so we want to change protocol-definitions as infrequently as possible.
 
@@ -51,8 +51,8 @@ Changes to interfaces that represent data shared between runtime and loader: cod
 
 ### Runtime Definitions
 
-Any changes to the `@fluidframeworks/runtime-definitions` package should be made backwards compatible with external code (i.e. component code).
-- Changes to interfaces that are implemented by the runtime objects: the implementations should satisfy the previous versions interface as well.  The helps new runtime work with old component code.
+Any changes to the `@fluidframeworks/runtime-definitions` package should be made backwards compatible with external code (i.e. Fluid object code).
+- Changes to interfaces that are implemented by the runtime objects: the implementations should satisfy the previous versions interface as well.  The helps new runtime work with old Fluid object code.
 - Changes to interfaces that represent data shared between runtime and external code: code referencing these should handle both the old format and the new.  Typically this can be done at the point of first encountering that data to minimize downstream places to change.  So the producing code should create something satisfying both the old and new interfaces, and the consuming code should convert old to new if needed when first seeing this object.
 
 ### Keeping Code Clean and Tracking Breaking Changes
