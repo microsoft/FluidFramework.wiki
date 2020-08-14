@@ -37,10 +37,10 @@ You should see the following output that says that the server is running on port
 ![Tinylicious](./contributing/tinylicious.PNG)
 
 
-3. Now, we can run components against this server. We will use `Clicker` as an example. Navigate to the `Clicker` directory and start the component using the `start:tinylicious` command
+3. Now, we can run Fluid objects against this server. We will use `Clicker` as an example. Navigate to the `Clicker` directory and start the Fluid object using the `start:tinylicious` command
 
 ```bash
-cd ./components/examples/clicker
+cd .\examples\data-objects\clicker
 npm run start:tinylicious
 ```
 
@@ -69,10 +69,10 @@ npm run build
 npm start
 ```
 
-3. Now, we can run components against this server. We will use `Clicker` as an example. Navigate to the `Clicker` directory and start the component using the `start:tinylicious` command
+3. Now, we can run Fluid objects against this server. We will use `Clicker` as an example. Navigate to the `Clicker` directory and start the Fluid object using the `start:tinylicious` command
 
 ```bash
-cd ./components/examples/clicker
+cd .\examples\data-objects\clicker
 npm run start:tinylicious
 ```
 
@@ -97,25 +97,25 @@ This will download and build the image that is deployed, and run it locally.
 
 2. Navigate to the repo root. And run `npm run start:docker`  (No need to build)
 
-3. If this succeeds, you can open your browser (preferably Chrome or new Microsoft Edge for ease of debugging) and navigate to http://localhost:3000 and test a component against it
+3. If this succeeds, you can open your browser (preferably Chrome or new Microsoft Edge for ease of debugging) and navigate to http://localhost:3000 and test a Fluid object against it
 
 ## Using a Local Routerlicious Server For Testing
 
 1. Start the docker `routerlicious` server (see instructions above)
 
-2. Navigate to the component directory (i.e. `Clicker`) from the root and run the following
+2. Navigate to the Fluid object directory (i.e. `Clicker`) from the root and run the following
 ```bash
-cd components/examples/clicker 
+cd .\examples\data-objects\clicker
 npm run start:docker
 ```
-3. Navigate to http://localhost:8080 and the component should be running against the local Docker `routerlicious` server
+3. Navigate to http://localhost:8080 and the Fluid object should be running against the local Docker `routerlicious` server
 
 ## Using a Deployed Routerlicious Server For Testing
 
-1. Navigate to the component directory (i.e. `Clicker`) from the root and run the following
+1. Navigate to the Fluid object directory (i.e. `Clicker`) from the root and run the following
 ```bash
-cd components/examples/clicker 
+cd .\examples\data-objects\clicker
 npm run start:r11s
 ```
 
-2. Navigate to http://localhost:8080 and the component should be running against the deployed `routerlicious` server
+2. Navigate to http://localhost:8080 and the Fluid object should be running against the deployed `routerlicious` server
