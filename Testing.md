@@ -44,7 +44,7 @@ npm run test:coverage
 
 To run only the tests for one package, simply navigate to that package's directory and run the test command there. For example, to run `Clicker`'s tests
 ```bash
-cd components/examples/clicker
+cd examples\data-objects\clicker
 npm run test
 ```
 
