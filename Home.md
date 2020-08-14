@@ -5,5 +5,5 @@ These pages are primarily intended for those who wish to contribute to the Fluid
 * [suggesting new features](https://github.com/microsoft/FluidFramework/wiki/Submitting-Bugs-and-Suggestions)
 * [contributing to the Fluid Framework codebase](https://github.com/microsoft/FluidFramework/wiki/Contributing)
 
-<br>
-If you are interested in developing with the Fluid Framework, please refer to: [user documentation.](https://fluidframework.z19.web.core.windows.net/versions/latest/) 
+<br> </br>
+If you are interested in developing with the Fluid Framework, please refer to: [user documentation.](https://fluidframework.z19.web.core.windows.net/versions/latest/).
