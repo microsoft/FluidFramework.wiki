@@ -4,11 +4,11 @@ The goal of this page is to get you started with debugging your Fluid Framework 
 
 ## Debugging using DevTools
 
-This section is for dedicating client component code packages. We will be using Chromium Edge in these steps but the steps are the same for Chrome. To do so,
+This section is for dedicating client Fluid object code packages. We will be using Chromium Edge in these steps but the steps are the same for Chrome. To do so,
 
-1. Run the component you are looking to test using these [steps](https://github.com/microsoft/FluidFramework/wiki/Client). If you are looking to test a dependency package, i.e. `@fluidframeworks/aqueduct`, you can also view its code when running a component package that depends on it, i.e. `@fluidframeworks/clicker`. To debug and test a dependency package in isolation, see this [section](https://github.com/microsoft/FluidFramework/wiki/Testing) on testing. 
+1. Run the Fluid object you are looking to test using these [steps](https://github.com/microsoft/FluidFramework/wiki/Client). If you are looking to test a dependency package, i.e. `@fluidframeworks/aqueduct`, you can also view its code when running a Fluid object package that depends on it, i.e. `@fluidframeworks/clicker`. To debug and test a dependency package in isolation, see this [section](https://github.com/microsoft/FluidFramework/wiki/Testing) on testing. 
 
-2. After opening the component in the browser using `npm run start`, right click on the browser page and click on `Inspect` to open the DevTools. You should see something similar to this, in the case of `Clicker`
+2. After opening the Fluid object in the browser using `npm run start`, right click on the browser page and click on `Inspect` to open the DevTools. You should see something similar to this, in the case of `Clicker`
 ![Debug Client](./contributing/debug-client.PNG)
 
 3. From here, you can navigate through your visual HTML elements in `Elements` and all of your source code in `Sources`.
@@ -39,7 +39,7 @@ If you are more interested in monitoring network traffic to see what is happenin
 3. Select `Use Filters`
 4. Select `Show only the following Hosts` from the second dropdown
 5. Add `localhost` to the input 
-6. Now, run your client component package using these [steps](https://github.com/microsoft/FluidFramework/wiki/Client). Once this opens up on `localhost:8080`, you should start seeing its network traffic.
+6. Now, run your client Fluid object package using these [steps](https://github.com/microsoft/FluidFramework/wiki/Client). Once this opens up on `localhost:8080`, you should start seeing its network traffic.
 7. Similarly, if you connect it to a local server instance using these [steps](https://github.com/microsoft/FluidFramework/wiki/Server), you will start seeing network traffic to it on `localhost:3000`.
 
 For more information on using Fiddler, please see [here](https://docs.telerik.com/fiddler/Observe-Traffic/Tasks/ExamineWebTraffic).
