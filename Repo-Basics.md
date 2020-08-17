@@ -40,13 +40,13 @@ git clone https://github.com/{YOUR-USER-NAME}/FluidFramework.git
 ```bash
 git remote add upstream https://github.com/microsoft/FluidFramework
 ```
-1. With that added, fetch new updates from the official repo
+3. With that added, fetch new updates from the official repo
 
 ```bash
 git fetch upstream
 ```
 
-1. Next, set your fork's `master` branch to track the official repo's `master` so that your fork's master branch is up to date with FluidFramework/master when you pull.
+4. Next, set your fork's `master` branch to track the official repo's `master` so that your fork's master branch is up to date with FluidFramework/master when you pull.
 
 ```bash
 git branch master --set-upstream-to upstream/master
