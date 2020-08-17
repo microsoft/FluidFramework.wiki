@@ -17,8 +17,7 @@ The following are some general practices to follow when submitting PRs (Pull Req
         * Make sure that master merges cleanly without any conflicts
         * Make sure it passes all CI builds
     * Do one last quick self review of the change to make sure it is in the state that you want to merge (e.g. no extra files or changes are accidentally included)
-5. Always squash and merge. Also update the squash commit description to be a one-liner summary; usually the PR title is suffice
-6. Always, always squash and merge! :) This prevents unnecessary commits from polluting the merge history and keep it easy to read and track changes.
+5. Always squash and merge. Also update the squash commit description to be a one-liner summary; usually the PR title is sufficient. The squash and merge prevents unnecessary commits from polluting the merge history and keep it easy to read and track changes.
 
 
 ### Submitting Pull Requests
