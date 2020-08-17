@@ -33,4 +33,4 @@ Here, you will need to click on "compare across forks" to start seeing the branc
 
 ![Setup-PR](contributing/setup-PR.PNG)
 
-5. Now you can simply click "Create Pull Request" to start the review process. Alternatively, you can also create a "Draft Pull Request" if the branch is still a work-in-progress.
+2. Now you can simply click "Create Pull Request" to start the review process. Alternatively, you can also create a "Draft Pull Request" if the branch is still a work-in-progress.
