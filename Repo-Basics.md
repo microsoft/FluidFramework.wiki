@@ -96,7 +96,7 @@ git pull
 git checkout -b {YOUR-LOCAL-BRANCH}
 ```
 
-1. At this point, you can add any changes using the `git add` and `git commit` commands.
+3. At this point, you can add any changes using the `git add` and `git commit` commands.
 
 When you are ready to push to your fork, use the following
 ```bash
