@@ -4,7 +4,7 @@ There are two implementations of the Fluid Service we use for development, and t
 
 ## Requirements
 
-The only pre-requisites for building and running Tinylicious is:
+The only pre-requisite for building and running Tinylicious is:
 
 * [Node v12.x](https://nodejs.org/en/download/)
   * We recommend using nvm (for [Windows](https://github.com/coreybutler/nvm-windows) or
