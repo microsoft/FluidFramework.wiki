@@ -7,7 +7,7 @@
 * [FAQ](https://www.fluidframework.com/)
 
 ### Contributing 
-* [Submitting Bugs and Suggestions](https://github.com/microsoft/FluidFramework/wiki/Submitting-Bugs-and-Suggestions)
+* [Submitting Bugs and Feature Requests](https://github.com/microsoft/FluidFramework/wiki/Submitting-Bugs-and-Feature-Requests)
 * [Contributing to the Repo](https://github.com/microsoft/FluidFramework/wiki/Contributing)
   * [Repo Basics](https://github.com/microsoft/FluidFramework/wiki/Repo-Basics)
   * [Client Code](https://github.com/microsoft/FluidFramework/wiki/Client)
