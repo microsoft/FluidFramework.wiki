@@ -12,9 +12,9 @@ The following are some general practices to follow when submitting PRs (Pull Req
 2. Refers to the issue number the change relates to if there is one 
     a. Use "close" or "fixes" keywords in description followed by the issue number to auto close the issue when the PR is merged
 3. Has at least one official team reviewer approval
-4. Prior to merging the PR (especially for PRs that are more than a day old) to master after it has been approved, 
-    * Merge in the latest master to your branch and update the PR
-        * Make sure that master merges cleanly without any conflicts
+4. Prior to merging the PR (especially for PRs that are more than a day old) to main after it has been approved, 
+    * Merge in the latest main to your branch and update the PR
+        * Make sure that main merges cleanly without any conflicts
         * Make sure it passes all CI builds
     * Do one last quick self review of the change to make sure it is in the state that you want to merge (e.g. no extra files or changes are accidentally included)
 5. Always squash and merge. Also update the squash commit description to be a one-liner summary; usually the PR title is sufficient. The squash and merge prevents unnecessary commits from polluting the merge history and keep it easy to read and track changes.
