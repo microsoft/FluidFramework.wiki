@@ -24,7 +24,7 @@ Let's get it onto your local machine now!
 
 ## Cloning the Repo
 
-Over the following steps, we will clone the repo and add upstream remote connections to the official repo so that you can fetch updates from it in your own master branch.
+Over the following steps, we will clone the repo and add upstream remote connections to the official repo so that you can fetch updates from it in your own main branch.
 
 The remote you fork from is most often referred to as `upstream`, and we will use that name in this example. But you can name it `microsoft`, `ms`, etc. as you wish.
 
@@ -46,15 +46,15 @@ git remote add upstream https://github.com/microsoft/FluidFramework
 git fetch upstream
 ```
 
-4. Next, set your fork's `master` branch to track the official repo's `master` so that your fork's master branch is up to date with FluidFramework/master when you pull.
+4. Next, set your fork's `main` branch to track the official repo's `main` so that your fork's main branch is up to date with FluidFramework/main when you pull.
 
 ```bash
-git branch master --set-upstream-to upstream/master
+git branch main --set-upstream-to upstream/main
 ```
 
-You can also optionally set a different branch to track the official repo, if you'd like to keep your personal `master` separate. But you will need to remember to merge with that branch prior to submitting any changes to the official repo.
+You can also optionally set a different branch to track the official repo, if you'd like to keep your personal `main` separate. But you will need to remember to merge with that branch prior to submitting any changes to the official repo.
 
-5. Pull the contents of `upstream/master` to your local `master`, since it was previously tracking your forked copy of the repo
+5. Pull the contents of `upstream/main` to your local `main`, since it was previously tracking your forked copy of the repo
 
 ```bash
 git pull
@@ -87,7 +87,7 @@ With your local version of the code now setup, let's walk through how to start m
 
 1. Get the latest commits from the official repo using our `upstream` remote
 ```bash
-git checkout master
+git checkout main
 git pull
 ```
 
@@ -110,7 +110,7 @@ This is only needed the first time you push your branch. Any subsequent pushes o
 
 Go ahead and click "Compare and Pull Request".
 
-This will automatically select the official repository's `master` branch as the target for the merge and display your changes.
+This will automatically select the official repository's `main` branch as the target for the merge and display your changes.
 
 Alternatively, you can also navigate to [Pull Requests](https://github.com/microsoft/FluidFramework/pulls). Here, click "New Pull Request" and you will see this.
 
