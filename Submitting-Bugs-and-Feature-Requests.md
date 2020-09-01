@@ -73,14 +73,25 @@ To create a new issue,
 
 All new issues will automatically be assigned the label of "triage". This means that the issue has not yet been reviewed, and is still waiting to be validated and assigned to a developer or milestone.
 
-In the case that the issue is determined to be not valid or unactionable, one of 4 labels will be assigned to it:
+### Status Labels
 
-1. `resolution: by design` - The change you are suggesting is contrary to the design decisions already made by the framework
-2. `resolution: duplicate` - The change/bug you are reporting is a duplicate of an already open issue
-3. `resolution: not an issue` - Your issue is not an issue but rather a question, comment, or complaint or is otherwise unactionable
-4. `resolution: won't fix` - Your issue is not something we plan to address or is outside the scope of this repo
+Issues are often blocked from moving forward because they need some action performed upon them. These needs are signified by the following labels
 
-After this label is added the issue will automatically close after 3 days (1 day for `not an issue`). If you feel that this resolution is incorrect (such as the issue is not actually a duplicate), simply comment on the issue to reset the timer and alert the issue owner. 
+1. `needs: more information` - These issues are not actionable without addition information from the issue author. If author does not respond in 5 days, these issues will be closed
+
+### Resolution Labels
+
+In the case that the issue is determined to be not valid or unactionable, one of 5 labels will be assigned to it:
+
+1. `resolution: by design` - The change being suggested is contrary to the design decisions already made by the framework
+2. `resolution: duplicate` - The change/bug reported is a duplicate of an already open issue
+3. `resolution: not an issue` - This issue is not an issue but rather a question, comment, or complaint or is otherwise unactionable
+4. `resolution: won't fix` - This issue is not something we plan to address or is outside the scope of this repo
+5. `resolution: can't repro` - We are not able to reproduce this issue
+
+After one of these labels is added, the issue will automatically close after 3 days (1 day for `not an issue`). If you feel that this resolution is incorrect (such as the issue is not actually a duplicate), simply comment on the issue to reset the timer and alert the issue owner. 
+
+
 
 ## Contributing Fixes
 If you are interested in fixing issues and contributing directly to the code base, please see the document [Contributing to Fluid Framework](https://github.com/microsoft/FluidFramework/wiki/Contributing).
