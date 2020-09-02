@@ -45,7 +45,7 @@ To create a new issue,
     * throw an unhandled error
     * not work as described
     * have a regression from the prior version, without any deprecation notice
-* **Documentation issue** - For reporting mistakes in the wiki or the Fluid Framework official [documentation](https://aka.ms/fluid). These can be typos, broken links, missing images, or unclear/missing instructions.
+* **Documentation issue** - For reporting mistakes in the wiki or the Fluid Framework official [documentation](https://www.fluidframework.com/). These can be typos, broken links, missing images, or unclear/missing instructions.
 * **Feature request** - For introducing a novel concept to Fluid Framework. This should include a possible plan for implementation.
 * **Work item** - For logging general work items to track work in Fluid Framework
 * **Report a security vulnerability** - For reporting any security leaks. These should not be logged on GitHub and will redirect you [here](https://github.com/microsoft/FluidFramework/security/policy)
