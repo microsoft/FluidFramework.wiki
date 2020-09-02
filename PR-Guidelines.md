@@ -1,6 +1,8 @@
 ## PR Guidelines
 
-#### Legal
+Before working on a **code submission**, check out the [issues list](https://github.com/microsoft/FluidFramework/issues). Issues labeled `help wanted` are good issues to submit a PR for. If you are contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. 
+
+### Legal
 
 You will need to complete a [Contributor License Agreement (CLA)](https://github.com/microsoft/FluidFramework/wiki/CLA) to submit changes. This agreement testifies that you are granting us permission to use the submitted change according to the terms of the project's license, and that the work being submitted is under appropriate copyright. Upon submitting a pull request, you will automatically be given instructions on how to sign the CLA.
 
