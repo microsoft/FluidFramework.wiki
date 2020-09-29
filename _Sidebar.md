@@ -2,9 +2,8 @@
 
 ### Overview
 * [Home](https://github.com/microsoft/FluidFramework/wiki)
-* [Roadmap (External)](https://www.fluidframework.com/)
 * [User Documentation (External)](https://www.fluidframework.com/)
-* [FAQ (External)](https://www.fluidframework.com/)
+* [FAQ (External)](https://fluidframework.com/docs/faq/)
 
 ### Contributing 
 * [Submitting Bugs and Feature Requests](https://github.com/microsoft/FluidFramework/wiki/Submitting-Bugs-and-Feature-Requests)
