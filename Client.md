@@ -1,7 +1,7 @@
 ## Requirements
 The only pre-requisites for building and running Fluid Framework code from the repo are:
 
-* [Node v12.x](https://nodejs.org/en/download/)
+* [Node v12.x](https://nodejs.org/en/download/) (v12.17 or above is required)
   * We recommend using nvm (for [Windows](https://github.com/coreybutler/nvm-windows) or
 [MacOS/Linux](https://github.com/nvm-sh/nvm)) to install Node.js, in case you find yourself needing to install different
 versions of Node.js side-by-side.
