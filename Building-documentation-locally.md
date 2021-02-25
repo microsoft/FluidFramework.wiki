@@ -7,7 +7,7 @@ To build the API documentation, do the following from the root of the repository
 ```bash
 npm install
 npm run build:fast -- --symlink:full --install --all
-npm run build:fast -- -s build:docs --all
+npm run build:fast -- -s build:compile -s build:docs --all
 ```
 
 This will generate a JSON representation of all the TSDoc comments, which will be transformed into Markdown in the next
