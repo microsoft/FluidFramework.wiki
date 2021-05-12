@@ -16,6 +16,7 @@
   * [Compatibility & Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning)
   * [Testing](https://github.com/microsoft/FluidFramework/wiki/Testing)
   * [Debugging](https://github.com/microsoft/FluidFramework/wiki/Debugging)
+  * [npm package scopes](https://github.com/microsoft/FluidFramework/wiki/npm-package-scopes)
 * [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
 * [Building Documentation Locally](https://github.com/microsoft/FluidFramework/wiki/Building-documentation-locally)
 * [Coding Guidelines](https://github.com/microsoft/FluidFramework/wiki/Coding-Guidelines)
