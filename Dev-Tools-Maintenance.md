@@ -1,6 +1,6 @@
 ## Typescript
 
-Periodically we'll want to update the version of TSC used to build our code. One consideration first is: Are there changes that would require downstream consumers of our libraries to also upgrade their version of TS? This has bitten us (and our partners) in the past, so double-check for changes like that in the release notes. Assuming you go forward, the basic steps are:
+Periodically we'll want to update the version of TSC used to build our code. One consideration first is: Are there changes that would require downstream consumers of our libraries to also upgrade their version of TS? This has bitten us (and our partners) in the past (see [this BREAKING.md entry](https://github.com/microsoft/FluidFramework/commit/f82c1f3f21ebe2b8713197e037299720110962fd)), so double-check for breaking changes like that in the release notes. Assuming you go forward, the basic steps are:
  
 1. Edit the version in the package.json files across the repo.
 2. Run a clean npm i across all the packages including the server ( build:fast -- --symlink:full --install is helpful)
