@@ -90,3 +90,21 @@ As mentioned above, it is a good idea to track the follow-up work to remove this
 
 During the initial change, it is important to make sure the API changes are indicated somewhere in the docs.
 After making the follow-up change to remove the backwards compatible code, it should be documented in the `BREAKING.md` file so that it is clear that it will break.
+
+### Testing boundary-cross changes locally
+
+When making a change in a dependency, you can rewire your local repo so downstream packages install the local dependency (containing your changes), rather than pulling from the package feed.
+
+Prerequisite -- These commands assume you have installed the `@fluidframework/build-tools` package, either via `npm i -g` or `npm link`. You can also invoke similar commands using `npm run` scripts at the repo root (e.g. `npm run build:fast -- ` in place of `fluid-build`).
+
+#### Steps
+
+1. Be on the branch containing the changes to the dependency.
+1. `fluid-build --reinstall` - This will remove all installed dependencies and reinstall fresh
+1. `fluid-bump-version -d <dependency-you-changed> --local` - This will update all dependent packages to point to the `<next>-0` prerelease version of the dependency (`<next>` should match what's in the local dependency's `package.json`).  The `--local` prevents it from doing `npm i` afterwards, which may fail if there's no published package matching the new dependency version.
+    - Heads up: this commits the `package.json` changes on a new branch
+1. `fluid-build --symlink:full` - This will traverse the dependency graph finding all pre-release dependencies and replace the installed package in `node_modules` with a symlink to the local package's build output
+1. `fluid-build` - This will build all the client packages (or use the equivalent command for server or whatever you'd like). You can make further changes to the dependency and they'll immediately be reflected when rebuilding the downstream cross-boundary packages. Yay!
+1. To undo the symlinking, run `fluid-build --symlink` which will isolate the different parts of the repo as usual. When you're done you'll want to switch back to your regular branch, ditching the commit from `fluid-bump-version`.
+
+If something goes awry, just start over and try again, you can snoop around your repo at each step to make sure it looks the way you expect.
