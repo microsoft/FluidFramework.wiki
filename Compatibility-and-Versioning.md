@@ -93,7 +93,7 @@ After making the follow-up change to remove the backwards compatible code, it sh
 
 ### Testing boundary-cross changes locally
 
-When making a change in a dependency, you can rewire your local repo so downstream packages install the local dependency (containing your changes), rather than pulling from the package feed.
+When making a change in a dependency, you can rewire your local repo so downstream packages install the local dependency (containing your changes), rather than pulling from the package feed. This allows you to try coding against it in the dependent packages to ensure it will work properly. You must check in the code layer-by-layer though (see the next section for more info).
 
 Prerequisite -- These commands assume you have installed the `@fluidframework/build-tools` package, either via `npm i -g` or `npm link`. You can also invoke similar commands using `npm run` scripts at the repo root (e.g. `npm run build:fast -- ` in place of `fluid-build`).
 
@@ -108,3 +108,13 @@ Prerequisite -- These commands assume you have installed the `@fluidframework/bu
 1. To undo the symlinking, run `fluid-build --symlink` which will isolate the different parts of the repo as usual. When you're done you'll want to switch back to your regular branch, ditching the commit from `fluid-bump-version`.
 
 If something goes awry, just start over and try again, you can snoop around your repo at each step to make sure it looks the way you expect.
+
+### Using pre-release versions to fully incorporate your change before a release
+
+Suppose you are making a change to @fluidframework/container-definitions and intend for the client packages to consume it in the next release.  We'll say container-definitions will next release version 0.43.0 and client will next release version 0.53.0.
+
+Once you've tested your changes locally using `symlink:full` as described above and checked in the changes to container-definitions, it's time to publish a pre-release version containing your changes. This requires a member of the core team of maintainers at Microsoft to manually trigger the pre-release pipeline, which will push a package version like 0.43.0-12345 to npmjs.org.
+
+Once this is complete, use `fluid-bump-version -d <dependency-you-changed>` (same as above, just without `--local`) to update dependent packages to specify the pre-release version. Then run `npm i` or `fluid-build --install` to update the lock files with the specific pre-release version. Note that `package.json` files will specify the dependency range as `"^0.43.0-0"`, so if someone has _already updated_ the dependencies to pre-release, you'll need to manually ensure the lockfile updates to the specific pre-release version that contains your changes.
+
+Now that your changes are published on npm, and your downstream dependent packages are consuming that version, you can build the repo, fix any breaks (in the case of a breaking change), and make whatever other changes you'd like.  When the next release is cut, container-definitions version 0.43.0 will be published, and the client code will be updated to depend on that version, and all will be well.  Without walking the change through pre-release, any breaking change will cause a build break during the release.
