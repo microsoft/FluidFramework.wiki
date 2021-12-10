@@ -101,7 +101,7 @@ Prerequisite -- These commands assume you have installed the `@fluidframework/bu
 
 1. Be on the branch containing the changes to the dependency.
 1. `fluid-build --reinstall` - This will remove all installed dependencies and reinstall fresh
-1. `fluid-bump-version -d <dependency-you-changed> --local` - This will update all dependent packages to point to the `<next>-0` prerelease version of the dependency (`<next>` should match what's in the local dependency's `package.json`).  The `--local` prevents it from doing `npm i` afterwards, which may fail if there's no published package matching the new dependency version.
+1. `fluid-bump-version -d <dependency-you-changed> --local` - This will update all dependent packages to point to the `<next>-0` prerelease version of the dependency (`<next>` should match what's in the local dependency's `package.json`).  The `--local` prevents it from doing `npm i` afterwards, which may fail if there's no published package matching the new dependency version.  Note this also means you will no longer be able to run `npm i` if you change dependencies as part of local validation until the new dependency versions are available.
     - Heads up: this commits the `package.json` changes on a new branch
 1. `fluid-build --symlink:full` - This will traverse the dependency graph finding all pre-release dependencies and replace the installed package in `node_modules` with a symlink to the local package's build output
 1. `fluid-build` - This will build all the client packages (or use the equivalent command for server or whatever you'd like). You can make further changes to the dependency and they'll immediately be reflected when rebuilding the downstream cross-boundary packages. Yay!
