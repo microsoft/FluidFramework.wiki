@@ -93,7 +93,7 @@ After making the follow-up change to remove the backwards compatible code, it sh
 
 ### Testing boundary-cross changes locally
 
-When making a change in a dependency, you can rewire your local repo so downstream packages install the local dependency (containing your changes), rather than pulling from the package feed. This allows you to try coding against it in the dependent packages to ensure it will work properly. You must check in the code layer-by-layer though (see the next section for more info).
+When making a change in a dependency, you can rewire your local repo so downstream packages install the local dependency (containing your changes), rather than pulling from the package feed. This allows you to try coding against it in the dependent packages to ensure it will work properly. You must check in the code layer-by-layer though (see the next section for more info).  Note these steps (along with the below steps to publish and consume a prerelease) are required even if a prerelease version is already specified for the dependency.
 
 Prerequisite -- These commands assume you have installed the `@fluidframework/build-tools` package, either via `npm i -g` or `npm link`. You can also invoke similar commands using `npm run` scripts at the repo root (e.g. `npm run build:fast -- ` in place of `fluid-build`).
 
