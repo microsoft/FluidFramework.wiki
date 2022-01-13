@@ -1,9 +1,7 @@
-##  [User Documentation](https://www.fluidframework.com/)
-
 ### Overview
-* [Home](https://github.com/microsoft/FluidFramework/wiki)
-* [User Documentation (External)](https://www.fluidframework.com/)
-* [FAQ (External)](https://fluidframework.com/docs/faq/)
+* [Wiki Home](https://github.com/microsoft/FluidFramework/wiki)
+* [Usage Documentation (fluidframework.com)](https://www.fluidframework.com/)
+* [FAQ (fluidframework.com)](https://fluidframework.com/docs/faq/)
 
 ### Contributing 
 * [Submitting Bugs and Feature Requests](https://github.com/microsoft/FluidFramework/wiki/Submitting-Bugs-and-Feature-Requests)
@@ -22,4 +20,4 @@
 * [Building Documentation Locally](https://github.com/microsoft/FluidFramework/wiki/Building-documentation-locally)
 * [Coding Guidelines](https://github.com/microsoft/FluidFramework/wiki/Coding-Guidelines)
 
-
+### [Using Fluid Framework -- fluidframework.com](https://www.fluidframework.com/)
