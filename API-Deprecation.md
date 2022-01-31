@@ -14,7 +14,8 @@ The following is an example an API marked as deprecated. In this scenario, there
 
 ```ts
 /**
- * @deprecated - This API will be removed in a future release. Use `exampleObject.getString()` instead. See #1234 for more context.
+ * @deprecated - This API will be removed in a future release. 
+ * Use `exampleObject.getString()` instead. See #1234 for more context.
  */
 public exampleString: string = "example";
 ```
