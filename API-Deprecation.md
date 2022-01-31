@@ -33,7 +33,7 @@ For reference, see an example [issue](https://github.com/microsoft/FluidFramewor
 
 ## Cleaning up a deprecated API
 
-To cleanup a deprecated API, your starting point should be the [GitHub Issue](TODO) mentioned above. You should try to clarify any questions or concerns in the issue comments.
+To cleanup a deprecated API, your starting point should be the [GitHub Issue](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation#creating-a-github-issue) mentioned above. You should try to clarify any questions or concerns in the issue comments.
 
 ### Staging Changes
 
