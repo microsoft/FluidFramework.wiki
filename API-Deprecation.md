@@ -1,5 +1,5 @@
 ## Introduction
-This article is intended to guide you on the best practices regarding marking an API for deprecation as well as cleaning up deprecated APIs.
+This article is intended to guide you on the best practices regarding API deprecation. This includes both the process of deprecating an API, as well as cleaning up already deprecated APIs.
 
 ## Deprecating an API
 
@@ -34,11 +34,11 @@ For reference, see an example [issue](https://github.com/microsoft/FluidFramewor
 
 ## Cleaning up a deprecated API
 
-To cleanup a deprecated API, your starting point should be the [GitHub Issue](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation#creating-a-github-issue) mentioned above. You should try to clarify any questions or concerns in the issue comments.
+To cleanup a deprecated API, your starting point should be the [GitHub Issue](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation#creating-a-github-issue) mentioned above. You should try to clarify any questions or concerns in the issue comments. Additonally, you should attempt to outline your solution in the GitHub issue and gather any necessary feedback **before** creating a PR.
 
 ### Staging Changes
 
 When considering the removal of an API, you must first ensure all the occurrences of said API are removed. To do so, search both the FluidFramework and partner repositories. If occurrences are found, it is suggested to add phases to the GitHub issue outlining the work that must be done in order to fully remove the API. 
 
 ### Compatibility and Versioning
-Whenever you make a change in the FluidFramework level package below the client layer, you need to consider the implications from this perspective. This will often lead to additional phases to complete the cleanup for the API. For further guidelines, it is highly recommended to refer to the the [Compatibility and Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning) article to properly stage your changes.
+Whenever you make a change to an API in a package below the client layer (i.e. `@fluidframework/driver-definitions`), you need to consider the implications for packages which consumed that API. This will often lead to additional phases, such as creating a pre-release. For further guidelines, it is highly recommended to refer to this [guide](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning) about compatibility and versioning to understand how to properly stage your changes in this scenario.
