@@ -10,7 +10,7 @@ The following are guidelines when you are considering deprecating an API.
 When deprecating an API, we must clearly communicate why the API is deprecated, what solution will replace it, and why these changes will ultimately benefit the user. This must be done in the codebase with supporting context in GitHub issues/PRs. 
 
 ### Marking an API as deprecated in the codebase
-The following is an example an API marked as deprecated. In this scenario, there is a string property that is made obsolete a function which can access the same string using the underlying object. This is communicated clearly in the comment. Additionally, we point to a GitHub PR/issue in order to provide further explanation.
+The following is an example an API marked as deprecated. In this scenario, `exampleString` is made obsolete by `exampleObject.getString()`. This is communicated clearly in the comment. Additionally, we point to a GitHub PR/issue in order to provide further explanation.
 
 ```ts
 /**
