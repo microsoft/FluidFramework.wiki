@@ -37,7 +37,7 @@ For reference, see an example [issue](https://github.com/microsoft/FluidFramewor
 
 ## Cleaning up a deprecated API
 
-To cleanup a deprecated API, your starting point should be the [GitHub Issue](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation#creating-a-github-issue) mentioned above. You should try to clarify any questions or concerns in the issue comments. Additonally, you should attempt to outline your solution in the GitHub issue and gather any necessary feedback **before** creating a PR.
+To cleanup a deprecated API, your starting point should be the [GitHub Issue](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation#creating-a-github-issue) mentioned above. You should try to clarify any questions or concerns in the issue comments. Additionally, you should attempt to outline your solution in the GitHub issue and gather any necessary feedback **before** creating a PR.
 
 ### Staging Changes
 
