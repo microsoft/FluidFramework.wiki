@@ -30,7 +30,7 @@ When you deprecate an API, you should always create a GitHub issue to track the 
 1. Context for why it was deprecated
 1. An explanation about the intended replacement/solution, and a plan to complete achieve it.
 1. An expected timeline for when the cleanup will be completed. If possible, a specific release number.
-1. Indications if there are any dependencies in the FluidFramework or partner repos
+1. Indications if there are any dependencies in the FluidFramework repository
 1. Clearly layout phases to complete the cleanup
 
 For reference, see an example [issue](https://github.com/microsoft/FluidFramework/issues/8438). Additionally, you can query all open GitHub issues related to API deprecation [here](https://github.com/microsoft/FluidFramework/labels/api%20deprecation).
