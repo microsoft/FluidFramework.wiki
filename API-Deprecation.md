@@ -7,20 +7,9 @@ The following are guidelines when you are considering deprecating an API.
 
 ### Principles behind deprecating an API
 
+When deprecating APIs, we must clearly communicate why the API is deprecated, what solution will replace it, and why these changes will ultimately benefit the user. This must be done in the codebase with supporting context in GitHub issues/PRs.
+
 You should discuss the plan to deprecate and remove an API **before** committing the change. This should be done in the corresponding GitHub issues/PRs. If an API is marked as deprecated without a clear plan, then it can become difficult to cleanup in the future. Additionally, there are many cases where the additional discussion and planning will determine that the API should not have been deprecated in the first place.
-
-Once a plan is solidified, we must clearly communicate why the API is deprecated, what solution will replace it, and why these changes will ultimately benefit the user. This must be done in the codebase with supporting context in GitHub issues/PRs.
-
-### Marking an API as deprecated in the codebase
-The following is an example an API marked as deprecated. In this scenario, `exampleString` is made obsolete by `exampleObject.getString()`. This is communicated clearly in the comment. Additionally, we point to a GitHub PR/issue in order to provide further explanation.
-
-```ts
-/**
- * @deprecated - This API will be removed in a future release. 
- * Use `exampleObject.getString()` instead. See #1234 for more context.
- */
-public exampleString: string = "example";
-```
 
 ### Creating a GitHub Issue
 
@@ -34,6 +23,17 @@ When you deprecate an API, you should always create a GitHub issue to track the 
 1. Clearly layout phases to complete the cleanup
 
 For reference, see an example [issue](https://github.com/microsoft/FluidFramework/issues/8438). Additionally, you can query all open GitHub issues related to API deprecation [here](https://github.com/microsoft/FluidFramework/labels/api%20deprecation).
+
+### Marking an API as deprecated in the codebase
+The following is an example an API marked as deprecated. In this scenario, `exampleString` is made obsolete by `exampleObject.getString()`. This is communicated clearly in the comment. Additionally, we point to a GitHub PR/issue in order to provide further explanation.
+
+```ts
+/**
+ * @deprecated - This API will be removed in a future release. 
+ * Use `exampleObject.getString()` instead. See #1234 for more context.
+ */
+public exampleString: string = "example";
+```
 
 ## Cleaning up a deprecated API
 
