@@ -54,3 +54,6 @@ When considering the removal of an API, you must first ensure all the occurrence
 ### Compatibility and Versioning
 
 Whenever you make a change to an API, you need to consider the implications for packages which consumed that API. This will often lead to additional phases, such as creating a pre-release. For further guidelines, it is highly recommended to refer to this [guide](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning) about compatibility and versioning to understand how to properly stage your changes in this scenario.
+
+### Communication
+When removing an API, be sure to update BREAKING.md with notes on the removed API. This should basic information about the removed API, which packages were affected, and the intended replacement is. You can also point back to relevant GitHub issues/PRs.
