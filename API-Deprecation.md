@@ -33,12 +33,13 @@ The complexity and scope of an API will often determine the approach you may tak
 For reference, you can query all open GitHub issues related to API deprecation [here](https://github.com/microsoft/FluidFramework/labels/api%20deprecation).
 
 ### Marking an API as deprecated in the codebase
-The following is an example an API marked as deprecated. In this scenario, `exampleString` is made obsolete by `exampleObject.getString()`. This is communicated clearly in the comment. Additionally, we point to a GitHub PR/issue in order to provide further explanation.
+The following is an example an API marked as deprecated. In this scenario, `exampleString` is made obsolete by `exampleObject.getString()`. This is communicated clearly in the comment. We also communicate when it was deprecated and when we expect to remove it. Additionally, we point to a GitHub issue in order to provide further explanation.
 
 ```ts
 /**
- * @deprecated This API will be removed in a future release. 
- * Use `exampleObject.getString()` instead. See #1234 for more context.
+ * @deprecated 0.53, This API will be removed in 0.55
+ * Use `exampleObject.getString()` instead
+ * See https://github.com/microsoft/FluidFramework/issues/ABCD
  */
 public exampleString: string = "example";
 ```
