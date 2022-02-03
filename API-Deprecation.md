@@ -13,7 +13,8 @@ You should discuss the plan to deprecate and remove an API **before** committing
 
 ### Creating a GitHub Issue
 
-When you deprecate an API, you should always create a GitHub issue to track the cleanup of the API. Below are items which the GitHub issue should have.
+When you deprecate an API, you should always create a GitHub issue to track the cleanup of the API. Below are items which every GitHub issue should have.
+
 1. The "**api deprecation**" label
 1. Somebody assigned to the issue
 1. Context for why it was deprecated
@@ -22,7 +23,9 @@ When you deprecate an API, you should always create a GitHub issue to track the 
 1. Indications if there are any dependencies in the FluidFramework repository
 1. Clearly layout phases to complete the cleanup
 
-For reference, see an example [issue](https://github.com/microsoft/FluidFramework/issues/8438). Additionally, you can query all open GitHub issues related to API deprecation [here](https://github.com/microsoft/FluidFramework/labels/api%20deprecation).
+The complexity and scope of an API will often determine the approach you may take when creating the corresponding GitHub issue. When an API is relatively simple and isolate, you may take a more **tactical** approach where the plan is clearly defined out. To demonstrate, here is an example of a [simple issue](https://github.com/microsoft/FluidFramework/issues/8438). However, when handling a complex API with a larger scope, you may need a **strategical** approach, where more planning and discussion is required. Here you can find an example of a [complex issue](https://github.com/microsoft/FluidFramework/issues/7613).
+
+For reference, you can query all open GitHub issues related to API deprecation [here](https://github.com/microsoft/FluidFramework/labels/api%20deprecation).
 
 ### Marking an API as deprecated in the codebase
 The following is an example an API marked as deprecated. In this scenario, `exampleString` is made obsolete by `exampleObject.getString()`. This is communicated clearly in the comment. Additionally, we point to a GitHub PR/issue in order to provide further explanation.
