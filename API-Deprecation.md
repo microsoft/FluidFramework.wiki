@@ -1,5 +1,6 @@
 ## Introduction
-This article is intended to guide you on the best practices regarding API deprecation. This includes both the process of deprecating an API, as well as cleaning up already deprecated APIs.
+
+This article is intended to guide you on the best practices regarding API deprecation. This includes both the **process of deprecating an API** as well as **cleaning up already deprecated APIs.**
 
 ## Deprecating an API
 
@@ -32,7 +33,7 @@ The following is an example an API marked as deprecated. In this scenario, `exam
 
 ```ts
 /**
- * @deprecated - This API will be removed in a future release. 
+ * @deprecated This API will be removed in a future release. 
  * Use `exampleObject.getString()` instead. See #1234 for more context.
  */
 public exampleString: string = "example";
@@ -47,4 +48,5 @@ To cleanup a deprecated API, your starting point should be the GitHub issue ment
 When considering the removal of an API, you must first ensure all the occurrences of said API are removed. To do so, search both the FluidFramework and partner repositories. If occurrences are found, it is suggested to add phases to the GitHub issue outlining the work that must be done in order to fully remove the API. 
 
 ### Compatibility and Versioning
+
 Whenever you make a change to an API, you need to consider the implications for packages which consumed that API. This will often lead to additional phases, such as creating a pre-release. For further guidelines, it is highly recommended to refer to this [guide](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning) about compatibility and versioning to understand how to properly stage your changes in this scenario.
