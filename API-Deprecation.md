@@ -24,7 +24,11 @@ When you deprecate an API, you should always create a GitHub issue to track the 
 1. Indications if there are any dependencies in the FluidFramework repository
 1. Clearly layout phases to complete the cleanup
 
-The complexity and scope of an API will often determine the approach you may take when creating the corresponding GitHub issue. When an API is relatively simple and isolate, you may take a more **tactical** approach where the plan is clearly defined out. To demonstrate, here is an example of a [simple issue](https://github.com/microsoft/FluidFramework/issues/8438). However, when handling a complex API with a larger scope, you may need a **strategical** approach, where more planning and discussion is required. Here you can find an example of a [complex issue](https://github.com/microsoft/FluidFramework/issues/7613).
+The complexity and scope of an API will often determine the approach you may take when creating the corresponding GitHub issue. When an API is relatively simple and isolate, you may take a more **tactical** approach where the plan is clearly defined out. However, when handling a complex API with a larger scope, you may need a **strategical** approach, where more planning and discussion is required.
+
+#### Examples
+* [Tactical approach for a simple API](https://github.com/microsoft/FluidFramework/issues/8438)
+* [Strategic approach for a complex API](https://github.com/microsoft/FluidFramework/issues/7613)
 
 For reference, you can query all open GitHub issues related to API deprecation [here](https://github.com/microsoft/FluidFramework/labels/api%20deprecation).
 
