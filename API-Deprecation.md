@@ -14,15 +14,7 @@ You should discuss the plan to deprecate and remove an API **before** committing
 
 ### Creating a GitHub Issue
 
-When you deprecate an API, you should always create a GitHub issue to track the cleanup of the API. Below are items which every GitHub issue should have.
-
-1. The "**api deprecation**" label
-1. Somebody assigned to the issue
-1. Context for why it was deprecated
-1. An explanation about the intended replacement/solution, and a plan to achieve it.
-1. An expected timeline for when the cleanup will be completed. If possible, a specific release number.
-1. Indications if there are any dependencies in the FluidFramework repository
-1. Clearly layout phases to complete the cleanup
+When you deprecate an API, you should always create a GitHub issue to track the cleanup of the API. Use the "**Deprecated API**" template and fill in each of the categories listed in the template. Additionally, remember to assign the issue to whoever will own the cleanup of the API. If unsure, assign it to yourself.
 
 The complexity and scope of an API will often determine the approach you may take when creating the corresponding GitHub issue. When an API is relatively simple and isolate, you may take a more **tactical** approach where the plan is clearly defined out. However, when handling a complex API with a larger scope, you may need a **strategical** approach, where more planning and discussion is required.
 
