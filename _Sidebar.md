@@ -11,6 +11,7 @@
   * [Server Code](https://github.com/microsoft/FluidFramework/wiki/Server)
   * [PR Guidelines](https://github.com/microsoft/FluidFramework/wiki/PR-Guidelines)
   * [CI Pipelines](https://github.com/microsoft/FluidFramework/wiki/CI-Pipelines)
+  * [Breaking vs Non-Breaking Changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes)
   * [Compatibility & Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning)
   * [Testing](https://github.com/microsoft/FluidFramework/wiki/Testing)
   * [Debugging](https://github.com/microsoft/FluidFramework/wiki/Debugging)
