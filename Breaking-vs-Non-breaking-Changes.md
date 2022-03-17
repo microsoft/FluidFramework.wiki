@@ -35,26 +35,32 @@ There are more obscure API breaks that are possible with Typescript as well, but
 
 ## Runtime
 
+Runtime breaking changes involve changing object compatibility at runtime for cross-version scenarios.  Due to its architecture, different parts of a Fluid application may be running on different versions, and versions within a certain window are expected to remain compatible.  For example, adding an API in one part and using it in another part as part of the same release may be considered incremental from an API perspective, but may be considered breaking from a runtime perspective.  This is because if the calling code calls the new API from an older version where it does not exist, it will lead to a runtime break.  Such a change would need to be staged according to processes described in [Compatibility and Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning).
+
 ## Persisted data
 
-Also referred to as data-at-rest.  
+Also referred to as data-at-rest.  Persisted data breaking changes involve changing data formats that are written to disk.  Persisted data is not coupled to code versions, so code that reads or writes the data format must remain compatible with data formats from other versions. 
 
-# Types of compatible changes
+# How to determine if a change is breaking
 
-## API
-## Runtime
-## Persisted data
+## Developer determination
 
-# How to know if a change is breaking
+As part of making any change, the developer should consider how the change impacts compatibility in all relevant areas.  Breaking changes are handled differently within the repo as described in [How to make a change](#how-to-make-a-change).  Most such determinations can be done without manual testing, but developers should ensure that automated validation covers their scenario were someone to make the wrong determination in this step.
 
-## Manual validation
+## Automated determination
 
-## Automated validation
-
-
+There is automation for detecting if API, runtime, or persisted data compatibility has been broken.  API compatibility checks run as part of PR validation (work in progress) and warn the developer of a change is breaking.  Runtime compatibility checks run asynchronously in a CI pipeline as defined in the tests in `test-end-to-end-tests`.  Persisted data compatibility is checked as part of snapshot tests which run as part of PR validation.
 
 # How to make a change
 
+## Non-breaking
+
+Non-breaking changes may be merged into either the `main` or `next` branches depending on your needs.  In the case that a developer attempts to merge a breaking change into `main`, either the PR validation should fail for API or snapshot validation preventing merge, or the runtime compatibility tests will fail later and the change will be backed out.
+
+Changes made to `main` will be integrated automatically to `next` in cases where a feature has both breaking and non-breaking components that need to be released separately.
+
 ## Breaking
 
-## Non-breaking
+Breaking changes must always be merged into the `next` branch.  Runtime compatibility and snapshot validation will both run for changes in `next` in order to enforce version compatibility windows.
+
+Changes made to `next` will be integrated to `main` as part of each major release before the release branch is created.
