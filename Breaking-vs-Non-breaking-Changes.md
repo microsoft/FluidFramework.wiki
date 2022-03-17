@@ -53,6 +53,22 @@ There is automation for detecting if API, runtime, or persisted data compatibili
 
 # How to make a change
 
+## Layer considerations
+
+Note: There is work in progress to obviate the steps in this sub-section.
+
+As an additional consideration, changes to the following packages/groups will require the developer to stage the change as described in the [Compatibility and Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning) page.  This is required independently of if the change is breaking or not.
+
+- `@fluidframework/build-common`
+- `@fluidframework/eslint-config-fluid`
+- `@fluidframework/common-definitions`
+- `@fluidframework/common-utils`
+- `@fluidframework/core-interfaces`
+- `@fluidframework/protocol-definitions`
+- `@fluidframework/driver-definitions`
+- `@fluidframework/container-definitions`
+- Server
+
 ## Non-breaking
 
 Non-breaking changes may be merged into either the `main` or `next` branches depending on your needs.  In the case that a developer attempts to merge a breaking change into `main`, either the PR validation should fail for API or snapshot validation preventing merge, or the runtime compatibility tests will fail later and the change will be backed out.
@@ -61,9 +77,7 @@ Changes made to `main` will be integrated automatically to `next` in cases where
 
 ## Breaking
 
-Breaking changes must always be merged into the `next` branch.  Runtime compatibility and snapshot validation will both run for changes in `next` in order to enforce version compatibility windows.
-
-Changes made to `next` will be integrated to `main` as part of each major release before the release branch is created.
+Breaking changes must always be merged into the `next` branch.  Runtime compatibility and snapshot validation will both run for changes in `next` in order to enforce version compatibility windows.  Changes made to `next` will be integrated to `main` as part of each major release before the release branch is created.
 
 ### Exceptions
 
