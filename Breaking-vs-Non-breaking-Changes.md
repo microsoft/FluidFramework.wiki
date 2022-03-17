@@ -64,3 +64,7 @@ Changes made to `main` will be integrated automatically to `next` in cases where
 Breaking changes must always be merged into the `next` branch.  Runtime compatibility and snapshot validation will both run for changes in `next` in order to enforce version compatibility windows.
 
 Changes made to `next` will be integrated to `main` as part of each major release before the release branch is created.
+
+### Exceptions
+
+Some changes can be breaking for the packages receiving the change (it affects the package's public API) but not be breaking for the framework as a whole (the change is not exposed in the framework's public API).  Package APIs may be tagged with `@internal` to indicate that they are for framework internal usage only.  Internal APIs may be modified in breaking ways without incurring a breaking version change.  For such changes, the developer is responsible for also verifying it does not affect runtime compatibility.
