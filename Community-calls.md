@@ -1,0 +1,1 @@
+The community call link you followed is not yet active. Try again closer to the scheduled call time.
