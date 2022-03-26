@@ -87,8 +87,7 @@ NOTE:  `tinylicious` stores persisted data on your filesystem at `/var/lib/tinyl
 
 ## Running a Routerlicious Server 
 
-This is the same server as https://www.wu2.prague.office-int.com/ (and other instances).
-This includes the server backend (the Fluid ordering service, etc.) and the web front-end gateway 
+This includes the server backend (the Fluid ordering service, etc.).
 This will download and build the image that is deployed, and run it locally.
 
 1. Go to Docker settings and allocate at least 4 cores and 4GB Memory.
