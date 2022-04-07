@@ -42,6 +42,6 @@ Prior to the release of `1.0.0`, major releases are expected every 4 weeks.  Thi
 
 With the release of `1.0.0` onward, major releases are initially expected every 6 weeks and minor releases will continue every 2 weeks when there isn't a major release.  This means each major release is also expected to have two additional minor releases.  As FluidFramework matures further, the major release cadence is expected to lengthen beyond 6 weeks.  The minor release cadence is subject to change as well (though there are currently no existing plans).
 
-### Exception: "3P" packages
+### Exceptions: "3P" packages, server packages
 
-"3P" packages targeted primarily at external consumers (e.g. `azure-client`, `fluidframework`) will reach `1.0.0` on a separate timeline.  Until that point they will also follow the virtual patch version system described above.
+"3P" packages targeted primarily at external consumers (e.g. `azure-client`, `fluidframework`) along with server packages will reach `1.0.0` on a separate timeline.  Until that point they will also follow the virtual patch version system described above.
