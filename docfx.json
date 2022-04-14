@@ -1,0 +1,33 @@
+{
+    "build": {
+      "content": [
+        {
+          "files": ["*.md"]
+        }
+      ],
+      "resource": [
+        {
+          "files": [
+            "**/*.{jpg,JPG,jpeg,JPEG,PNG,png}"
+          ]
+        }
+      ],
+      "dest": "_site",
+      "globalMetadata": {
+        "_appTitle": "Fluid Framework Github",
+        "_enableSearch": "true",
+        "_enableNewTab": "true",
+        "_gitContribute": {
+          "branch": "main"
+        }
+        },
+      "fileMetadataFiles": [],
+      "template": [
+        "default"
+      ],
+      "noLangKeyword": false,
+      "keepFileLink": false,
+      "cleanupCacheHistory": false,
+      "disableGitFeatures": false
+    }
+  }
