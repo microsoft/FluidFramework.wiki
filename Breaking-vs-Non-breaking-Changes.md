@@ -33,9 +33,32 @@ In this case, a caller of `createCrayonConnoisseur` that makes a call to `eatCra
 
 There are more obscure API breaks that are possible with Typescript as well, but as a heuristic FluidFramework does not consider all such cases in order to balance impact and version changes.
 
+### Required level of compatibility
+
+API changes are expected to be **at least N/N-2 major version compatible**.  In the case of API removals, the reference version is the major version in which the API is deprecated (compatibility is not applied retroactively).
+
+For an API deprecated in version 2.x.y, it may not be removed until version 4.0.0.  Per semver, if the API is not removed in 4.0.0, it may not be removed in a later minor or patch release of 4.x.y, and must then wait until version 5.0.0.
+
 ## Runtime
 
+"Runtime" as used here encompasses the loader, driver, container runtime, and data store.
+
 Runtime breaking changes involve changing object compatibility at runtime for cross-version scenarios.  Due to its architecture, different parts of a Fluid application may be running on different versions, and versions within a certain window are expected to remain compatible.  For example, adding an API in one part and using it in another part as part of the same release may be considered incremental from an API perspective, but may be considered breaking from a runtime perspective.  This is because if the calling code calls the new API from an older version where it does not exist, it will lead to a runtime break.  Such a change would need to be staged according to processes described in [Compatibility and Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning).
+
+The four parts of the runtime create the following interfaces:
+1. Container runtime ⇔ data store
+2. Loader ⇔ driver
+3. Loader ⇔ container runtime
+
+### Required level of compatibility
+
+#### Container runtime ⇔ data store
+
+Container runtime and data stores are expected to be **at least N/N-2 major version compatible**.
+
+#### Loader ⇔ driver & Loader ⇔ container runtime
+
+The driver and container runtime are expected to be **compatible back to the LTS (long-term support) version** of the loader.  Currently there is no fixed schedule for loader LTS designation.  As of April 2022, the current LTS version of the loader is 0.45.
 
 ## Persisted data
 
