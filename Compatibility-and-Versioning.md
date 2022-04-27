@@ -20,19 +20,9 @@ The server version is decided by the server, so we want to change protocol-defin
 
 The driver and loader versions are decided by the hosting application.  In the case of the web app, this will likely always be latest available, but other hosts may be fixed and need to load newer runtimes.
 
-## N/N-1 Backwards Compatibility
+## Version Compatibility
 
-The runtime version is bound to the document.  New versions are proposed within the document to the other clients and will automatically upgrade when accepted.
-
-<b>Changes to driver-definitions and loader-definitions need to be backwards compatible at least 1 version to previous runtime code and vice-versa.</b>
-
-Let's take a look at this table to see an example:
-
-![Backwards Compatibility](contributing/compat.PNG)
-
-We can see that version 3.x of the loader needs to be compatible with version 2.x of the runtime, since that is within N-1 versions when N=3. However, it does not need to be compatible with version 1.x of the Loader.
-
-<b>We call this N/N-1 backwards compatibility.</b>
+These different pieces are expected to maintain compatibility amongst each other across different version releases.  See [Breaking vs Non breaking Changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes#types-of-breaking-changes) for more information on the different compatibility interfaces and their required version compatibility.
 
 ## Guidelines
 
