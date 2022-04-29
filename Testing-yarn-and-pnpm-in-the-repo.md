@@ -1,0 +1,29 @@
+# DRAFT
+
+You can try out preliminary yarn and pnpm in the repository by checking out the `yarn` and `pnpm` branches from the core repo. **You should not do any 'real work' using either of these branches until further notice.** If you run into any issues please ping @tylerbutler.
+
+## yarn
+
+_Coming soon._
+
+## pnpm
+
+### Set up
+
+1. Check out the `pnpm` branch: `git checkout pnpm`
+1. Install pnpm globally: `npm i -g pnpm`
+1. Install dependencies using pnpm: `pnpm i`
+
+### Running build tasks
+
+To run a task for a project, use `pnpm nx`:
+
+    pnpm nx build @fluidframework/map
+
+That will automatically run the `build` task for @fluidframework/map and any upstream tasks needed.
+
+To run a task for all projects across the repo, use `pnpm nx run-many --all`:
+
+    pnpm nx run-many --all --target=build
+
+You can pass `--parallel=N` to set a parallelization value (default 7). You can build multiple projects by passing the projects by name: `--projects=@fluidframework/azure-client,fluid-framework`
