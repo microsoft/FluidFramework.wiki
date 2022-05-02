@@ -11,7 +11,7 @@ _Coming soon._
 ### Set up
 
 1. Check out the `pnpm` branch: `git checkout pnpm`
-1. Install pnpm globally: `npm i -g pnpm`
+1. Install pnpm globally: `npm i -g pnpm@^6`
 1. Install dependencies using pnpm: `pnpm i`
 
 ### Running build tasks
