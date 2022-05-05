@@ -30,5 +30,5 @@ You can pass `--parallel=N` to set a parallelization value (default 7). You can 
 
 ## Known issues
 
-- #9941
-- #10102
+- [Known issues on yarn branch #9941](https://github.com/microsoft/FluidFramework/issues/9941)
+- [Known issues on pnpm branch #10102](https://github.com/microsoft/FluidFramework/issues/10102)
