@@ -27,3 +27,8 @@ To run a task for all projects across the repo, use `pnpm nx run-many --all`/`ya
     pnpm nx run-many --all --target=build
 
 You can pass `--parallel=N` to set a parallelization value (default 7). You can build multiple projects by passing the projects by name: `--projects=@fluidframework/azure-client,fluid-framework`
+
+## Known issues
+
+- #9941
+- #10102
