@@ -21,6 +21,12 @@ Example PRs:
 
 - #10272
 
+### Enable rule changes across the repo
+
+After your PR is merged, the rule won't actually take effect until you publish a pre-release shared config package then update the repo to use it.
+
+_To be written._
+
 # Upgrading ESLint or plugins
 
 _To be written._
