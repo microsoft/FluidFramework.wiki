@@ -15,6 +15,11 @@ One easy way to get started is to create a Codespace, but you can also use any e
 1. Run `fluid-build --reinstall --symlink:full` to install all deps across all projects, and most importantly, symlink your local copy of the shared ESLint config (in [common/build/eslint-config-fluid](https://github.com/microsoft/FluidFramework/tree/main/common/build/eslint-config-fluid)) to all the projects.
 1. Enable the new rule in the shared ESLint config (minimal.js as of 2022-05-17).
 1. Run `fluid-build -s build:compile -s lint` to build and run lint on all projects.
+1. Fix any errors and create a PR!
+
+Example PRs:
+
+- #10272
 
 # Upgrading ESLint or plugins
 
