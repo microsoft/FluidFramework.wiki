@@ -92,3 +92,5 @@ The comment above those lines informs us which entry needs to be added to the "t
   }
 }
 ```
+
+After rebuilding, the error should now be gone.
