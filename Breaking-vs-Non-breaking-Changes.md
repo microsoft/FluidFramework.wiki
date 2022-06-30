@@ -72,7 +72,7 @@ As part of making any change, the developer should consider how the change impac
 
 ## Automated determination
 
-There is automation for detecting if API, runtime, or persisted data compatibility has been broken.  API compatibility checks run as part of PR validation (work in progress) and warn the developer of a change is breaking.  Runtime compatibility checks run asynchronously in a CI pipeline as defined in the tests in `test-end-to-end-tests`.  Persisted data compatibility is checked as part of snapshot tests which run as part of PR validation.
+There is automation for detecting if API, runtime, or persisted data compatibility has been broken.  [API compatibility checks](https://github.com/microsoft/FluidFramework/wiki/API-Type-Validation) run as part of PR validation and warn the developer of a change is breaking.  Runtime compatibility checks run asynchronously in a CI pipeline as defined in the tests in `test-end-to-end-tests`.  Persisted data compatibility is checked as part of snapshot tests which run as part of PR validation.
 
 # How to make a change
 
