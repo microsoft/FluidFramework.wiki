@@ -35,3 +35,14 @@ Here, you will need to click on "compare across forks" to start seeing the branc
 ![Setup-PR](contributing/setup-PR.PNG)
 
 2. Now you can simply click "Create Pull Request" to start the review process. Alternatively, you can also create a "Draft Pull Request" if the branch is still a work-in-progress.
+
+### Reviewing Pull Requests
+
+Reviewing pull requests is another great way to contribute.
+The following filter is a useful tool for actively seeking out pull requests which have passed verification and need review:
+
+```
+is:pr is:open  -is:draft review:required status:success 
+```
+
+![PR-Filter](contributing/PR-filter.PNG)
