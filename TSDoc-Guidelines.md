@@ -23,7 +23,7 @@ export class Foo {
 
 	/**
 	 * Creates a {@link Baz} from {@link bar} and the provided {@link qux}.
-     *
+	 *
 	 * @param qux - Contains the extra information needed to create the Baz.
 	 */
 	public createBaz(qux: Qux): Baz {
