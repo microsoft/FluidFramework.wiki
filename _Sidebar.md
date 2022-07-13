@@ -28,4 +28,4 @@
   * [Documenting JavaScript](https://github.com/microsoft/FluidFramework/wiki/Documenting-JavaScript)
 * [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
 
-### [Using Fluid Framework -- fluidframework.com](https://www.fluidframework.com/)
+### [Using Fluid Framework](https://www.fluidframework.com/)
