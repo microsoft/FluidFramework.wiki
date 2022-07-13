@@ -20,12 +20,12 @@
   * [npm package scopes](https://github.com/microsoft/FluidFramework/wiki/npm-package-scopes)
   * [Dev Tools Maintenance](https://github.com/microsoft/FluidFramework/wiki/Dev-Tools-Maintenance)
   * [API Deprecation](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation)
-* [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
 * [Building Documentation Locally](https://github.com/microsoft/FluidFramework/wiki/Building-documentation-locally)
 * [Coding Guidelines](https://github.com/microsoft/FluidFramework/wiki/Coding-Guidelines)
 * [Documentation Guidelines](https://github.com/microsoft/FluidFramework/wiki/Documentation-Guidelines)
   * [Documenting TypeScript](https://github.com/microsoft/FluidFramework/wiki/Documenting-TypeScript)
     * [TSDoc Guidelines](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines)
   * [Documenting JavaScript](https://github.com/microsoft/FluidFramework/wiki/Documenting-JavaScript)
+* [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
 
 ### [Using Fluid Framework -- fluidframework.com](https://www.fluidframework.com/)
