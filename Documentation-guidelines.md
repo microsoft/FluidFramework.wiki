@@ -27,3 +27,8 @@
 ## Lists
 
 -   Punctuation at the end of list items
+
+## Source-Code Documentation Guidelines
+
+- [TypeScript Documentation Guidelines](https://github.com/microsoft/FluidFramework/wiki/Documenting-TypeScript)
+- [JavaScript Documentation Guidelines](https://github.com/microsoft/FluidFramework/wiki/Documenting-JavaScript)
