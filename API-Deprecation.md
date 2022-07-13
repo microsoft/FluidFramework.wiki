@@ -27,7 +27,7 @@ For reference, you can query all open GitHub issues related to API deprecation [
 ### Marking an API as deprecated in the codebase
 The following is an example an API marked as deprecated. In this scenario, `exampleString` is made obsolete by `exampleObject.getString()`. This is communicated clearly in the comment. We also communicate when it was deprecated and when we expect to remove it. Additionally, we point to a GitHub issue in order to provide further explanation.
 
-```ts
+```typescript
 /**
  * @deprecated 1.0.0, This API will be removed in 2.0.0
  * Use `exampleObject.getString()` instead
@@ -35,6 +35,8 @@ The following is an example an API marked as deprecated. In this scenario, `exam
  */
 public exampleString: string = "example";
 ```
+
+For more details related to the `@deprecated` TSDoc tag, see [here](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#deprecated).
 
 ## Cleaning up a deprecated API
 
