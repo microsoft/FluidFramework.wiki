@@ -466,6 +466,10 @@ export function foo() {
 }
 ```
 
+##### Deprecation Guidelines
+
+For an overview of our general deprecation guidelines, see [here](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation).
+
 #### \@defaultValue
 
 See <https://api-extractor.com/pages/tsdoc/tag_defaultvalue/>
