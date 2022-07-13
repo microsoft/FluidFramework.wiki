@@ -23,5 +23,9 @@
 * [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
 * [Building Documentation Locally](https://github.com/microsoft/FluidFramework/wiki/Building-documentation-locally)
 * [Coding Guidelines](https://github.com/microsoft/FluidFramework/wiki/Coding-Guidelines)
+* [Documentation Guidelines](https://github.com/microsoft/FluidFramework/wiki/Coding-Guidelines)
+  * [Documenting TypeScript](https://github.com/microsoft/FluidFramework/wiki/Documenting-TypeScript)
+    * [TSDoc Guidelines](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines)
+  * [Documenting JavaScript](https://github.com/microsoft/FluidFramework/wiki/Documenting-JavaScript)
 
 ### [Using Fluid Framework -- fluidframework.com](https://www.fluidframework.com/)
