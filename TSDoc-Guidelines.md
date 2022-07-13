@@ -521,10 +521,6 @@ Use this to document a class or class member that is not intended to be extended
 
 Note: the TypeScript compiler will not enforce this, and neither does API-Extractor (though they have stated they might in the future).
 
-Any change to an API marked as `sealed` which does not break usages of the type itself, but could break sub-classes created despite the documentation **_are not_** considered [breaking changes](../../Source-Control-Guidelines/Breaking-Changes.md).
-
--   See [TypeScript API Reasonable Use](../Reasonable-Use.md) for more details on "Reasonable Use" contracts.
-
 If you wish to explicitly annotate an API as extendable, use the [@virtual](#virtual) tag.
 
 ##### Examples
