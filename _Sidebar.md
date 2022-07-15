@@ -27,6 +27,7 @@
   * [Documenting TypeScript](https://github.com/microsoft/FluidFramework/wiki/Documenting-TypeScript)
     * [TSDoc Guidelines](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines)
   * [Documenting JavaScript](https://github.com/microsoft/FluidFramework/wiki/Documenting-JavaScript)
+  * [Markdown Best Practices](https://github.com/microsoft/FluidFramework/wiki/Markdown-Best-Practices)
 * [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
 
 ### [Using Fluid Framework](https://www.fluidframework.com/)
