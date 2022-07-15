@@ -23,7 +23,7 @@
 * [Building Documentation Locally](https://github.com/microsoft/FluidFramework/wiki/Building-documentation-locally)
 * [Coding Guidelines](https://github.com/microsoft/FluidFramework/wiki/Coding-Guidelines)
 * [Documentation Guidelines](https://github.com/microsoft/FluidFramework/wiki/Documentation-Guidelines)
-  * [Documentation Dos and Don'ts](https://github.com/microsoft/FluidFramework/wiki/Documentation-Do_s-and-Don't_s)
+  * [Documentation Dos and Don'ts](https://github.com/microsoft/FluidFramework/wiki/Documentation-Dos-and-Don'ts)
   * [Fluid Terminology](https://github.com/microsoft/FluidFramework/wiki/Fluid-Terminology)
   * [Documenting TypeScript](https://github.com/microsoft/FluidFramework/wiki/Documenting-TypeScript)
     * [TSDoc Guidelines](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines)
