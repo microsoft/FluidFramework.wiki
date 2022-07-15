@@ -3,7 +3,7 @@ As such, it is imperative that it has quality documentation.
 
 The following documents outline best practices for writing documentation for the Fluid Framework, to ensure our documentation is consistent and of high quality.
 
-- [Documentation Do_s and Don't_s](https://github.com/microsoft/FluidFramework/wiki/Documentation-Dos-and-Don'ts)
+- [Documentation Dos and Don'ts](https://github.com/microsoft/FluidFramework/wiki/Documentation-Do_s-and-Don't_s)
 - [Fluid Terminology](https://github.com/microsoft/FluidFramework/wiki/Documentation/Fluid-Terminology)
 
 ## Source-Code Documentation Guidelines
