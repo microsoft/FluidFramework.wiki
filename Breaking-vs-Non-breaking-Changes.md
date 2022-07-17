@@ -11,7 +11,7 @@ Breaking changes imply that the consumer of the library is required to make some
 
 1. Given that breaking policy generally can vary, we should be explicit what is considered a breaking change, whenever possible.
 1. Regardless of its relationship to monorepos and release groups, each fluid framework package should stay true to semantic versioning (major.minor.patch) when it comes to any changes it adopts. 
-1. Breaking policy should for aim optimal trade-off between Stability and New Functionality. Our development efforts are compat-first, leaning towards New Functionality. However, when in doubt if given change is a breaking change, we should lean towards Stability first.
+1. Breaking policy should aim for optimal trade-off between Stability and New Functionality. Our development efforts are compat-first, leaning towards New Functionality. However, when in doubt if given change is a breaking change, we should lean towards Stability first.
 
 # Types of breaking changes
 
@@ -72,7 +72,7 @@ The driver and container runtime are expected to be **compatible back to the LTS
 
 Also referred to as data-at-rest.  Persisted data breaking changes involve changing data formats that are written to disk.  Persisted data is not coupled to code versions, so code that reads or writes the data format must remain compatible with data formats from other versions. 
 
-## Consuming "Major" changes from other FF packages
+## Consuming "major" changes from other FF packages
 
 We call this out explicitly, as consuming "major" changes can lead to:
 * Absorbing semantic changes that consumer may not be aware of.
