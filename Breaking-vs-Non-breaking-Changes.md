@@ -1,13 +1,13 @@
 # What are breaking and compatible changes?
 
 There are three types of changes which are also reflected in the three semver version parts:
-1. Breaking (major): These changes break compatibility in some way with previous major versions.  This could be through API, runtime, or persisted data compatibility.
+1. Breaking (major): These changes break compatibility in some way with previous major versions. We list out types of breaking changes in subsequent sections.
 1. Incremental (minor): These changes are incremental over previous minor versions of the same major version.  They affect the API, runtime, or persisted data but in a compatible way.
 1. Implementation only/bug fixes (patch): These changes may affect functionality or behavior, but do not have any compatibility considerations for API, runtime, or persisted data compatibility.
 
-# Breaking changes tenants
+# Breaking changes tenets
 
-Breaking changes imply that the consumer of the library is required to make some effort to adapt to the changes being made. Since the degree of correctness will depend on the users relying on our API, we list out tenants guiding our “breaking” policy:
+Breaking changes imply that the consumer of the library is required to make some effort to adapt to the changes being made. Since the degree of correctness will depend on the users relying on our API, we list out tenets guiding our “breaking” policy:
 
 1. Given that breaking policy generally can vary, we should be explicit what is considered a breaking change, whenever possible.
 1. Regardless of its relationship to monorepos and release groups, each fluid framework package should stay true to semantic versioning (major.minor.patch) when it comes to any changes it adopts. 
@@ -72,7 +72,25 @@ The driver and container runtime are expected to be **compatible back to the LTS
 
 Also referred to as data-at-rest.  Persisted data breaking changes involve changing data formats that are written to disk.  Persisted data is not coupled to code versions, so code that reads or writes the data format must remain compatible with data formats from other versions. 
 
-# How to determine if a change is breaking
+## Consuming "Major" changes from other FF packages
+
+We call this out explicitly, as consuming "major" changes can lead to:
+* Absorbing semantic changes that consumer may not be aware of.
+* Deduping failures if dependency is also directly consumed by a parent package.
+* Indirectly breaking API contracts due to re-export of various definitions.
+
+## Additional considerations
+
+Sometimes, it may not be obvious if we are making a breaking change. In such cases, strive towards Stability (as our tenets state) and follow breaking-change workflow unless you have explicit reason not do so.
+
+Here are some examples:
+* Introducing new resources that have relationships with old resources.
+* Semantic changes.
+* Bug fixes that force consumer to adapt to the changes being made.
+* Optimizations (or other under-the-hood changes) that may shift programming paradigm.
+* Increased package size.
+
+# Determination of breaking changes
 
 ## Developer determination
 
