@@ -5,6 +5,14 @@ There are three types of changes which are also reflected in the three semver ve
 1. Incremental (minor): These changes are incremental over previous minor versions of the same major version.  They affect the API, runtime, or persisted data but in a compatible way.
 1. Implementation only/bug fixes (patch): These changes may affect functionality or behavior, but do not have any compatibility considerations for API, runtime, or persisted data compatibility.
 
+# Breaking changes tenants
+
+Breaking changes imply that the consumer of the library is required to make some effort to adapt to the changes being made. Since the degree of correctness will depend on the users relying on our API, we list out tenants guiding our “breaking” policy:
+
+1. Given that breaking policy generally can vary, we should be explicit what is considered a breaking change, whenever possible.
+1. Regardless of its relationship to monorepos and release groups, each fluid framework package should stay true to semantic versioning (major.minor.patch) when it comes to any changes it adopts. 
+1. Breaking policy should for aim optimal trade-off between Stability and New Functionality. Our development efforts are compat-first, leaning towards New Functionality. However, when in doubt if given change is a breaking change, we should lean towards Stability first.
+
 # Types of breaking changes
 
 ## API
