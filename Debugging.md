@@ -43,3 +43,63 @@ If you are more interested in monitoring network traffic to see what is happenin
 7. Similarly, if you connect it to a local server instance using these [steps](https://github.com/microsoft/FluidFramework/wiki/Server), you will start seeing network traffic to it on `localhost:3000`.
 
 For more information on using Fiddler, please see [here](https://docs.telerik.com/fiddler/Observe-Traffic/Tasks/ExamineWebTraffic).
+
+## Debugging Tests in VSCode
+
+### Running an individual test file
+
+Running the full end-to-end test suite is an extremely time-consuming process, so it's useful to be able to run only one file or only the failing test. 
+To run a file, change the associated mocha command to target the individual file rather than all the generated test files.
+For instance, if I only wanted to run the `mapEndToEndTests.spec.ts` in the end to end test suite, I could modify the mocha command in the package.json:
+
+```diff
+- "test:realsvc:run": "mocha dist/test --config src/test/.mocharc.js"` 
++ "test:realsvc:run": "mocha dist/test/mapEndToEndTests.spec.js --config src/test/.mocharc.js"
+```
+
+*Note that the file extension is .js rather than .ts*
+
+### Running an individual test
+
+Furthermore, if I wanted to run an individual test inside the `mapEndToEndTests.spec.ts` file, I can add an `--fgrep` argument to the mocha command. For instance, I can change the command in the package.json from 
+```diff
+- "test:realsvc:run": "mocha dist/test/mapEndToEndTests.spec.js --config src/test/.mocharc.js"
++ "test:realsvc:run": "mocha dist/test/mapEndToEndTests.spec.js --config src/test/.mocharc.js --fgrep 'should set key value in three containers correctly'"
+```
+
+### Debugging the test with a JavaScript Debug Terminal
+
+The easiest way to get a debugger working is to use a JavaScript debug terminal in VSCode. 
+You can hover over any command in a `package.json` and click `Debug Script` to run the script in a debug terminal. 
+This will automatically attach to any JavaScript process that is started as a part of your tests.
+You can place breakpoints in your TypeScript files and shouldn't have to step through JavaScript files.
+*Note that if you're stepping through a compat test (denoted by a DescribeFullCompat block or something similar), you may end up stepping through a JavaScript file if you're debugging a previous version.*
+
+You can also manually open a debug terminal by hitting the dropdown by the "plus" icon in the top right corner of your integrated terminal. 
+There should be an option to create a `JavaScript Debug Terminal`. 
+From there, you'll be presented with a normal shell that you can run commands in. Any JavaScript process that spawns will be automatically attached to and should stop at any breakpoints that are hit.
+Using the example above, you could kick off the tests like so:
+
+```bash
+cd packages/test/test-end-to-end-tests
+npm run test:realsvc:local
+```
+
+The debug terminal would automatically attach and hit your breakpoints that are set.
+
+### Debugging by hitting F5
+
+The repo root has multiple launch configurations in `.vscode/launch.json` to facilitate debugging the currently open file by hitting F5 on the file you're currently viewing. 
+You can select the `Debug Current Mocha Test` debug configuration after hitting the `Run and Debug` command in the left sidebar and then selecting `Debug Current Mocha Test` from the dropdown next to the "Play" button.
+To further filter and only run a specified test, you can open the `.vscode/launch.json`, find the `Debug Current Mocha Test` task, and uncomment the fgrep command line argument:
+
+```json
+            "args": [
+                // "--fgrep",               // Uncomment to filter by test case name
+                // "<test case name>",
+                "--no-timeouts",
+                "--exit",
+            ],
+```
+
+*Note the `--no-timeouts` flag. If you do something that will cause a test to hang forever (like changing the driver to tinylicious without actually running the tinylicious server) it'll seem like the debugger isn't working*
