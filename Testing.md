@@ -1,5 +1,3 @@
-## Introduction
-
 This page is intended to introduce you to the testing framework that the FluidFrameworks codebase uses. These tests run as part of the CI processes, and all tests need to pass with a 100%, non-flaky success rate for the PR to be eligible to merge.
 
 Anytime code is updated, any affected tests should be updated, and any new code should include with it tests for the new logic.
@@ -7,9 +5,9 @@ Anytime code is updated, any affected tests should be updated, and any new code 
 We use two main frameworks for testing our code:
 
 - [Jest](https://jestjs.io/) - Used for all unit tests and end-to-end code. These tests primarily use assertions and mocks to functionally test logical code.
- - [Mocha](https://jestjs.io/) - Used for snapshot testing. These tests will generate mock renders of different visual pages and store snapshots of them. Any future updates will be compared against these snapshots to ensure no visual changes. If visual changes are intended, the snapshots should also be re-generated and sent in with the code.
+- [Mocha](https://jestjs.io/) - Used for snapshot testing. These tests will generate mock renders of different visual pages and store snapshots of them. Any future updates will be compared against these snapshots to ensure no visual changes. If visual changes are intended, the snapshots should also be re-generated and sent in with the code.
 
- The following steps assume that you have already set up your build system and installed the requirements using the steps [here](https://github.com/microsoft/FluidFramework/wiki/Client) and [here](https://github.com/microsoft/FluidFramework/wiki/Server)
+The following steps assume that you have already set up your build system and installed the requirements using the steps [here](https://github.com/microsoft/FluidFramework/wiki/Client) and [here](https://github.com/microsoft/FluidFramework/wiki/Server)
 
 ## Getting Test Data
 
