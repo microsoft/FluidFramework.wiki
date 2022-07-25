@@ -1,3 +1,5 @@
+** **Note: This page is currently a work in progress** **
+
 # How do we communicate breaking changes?
 
 In order to inform our users of breaking changes in FluidFramework, we utilize the `BREAKING.md` file located in the root of the repository. For each breaking change, there should a corresponding note explaining the change. These notes fall into two categories: **Breaking Changes** and **Upcoming Changes**.
