@@ -20,4 +20,5 @@ You will be seeing main-to-next PRs assigned to you. Developers are expected to 
 
 ### Steps when there are conflicts/CI failures on main-next PRs
 
-<TODO>
+1. Resolve any merge conflicts between this branch and next thereby pushing the resolution to this branch. Merge next into this branch if needed. **Do NOT rebase or squash this branch: its history must be preserved**.
+2. Ensure CI is passing for this PR, fixing any issues. Please don't look into resolving **Real service e2e test** and **Stress test** failures as they are **non-required** CI failures.
