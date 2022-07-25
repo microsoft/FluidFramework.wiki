@@ -16,7 +16,7 @@ This is simplified flow that should help us reason about gaps:
 With this approach we are minimizing the burden on each developer. Potential pitfall here is that this cycle may need to run few times a day to achieve objective. Ownership assignment could also cause delays. Lastly, if a developer takes ownership but does not complete resolution quickly enough, we will be incurring debts on pending commits.
 
 ## What does it mean for Developers?
-You will be seeing main-to-next PRs assigned to you. Developers are expected to complete Steps (4) and (6).
+You will be seeing main-to-next PRs assigned to you with the PR title as ***Automation: Main Next Integrate***. Developers are expected to complete Steps (4) and (6).
 
 ### Steps when there are conflicts/CI failures on main-next PRs
 
