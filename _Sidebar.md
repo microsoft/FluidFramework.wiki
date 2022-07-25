@@ -17,7 +17,7 @@
   * [Branches, Versions, and Releases](https://github.com/microsoft/FluidFramework/wiki/Branches,-Versions,-and-Releases)
   * [Compatibility & Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning)
   * [Testing](https://github.com/microsoft/FluidFramework/wiki/Testing)
-    * [Bundle Size Tests](https://github.com/microsoft/FluidFramework/wiki/Bundle-Size)
+    * [Bundle Size Tests](https://github.com/microsoft/FluidFramework/wiki/Bundle-Size-Test)
   * [Debugging](https://github.com/microsoft/FluidFramework/wiki/Debugging)
   * [npm package scopes](https://github.com/microsoft/FluidFramework/wiki/npm-package-scopes)
   * [Dev Tools Maintenance](https://github.com/microsoft/FluidFramework/wiki/Dev-Tools-Maintenance)
