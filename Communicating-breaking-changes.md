@@ -43,7 +43,7 @@ Below is an example of a breaking change note using these guidelines.
 
 The `connected` field will be removed from `IContainer` in the `@fluidframework/container-definitions` package. 
 It was deprecated in 1.0.0 and will be removed in 2.0.0. 
-Please use `IContainer.connectionState` instead (see example below). Note: `ConnectionState` can be imported from @fluidframework/fluid-framework.
+Please use `IContainer.connectionState` instead (see example below). Note: `ConnectionState` can be imported from the fluid-framework package.
 
 
 ```diff
