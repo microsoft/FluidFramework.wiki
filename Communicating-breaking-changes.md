@@ -6,16 +6,9 @@ In order to inform our users of breaking changes in FluidFramework, we utilize t
 
 ## Breaking Changes vs Upcoming Changes
 
-Breaking changes are changes included in the release version it is listed under. For example, if a breaking change note is under the "2.0.0 Breaking Changes" section, then that change will be included in major release 2.0.0. An important note to remember is that breaking changes will only be present in **major** releases.
+Breaking changes are changes included in the release version it is listed under. For example, a breaking change note under the "2.0.0 Breaking Changes" section will be present in major release 2.0.0. An important note to remember is that breaking changes will only be present in **major** releases.
 
-Upcoming changes are changes that will not be present in the next major release but will be eventually manifest in a future major release. A common example is announcing the deprecation of an API that will be removed in a future release.
-
-## Writing a breaking change note
-Notes on breaking, upcoming, and otherwise interesting changes go here.  They will be reviewed and published along with each release.  Published changelogs may be found on the docs site at fluidframework.com.
-
-Upcoming changes include anything expected to become a breaking change in the future.  It can include deprecations, optional to required transitions, etc.  They should be added to the section for the version in which they are being announced.
-
-Breaking changes include anything that a consumer upgrading to the specified version must account for as part of the upgrade process.  It can include expected compile time breaks, runtime compatibility breaks, etc.  They should typically be announced as an upcoming change in an earlier version before becoming a breaking change.
+Upcoming changes include anything expected to become a breaking change in the future. The purpose of upcoming change notes is to provide an actionable item in the current release to prepare for a breaking change in a future release. For example, you should write an upcoming change note when deprecating an API. The upcoming change note will signal that the API will be removed in a future release, while also providing a replacement API to migrate usage to in the current release. This will help our users prepare for the breaking change (in this case removing the API) in a future release.
 
 ## Communicating the reasoning for a breaking change
 
@@ -32,7 +25,30 @@ Use the following guidelines when constructing a breaking change note in BREAKIN
 - Avoid using code formatting in the title (it's fine to use in the body).
 - To explain the benefit of your change, use the [What's New](https://fluidframework.com/docs/updates/v1.0.0/) section on FluidFramework.com.
 
-Below is an example of a breaking change note using these guidelines.
+Below are examples of an upcoming change note and a breaking change note following these guidelines. 
+
+### Example Upcoming Change Note
+
+````markdown
+## 1.0.0 Upcoming changes
+
+  - [Deprecate connected property from IContainer](#Deprecate-connected-property-from-IContainer)
+
+### Deprecate connected property from IContainer
+
+The `connected` field has been deprecated from `IContainer` the `@fluidframework/container-definitions`.
+The property will be removed in a future release. 
+Please migrate all usage to `IContainer.connectionState` (see example below). Note: `ConnectionState` can be imported from the fluid-framework package.
+
+```diff
+- if (container.connected) {
++ if (container.connectionState === ConnectionState.Connected) {
+    console.log("Container is connected");
+}
+```
+````
+
+### Example Breaking Change Note
 
 ````markdown
 ## 2.0.0 Breaking changes
