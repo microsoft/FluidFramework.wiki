@@ -6,19 +6,41 @@ You will need to complete a [Contributor License Agreement (CLA)](https://github
 
 ### Guidelines
 
-The following are some general practices to follow when submitting PRs (Pull Requests) to the Fluid Framework repo to contribute changes. The PRs should:
+The following are some general practices to follow when submitting PRs (Pull Requests) to the Fluid Framework repo to contribute changes.
 
-1. Have a title and description that explains what the code does
-2. Refers to the issue number the change relates to if there is one 
-    a. Use "close" or "fixes" keywords in description followed by the issue number to auto close the issue when the PR is merged
-3. Has at least one official team reviewer approval
-4. Prior to merging the PR (especially for PRs that are more than a day old) to main after it has been approved, 
+The most important thing is to clearly and concisely communicate with potential collaborators on the PR (typically people who might choose to review it) to avoid wasting effort and causing confusion. Below are some patterns for achieving this in common cases (one author/owner with a self-contained PR). Feel free to deviate from this (ex: seek early design review, pair-programming as review, etc.) as long as your workflow adjustments are clear to the people involved. Use mechanisms such as a clear status in the PR description/title and setting PRs to "draft" until they are ready for final review so new reviewers who don't know your adjusted workflow don't assume you're using the regular review process.
+
+When submitting your change, consider making it a draft PR initially.
+This can allow you to work through the below requirements at your own pace (including fixing CI failures) before attracting reviewers.
+Additionally, whenever additional code review would not be helpful (ex: when you know you will need to make major changes, or already have enough review feedback), consider marking the PR as draft: a non-draft PR is considered a request for Review.
+
+When creating a non-draft PR it should:
+
+1. Have a title and description that explains what the change does.
+2. Refer to the issue number the change relates to if there is one.
+    a. Use "close" or "fixes" keywords in description followed by the issue number to [auto close the issue when the PR is merged](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword).
+3. Be clear about what feedback is desired from reviewers.
+4. Pass the CI pipelines.
+5. Be able to merge cleanly into main.
+
+From there the process proceeds as follows:
+
+1. Get a reviewer: In general, this can be done passively by waiting. Once it's passing on CI and has a good description, someone will likely look at it. In some cases, particularly in specialized areas of the codebase, it can make sense to reach out to a relevant expert in the area for review. We do not currently have a standard process for how or when to do this.
+2. Do the review: Each PR should be reviewed to confirm that it is something we want in Fluid Framework and that it does it in a good way. If it makes sense to have different people review these aspects (or other aspects of the change), communicate this to the reviewers. Likewise, reviewers should be clear about what aspect of a PR they reviewing. A review should have one of the following outcomes:
+   1. Approval: If everything covered in the review was acceptable, the reviewer should let the author know they approve. If the reviewer covered all aspects of the PR that need review, or confirmed that others have already approved of all aspect they did not cover, then this is done on the `Files  changed` tab's `Review Changes` popup by selecting `Approved`. If there are still more aspects of the PR that need review (ex: it looks like a good idea, but you didn't review the implementation), post a comment in the conversation view indicating what portion you reviewed and that you approve. Note that this can also be combined with comments (see below).
+   2. Comments: When the reviewer has some feedback, but wants to leave the decision of whether to act on it or not up to the author, they should post comments to the PR, either as single comments or a batch as a Review by selecting "Comment" when submitting. If a reviewer looks through a PR and it looks good but they do not think they are a suitable approver, they should include this as a comment as well. Github offers some [general guidance](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/commenting-on-a-pull-request) here: of particular note is the section about `suggestions` in comments: use those to make applying small suggested changes much easier.
+   3. Requesting Changes: When the reviewer wants to request changes be made, it can be done by clearly stating this in comments (see above) and not approving the PR. It can also be done with more tool based enforcement using `Review Changes` / `Request changes`: if using this process, the reviewer must follow up on the PR in a timely manner and check if the request has been met and clear the request from the PR if it has.
+3. Respond to the review: the owner should read all comments from the review, and take following actions for each:
+   1. Respond to the comment. If it's a suggestion, this can take the form of making the suggested change, or explaining why you are not making it. If it's just a note to you that does not suggest any change, you can respond with another comment, use the emoji reaction tool, or simply resolve it. If it's a question, answer it (or find an additional reviewer who can).
+   2. If a comment has been addressed, and no one else is expected to want to look at the comment again, resolve it. Who should do this depends on the comment, but it often falls to whoever created the comment originally after they confirm their original concerns have been fully addressed.
+4. Get at least one official team reviewer to approve. This can be the original PR author, the reviewer, or someone else.
+5. Prior to merging the PR (especially for PRs that are more than a day old) to main after it has been approved,
+    * Make sure all comments have been addressed, and ideally resolved. It is ok for some comments to not be resolved if the person who would resolve them is a reviewer, and you are confident they will not want any further changes based on the discussion.
     * Merge in the latest main to your branch and update the PR
         * Make sure that main merges cleanly without any conflicts
-        * Make sure it passes all CI builds
-    * Do one last quick self review of the change to make sure it is in the state that you want to merge (e.g. no extra files or changes are accidentally included)
-5. Always squash and merge. Also update the squash commit description to be a one-liner summary; usually the PR title is sufficient. The squash and merge prevents unnecessary commits from polluting the merge history and keep it easy to read and track changes.
-
+        * Make sure it passes all CI pipelines
+    * Do one last quick self review of the change to make sure it is in the state that you want to merge (e.g. no extra files or changes that were accidentally included)
+6. Always squash and merge. Also update the squash commit description to be a one-liner summary; usually the PR title is sufficient. The squash and merge prevents unnecessary commits from polluting the merge history and keeps it easy to read and track changes.
 
 ### Submitting Pull Requests
 
