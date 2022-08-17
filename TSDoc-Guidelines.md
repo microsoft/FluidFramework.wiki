@@ -713,7 +713,10 @@ See: <https://api-extractor.com/pages/tsdoc/tag_link/>
 Note: there are some current limitations to {\@link}.
 The concept of [declaration references](https://github.com/microsoft/tsdoc/issues/9) is only partially complete.
 
+If you are having trouble adding a reference tag, take a look at the following articles:
+
 -   See [here](https://tsdoc.org/pages/tags/link/) for some examples of `declaration references` and other sample {\@link} usages.
+-   See [here](https://github.com/Microsoft/tsdoc/blob/main/spec/code-snippets/DeclarationReferences.ts) for an even deeper dive into declaration reference syntax.
 
 ##### \@link: Guidance
 
