@@ -4,8 +4,8 @@ Anytime code is updated, any affected tests should be updated, and any new code 
 
 We use two main frameworks for testing our code:
 
-- [Jest](https://jestjs.io/) - Used for all unit tests and end-to-end code. These tests primarily use assertions and mocks to functionally test logical code.
-- [Mocha](https://jestjs.io/) - Used for snapshot testing. These tests will generate mock renders of different visual pages and store snapshots of them. Any future updates will be compared against these snapshots to ensure no visual changes. If visual changes are intended, the snapshots should also be re-generated and sent in with the code.
+- [Mocha](https://jestjs.io/) - Used for all unit tests and end-to-end code. These tests primarily use assertions and mocks to functionally test logical code.
+- [Jest](https://jestjs.io/) - Used for snapshot testing. These tests will generate mock renders of different visual pages and store snapshots of them. Any future updates will be compared against these snapshots to ensure no visual changes. If visual changes are intended, the snapshots should also be re-generated and sent in with the code.
 
 The following steps assume that you have already set up your build system and installed the requirements using the steps [here](https://github.com/microsoft/FluidFramework/wiki/Client) and [here](https://github.com/microsoft/FluidFramework/wiki/Server)
 
@@ -46,9 +46,9 @@ cd examples\data-objects\clicker
 npm run test
 ```
 
-#### Running Singular Jest Unit Tests using VS Code
+#### Running Singular Mocha Unit Tests using VS Code
 
-Alternatively, you can also use the VS code UI to run Jest tests. These steps will not work for snapshot testing.
+Alternatively, you can also use the VS code UI to run Mocha tests. These steps will not work for snapshot testing.
 
 1. Make sure you have installed all of your packages and fully built the codebase using the steps [here](https://github.com/microsoft/FluidFramework/wiki/Client)
 
