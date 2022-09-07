@@ -1,3 +1,3 @@
 Fluid Framework does not strictly enforce any coding guidelines today, beyond our configuration of ESLint. Please aim for consistency with the existing code, which loosely adheres to the [Coding Guidelines for TypeScript](https://github.com/Microsoft/TypeScript/wiki/Coding-guidelines).
 
-One notable exception to the TypeScript guidelines is that we _do_ prefer the `I` prefix for interfaces, especially those that are intended to be extended or implemented. Types intended for use as data contracts, even if declared with the `interface` keyword, may not be prefixed with `I`.
+One notable exception to the TypeScript guidelines is that we _do_ prefer the `I` prefix for types which correspond to abstractions for objects which have private internal state that is interacted with through that abstraction. This does not include classes but can include some (but not all) types declared with `interface` or `type`.
