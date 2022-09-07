@@ -2,9 +2,9 @@ The goal of this page is to get you started with debugging your Fluid Framework 
 
 ## Debugging using DevTools
 
-This section is for dedicating client Fluid object code packages. We will be using Chromium Edge in these steps but the steps are the same for Chrome. To do so,
+This section is for debugging client Fluid object code packages. We will be using Chromium Edge in these steps, but the steps are the same for Chrome. To do so,
 
-1. Run the Fluid object you are looking to test using these [steps](https://github.com/microsoft/FluidFramework/wiki/Client). If you are looking to test a dependency package, i.e. `@fluidframeworks/aqueduct`, you can also view its code when running a Fluid object package that depends on it, i.e. `@fluidframeworks/clicker`. To debug and test a dependency package in isolation, see this [section](https://github.com/microsoft/FluidFramework/wiki/Testing) on testing. 
+1. Run the Fluid object you are looking to test using these [steps](https://github.com/microsoft/FluidFramework/wiki/Client). If you are looking to test a dependency package, e.g., `@fluidframeworks/aqueduct`, you can also view its code when running a Fluid object package that depends on it, e.g., `@fluidframeworks/clicker`. To debug and test a dependency package in isolation, see this [section](https://github.com/microsoft/FluidFramework/wiki/Testing) on testing. 
 
 2. After opening the Fluid object in the browser using `npm run start`, right click on the browser page and click on `Inspect` to open the DevTools. You should see something similar to this, in the case of `Clicker`
 ![Debug Client](./contributing/debug-client.PNG)
