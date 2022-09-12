@@ -23,7 +23,7 @@ One easy way to get started is to create a Codespace, but you can also use any e
 
 Example PRs:
 
-- #10272
+- [#10272](https://github.com/microsoft/FluidFramework/pull/10272)
 
 ### Enable rule changes across the repo
 
