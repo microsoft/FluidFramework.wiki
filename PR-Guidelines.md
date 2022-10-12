@@ -31,7 +31,7 @@ From there the process proceeds as follows:
    2. Comments: When the reviewer has some feedback, but wants to leave the decision of whether to act on it or not up to the author, they should post comments to the PR, either as single comments or a batch as a Review by selecting "Comment" when submitting. If a reviewer looks through a PR and it looks good but they do not think they are a suitable approver, they should include this as a comment as well. Github offers some [general guidance](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/commenting-on-a-pull-request) here: of particular note is the section about `suggestions` in comments: use those to make applying small suggested changes much easier.
    3. Requesting Changes: When the reviewer wants to request changes be made, it can be done by clearly stating this in comments (see above) and not approving the PR. It can also be done with more tool based enforcement using `Review Changes` / `Request changes`: if using this process, the reviewer must follow up on the PR in a timely manner and check if the request has been met and clear the request from the PR if it has.
 3. Respond to the review: the owner should read all comments from the review, and take following actions for each:
-   1. Respond to the comment. If it's a suggestion, this can take the form of making the suggested change, or explaining why you are not making it. If it's just a note to you that does not suggest any change, you can respond with another comment, use the emoji reaction tool, or simply resolve it. If it's a question, answer it (or find an additional reviewer who can).
+   1. Respond to the comment. If it's a suggestion, this can take the form of making the suggested change, or explaining why you are not making it. If it's just a note to you that does not suggest any change, you can respond with another comment, use the emoji reaction tool, or simply resolve it. If it's a question, answer it (or find an additional reviewer who can). External contributors should feel free to ask the reviewer(s) or other internal contributors for assistance in addressing feedback.
    2. If a comment has been addressed, and no one else is expected to want to look at the comment again, resolve it. Who should do this depends on the comment, but it often falls to whoever created the comment originally after they confirm their original concerns have been fully addressed.
 4. Get at least one official team reviewer to approve. This can be the original PR author, the reviewer, or someone else.
 5. Prior to merging the PR (especially for PRs that are more than a day old) to main after it has been approved,
@@ -66,3 +66,36 @@ is:pr is:open  -is:draft review:required status:success
 ```
 
 ![PR-Filter](contributing/PR-filter.PNG)
+
+### Pull Request Reviewer Guidelines
+
+### General Review Guidelines
+
+* We recommend reviewers consider the following questions (typically in that order) as they review a PR:
+  * What is the aim of the PR? Is this the right thing to be aiming for? (Those questions should typically be answered by the PR description)
+  * Should this PR be split up into several PRs?
+  * What is the impact of the PR on the API surface?
+  * Is adequate documentation provided/updated (either with doc comments or standalone documents)?
+  * Is the test coverage sufficient for the added functionality/API changes? (Correctness, performance, backward/forward compatibility...)
+  * Are the code changes adequate for the goal of the PR?
+
+* We strongly encourage reviewers to request changes that improve their ease/ability to review a PR. These commonly include:
+  * Requesting a more detailed PR description.
+  * Requesting the PR to be split up into several PRs, such as when a PR moves and changes code at the same time or introduces a new system at the same time as making other complex changes.
+  * Requesting more documentation.
+
+* If multiple reviewers are collaboratively reviewing a PR:
+  * Have a designated primary reviewer that is responsible for the whole review, and responsible for pressing the "Approve" button.
+The primary reviewer may choose not to review (or not to review as thoroughly) areas that other reviewers have already reviewed,
+but it is the primary reviewer's responsibility to assess how well other reviewers would have been able to review those areas.
+  * Secondary reviewers should communicate which areas they intend to review and/or have reviewed by leaving comments on the PR discussion page.
+They should NOT press the "Approve" button.
+
+### External Contributions Review Guidelines
+
+Reviewing PRs from external contributors largely calls for the same care and consideration as with PRs from internal contributors.
+We recommend the following minor adjustments:
+* Be mindful that the external contributor may not have the required knowledge/context/time/motivation to address some of the feedback.
+Reviewers can offer to assist the external contributor in addressing PR feedback.
+* Different contributors may be operating according to different sets of tradeoffs (e.g., whether to favor adding functionality earlier at the expense of more complete documentation or testing?).
+This is the case to some extent with all contributors (internal and external) but has the potential to be so to a greater extent when it comes to external contributors.
