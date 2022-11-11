@@ -29,9 +29,9 @@ The following is an example an API marked as deprecated. In this scenario, `exam
 
 ```typescript
 /**
- * @deprecated 1.0.0, This API will be removed in 2.0.0
- * Use `exampleObject.getString()` instead
- * See https://github.com/microsoft/FluidFramework/issues/ABCD for context
+ * @deprecated 1.0.0. This API will be removed in 2.0.0.
+ * Use {@link exampleObject.getString} instead.
+ * See {@link https://github.com/microsoft/FluidFramework/issues/ABCD} for context.
  */
 public exampleString: string = "example";
 ```
