@@ -23,7 +23,7 @@
   * [Dev Tools Maintenance](https://github.com/microsoft/FluidFramework/wiki/Dev-Tools-Maintenance)
   * [API Deprecation](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation)
   * [Working with the Website (fluidframework.com)](https://github.com/microsoft/FluidFramework/wiki/Working-with-the-Website)
-* [Building Documentation Locally](https://github.com/microsoft/FluidFramework/wiki/Building-documentation-locally)
+    * [Building Documentation Locally](https://github.com/microsoft/FluidFramework/wiki/Building-documentation-locally)
 * [Coding Guidelines](https://github.com/microsoft/FluidFramework/wiki/Coding-Guidelines)
 * [Documentation Guidelines](https://github.com/microsoft/FluidFramework/wiki/Documentation-Guidelines)
   * [Where To Put Documentation](https://github.com/microsoft/FluidFramework/wiki/Where-To-Put-Documentation)
