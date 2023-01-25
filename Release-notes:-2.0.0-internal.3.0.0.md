@@ -8,12 +8,13 @@ This is a **major release** that includes several breaking changes in addition t
 
 This release contains the following breaking changes:
 
-- [Existing flag is now required in IRuntimeFactory](#`existing`-parameter-is-now-required-in-iruntimefactoryinstantiateruntime)
-- [Remove iframe-driver](#removed-fluidframework/iframedriver)
-- [Remove Deprecated Fields from ISummaryRuntimeOptions](#removed-deprecated-fields-from-isummaryruntimeoptions)
-- [Remove ISummarizerRuntime batchEnd listener](#removed-isummarizerruntime-batchend-listener)
-- [Remove ISummaryBaseConfiguration.summarizerClientElection](#removed-isummarybaseconfigurationsummarizerclientelection)
-- [Remove Deprecated IFluidObject Interface](#removed-deprecated-ifluidobject-interface)
+- [`existing` parameter is now required in IRuntimeFactory::instantiateRuntime](#existing-parameter-is-now-required-in-iruntimefactoryinstantiateruntime)
+- [Removed: @fluidframework/iframe-driver](#removed-fluidframework/iframedriver)
+- [Removed: Deprecated Fields from ISummaryRuntimeOptions](#removed-deprecated-fields-from-isummaryruntimeoptions)
+- [Removed: ISummarizerRuntime batchEnd listener](#removed-isummarizerruntime-batchend-listener)
+- [Removed: ISummaryBaseConfigurationsummarizerClientElection](#removed-isummarybaseconfigurationsummarizerclientelection)
+- [Removed: Deprecated IFluidObject Interface](#removed-deprecated-ifluidobject-interface)
+- [Removed: @fluid-experimental/get-container](#removed-fluidexperimental/getcontainer)
 
 ### `existing` parameter is now required in IRuntimeFactory::instantiateRuntime
 
