@@ -129,3 +129,13 @@ Reasons for deprecation:
 *New deprecation in v2.0.0-internal.3.0.0.*
 
 `IPendingFlush` has been deprecated. Use batch metadata on `IPendingMessage` instead to indicate the end of a batch.
+
+### Deprecated: `AzureFunctionTokenProvider` in `@fluidframework/azure-client`
+
+*New deprecation in `@fluidframework/azure-client` v1.2.0.*
+
+`AzureFunctionTokenProvider` is now deprecated. To be removed in `@fluidframework/azure-client v2.0.0`.
+The @fluidframework/azure-client will no longer expose the AzureFunctionTokenProvider as it is not a
+production-ready token provider implementation. Developers who are currently consuming this token provider
+should look to implement a [custom token provider](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/how-tos/azure-function-token-provider) as a replacement.
+
