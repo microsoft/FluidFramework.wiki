@@ -7,11 +7,11 @@ Filtering can be done with most pnpm commands, including [exec](https://pnpm.io/
 This example adds mocha-multi-reporters and mocha-json-output-reporter as devDependencies to all packages in the release group that already depend on c8.
 
 ```shell
-pnpm add mocha-multi-reporters mocha-json-output-reporter -D --filter "...^c8"
+pnpm add -D --filter "...^c8" mocha-multi-reporters mocha-json-output-reporter
 ```
 
-## Run typetest preparation only on packages changed since main
+## Run format only on packages changed since main
 
 ```shell
-pnpm run typetest:prep --filter "...[origin/main]"
+pnpm run -r --filter "...[origin/main]" format
 ```
