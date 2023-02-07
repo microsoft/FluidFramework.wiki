@@ -7,6 +7,7 @@
 * [Submitting Bugs and Feature Requests](https://github.com/microsoft/FluidFramework/wiki/Submitting-Bugs-and-Feature-Requests)
 * [Contributing to the Repo](https://github.com/microsoft/FluidFramework/wiki/Contributing)
   * [Repo Basics](https://github.com/microsoft/FluidFramework/wiki/Repo-Basics)
+  * [Managing dependencies](https://github.com/microsoft/FluidFramework/wiki/Managing-dependencies)
   * [Client Code](https://github.com/microsoft/FluidFramework/wiki/Client)
   * [Server Code](https://github.com/microsoft/FluidFramework/wiki/Server)
   * [PR Guidelines](https://github.com/microsoft/FluidFramework/wiki/PR-Guidelines)
