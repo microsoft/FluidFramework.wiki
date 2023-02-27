@@ -36,7 +36,7 @@ export class Foo {
 
 ### Single-Line Comments
 
-The single-line TSDoc syntax should never be used.
+The single-line TSDoc syntax should never be used for publicly exported symbols.
 Even for short comments, use the standard, multi-line format.
 
 #### Example: Single-line comment
