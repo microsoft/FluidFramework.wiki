@@ -51,12 +51,12 @@ Please migrate all usage to `IContainer.connectionState` (see example below). No
 ````markdown
 ## 2.0.0 Breaking changes
 
-  - [Remove connected property from IContainer](#Remove-connected-property-from-IContainer)
+  - [Removed connected property from IContainer](#Remove-connected-property-from-IContainer)
 
-### Remove connected property from IContainer
+### Removed connected property from IContainer
 
-The `connected` field will be removed from `IContainer` in the `@fluidframework/container-definitions` package. 
-It was deprecated in 1.0.0 and will be removed in 2.0.0. 
+The `connected` field is removed from `IContainer` in the `@fluidframework/container-definitions` package. 
+It was deprecated in 1.0.0 and it is now in removed in 2.0.0. 
 Please use `IContainer.connectionState` instead (see example below). Note: `ConnectionState` can be imported from the fluid-framework package.
 
 
