@@ -25,7 +25,7 @@ The two parts of the file are for different purposes. You should feel free to ed
 
 ## I want to edit the summary or package bump types - is it safe to do that?
 
-Editing the summary or package bump types is completely safe. You can even write changesets without the command if you want.
+Editing the summary or packages that are affected is safe. You can even write changesets without the command if you want. Note that the change type for our repo is determined by the target branch, so all changesets on a given branch should have the same change type.
 
 ## Can I manually delete changesets?
 
