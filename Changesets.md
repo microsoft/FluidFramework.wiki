@@ -1,0 +1,71 @@
+# Changesets
+
+_Last updated April 13 2023_
+
+We use a modified version of the [changesets][] workflow to track changes that we want to communicate to customers or partners.
+
+A changeset is a separate concept from either a changelog or release notes, but they are related. The changeset carries with it two key bits of information:
+
+- the packages affected by the change
+- a Markdown-formatted description of the change
+
+Storing this information directly in git metadata such as commits is problematic because once written, git metadata cannot be changed without disrupting other contributors. This means that when we do a release and generate the changelogs, any tweaks we want to make must be made and stored elsewhere. Changesets allow us to review and fix change announcements just like code. Changesets are stored on the file system in a `.changeset` folder in the root of the release group (or package, for independent packages).
+
+A changeset is a Markdown file with YAML front matter. The contents of the Markdown is the change summary which will be written to the changelog and the YAML front matter describes what packages have changed and what semver bump types they should be (for the FluidFramework repo the bump types are determined by the target branch).
+
+```md
+---
+"@myproject/cli": minor
+"@myproject/core": minor
+---
+
+Change all the things
+```
+
+This is useful because it breaks change tracking into two steps:
+
+1. Adding a changeset - can be done in a PR, by a contributor, while the change is fresh in their mind.
+2. Releasing/versioning - combines all changesets and writes changelogs, which can then be reviewed in aggregate.
+
+**Note**: The default changesets workflow and tools (which we are using) include the "bump type" (`major` | `minor` | `patch`) for each package in the changeset. **Within the FluidFramework repo, the bump type is determined by the branch the change is merged to.**
+
+## Changesets and CI
+
+Changesets are not fully automated yet. For now, **PRs that need changesets are manually identified and labeled with the `changeset-required` label.**
+
+- If the PR is labeled `changeset-required` (only added manually at this point), then it will be checked for a changeset. If one is missing, then a comment will be added to the PR saying that a changeset is needed.
+- If a PR is labeled `changeset-required` and has a changeset, it will be labeled `changeset-present`.
+
+## Adding a changeset to a PR
+
+Note: the following only applies to the client release group. For independent packages or other release groups, contact @tylerbutler.
+
+You can add a changeset to your PRs manually or using the `pnpm changeset` command.
+
+### Adding a changeset using `pnpm changeset`
+
+To add a changeset, run `pnpm changeset` from the root of the repo. You will be prompted to select the affected packages and their bump types. By default the CLI will show what packages have changed relative to `main` to make it easier to select affected packages. The output is completely editable after the CLI is used so don't worry about "getting it right." You can always fix it up!
+
+### Manually adding a changeset
+
+To manually add a changeset, add a randomly named markdown file to the `.changeset` folder in the root of the repo. Make sure to include the metadata about what packages are affected!
+
+### How do I know what packages to include in the changeset?
+
+Each package in the changeset will have a changelog entry with the contents of the changeset. In other words, if you list a package in a changeset, you're saying that the contents of the changeset are relevant to that package. You do not need to include _every_ package that was changed in a given PR. For example, if you deprecate a class in packageA and replace the use of the deprecated class in packageB, then packageB probably shouldn't be included in the changeset, while packageA should be.
+
+## Which PRs require changesets?
+
+Any change that should be communicated to customers or partners should have a changeset. Stated differently, changes without a changeset are "invisible" to customers; changesets are how we track what needs to be communicated with partners and customers. We are discussing how to automate flagging some PRs, but for now it's manual.
+
+## When will we release a version using the changesets?
+
+We are aiming for the **2.0.0-internal.5.0.0** major release.
+
+## More questions?
+
+Our [changesets FAQ][FAQ] may answer them. If not, contact @tylerbutler.
+
+
+[changesets]: https://github.com/changesets/changesets
+[FAQ]: https://github.com/microsoft/FluidFramework/wiki/Changesets-FAQ
