@@ -15,6 +15,7 @@
   * [Breaking vs Non-Breaking Changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes)
     * [API Type Validation](https://github.com/microsoft/FluidFramework/wiki/API-Type-Validation)
     * [Communicating Breaking Changes](https://github.com/microsoft/FluidFramework/wiki/Communicating-breaking-changes)
+    * [Changesets](https://github.com/microsoft/FluidFramework/wiki/Changesets)
   * [Branches, Versions, and Releases](https://github.com/microsoft/FluidFramework/wiki/Branches,-Versions,-and-Releases)
   * [Compatibility & Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning)
   * [Testing](https://github.com/microsoft/FluidFramework/wiki/Testing)
