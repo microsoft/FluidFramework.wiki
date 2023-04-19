@@ -27,7 +27,7 @@ This is useful because it breaks change tracking into two steps:
 1. Adding a changeset - can be done in a PR, by a contributor, while the change is fresh in their mind.
 2. Releasing/versioning - combines all changesets and writes changelogs, which can then be reviewed in aggregate.
 
-**Note**: The default changesets workflow and tools (which we are using) include the "bump type" (`major` | `minor` | `patch`) for each package in the changeset. **Within the FluidFramework repo, the bump type is determined by the branch the change is merged to.**
+**Note**: The default changesets workflow and tools, which we are using, include the "bump type" (`major` | `minor` | `patch`) for each package in the changeset. **Within the FluidFramework repo, the bump type is determined by the branch the change is merged to.**
 
 ## Changesets and CI
 
