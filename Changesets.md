@@ -70,7 +70,7 @@ Any change that should be communicated to customers or partners should have a ch
 
 ## Do I need to add a changeset with the change, or can I add it later?
 
-You should add a changeset with every change that should be communicated, even if it is empty. The contents of the changeset can be updated at any time before release, but adding the changeset with the relevant change makes it easier to link commits to changelog entries. You can always add an empty changeset if you really don't know what to communicate to customers yet.
+You should add a changeset with every change that should be communicated, even if it is empty. The contents of the changeset can be updated at any time before release, but adding the changeset with the relevant change makes it easier to link commits to changelog entries. The presence of the changeset signals "This change contains something that should be communicated to customers. I may not know exactly what should be written yet, but I know it needs to be communicated." You can always add an empty changeset if you really don't know what to communicate to customers yet.
 
 ## When will we release a version using the changesets?
 
