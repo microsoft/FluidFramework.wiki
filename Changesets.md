@@ -36,6 +36,12 @@ Changesets are not fully automated yet. For now, **PRs that need changesets are 
 - If the PR is labeled `changeset-required` (only added manually at this point), then it will be checked for a changeset. If one is missing, then a comment will be added to the PR saying that a changeset is needed.
 - If a PR is labeled `changeset-required` and has a changeset, it will be labeled `changeset-present`.
 
+## A note about tools
+
+We intentionally use as little custom tooling as possible in our implementation of changesets. We are re-using the changesets CLI and the schema they defined, even though it does not match our needs fully. This is an intentional choice motivated by two things: (1) developing and maintaining custom tooling is costly and (2) our needs remain quite dynamic, and it is foolish to believe we know enough about our needs to invest heavily in custom tools and "get it right." Rather, we are using the tools as they are so that we can more quickly learn.
+
+You should not read this, though, as a reason to not complain about friction with the tools! We need to know what works and what doesn't so we can make better decisions about what customizations we _should_ invest in. So please share your feedback about those rough edges with us!
+
 ## Adding a changeset to a PR
 
 Note: the following only applies to the client release group. For independent packages or other release groups, contact @tylerbutler.
