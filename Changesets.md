@@ -1,6 +1,6 @@
 # Changesets
 
-_Last updated April 13 2023_
+_Last updated April 19 2023_
 
 We use a modified version of the [changesets][] workflow to track changes that we want to communicate to customers or partners.
 
@@ -49,6 +49,10 @@ To add a changeset, run `pnpm changeset` from the root of the repo. You will be 
 ### Manually adding a changeset
 
 To manually add a changeset, add a randomly named markdown file to the `.changeset` folder in the root of the repo. Make sure to include the metadata about what packages are affected!
+
+### Adding an empty changeset
+
+You can add an empty changeset using the command `pnpm changeset --empty`. Make sure to add details about the change, including the metadata about what packages are affected!
 
 ### How do I know what packages to include in the changeset?
 
