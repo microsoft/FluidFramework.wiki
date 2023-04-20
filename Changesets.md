@@ -29,6 +29,18 @@ This is useful because it breaks change tracking into two steps:
 
 **Note**: The default changesets workflow and tools, which we are using, include the "bump type" (`major` | `minor` | `patch`) for each package in the changeset. **Within the FluidFramework repo, the bump type is determined by the branch the change is merged to.**
 
+## Terminology
+
+**Package** – A self-contained tarball of code and metadata that is published to an npm feed. The smallest component of a release. Also called a library.
+
+**Release group** – A collection of packages that we version and release together.
+
+**Release** – A version of a package or release group that has been published to public npm. Importantly, our releases can contain multiple packages in the case of release groups.
+
+**Changelog** – A file that is typically included in a package that lists the changes per version of the package. Typically called CHANGELOG.md. We do not ship these files today. Sometimes this is just a list of commits, but it’s more useful when organized around things customers care about: new features, major improvements, breaking changes, etc. Example changelog: https://github.com/microsoft/FluidFramework/blob/main/packages/runtime/container-runtime/CHANGELOG.md
+
+**Release notes** – A curated collection of all the changes in a particular release, including new features, breaking changes, and deprecations. Because we release multiple packages (dozens at a time in the case of client), we can’t expect people to read the individual changes in each package. Release notes are critical because they aggregate the changes across packages into a readable, useful format. Example release notes: https://github.com/microsoft/FluidFramework/releases/tag/client_v2.0.0-internal.3.0.0
+
 ## Changesets and CI
 
 Changesets are not fully automated yet. For now, **PRs that need changesets are manually identified and labeled with the `changeset-required` label.**
