@@ -10,6 +10,10 @@ Developers may only merge non-breaking changes into the `main` branch.  This is 
 
 Breaking changes must always go into the `next` branch and must conform with version compatibility expectations.  Non-breaking changes may also be made in this branch, though this should be reserved for changes that are not desired in the `main` branch.
 
+## `lts`
+
+`main` and `next` are used to support our alpha/dev releases. On the other hand, `lts` branch in used to support our active (development) major release and its subsequent minor versions. For example, if 1.x is our current active major release, `lts` branch is used for any upcoming minor releases: 1.2.0, 1.3.0 etc.
+
 ## Branch syncing
 
 The `main` and `next` branches are synced regularly to ensure that developers are working with up-to-date versions of code.  An automated process (work in progress) automatically merges commits made to `main` into `next`.  Where a commit cannot be merged automatically, a PR is opened on the original commit author to resolve conflicts and complete the merge.
