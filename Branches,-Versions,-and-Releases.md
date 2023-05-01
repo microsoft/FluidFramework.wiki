@@ -18,30 +18,27 @@ At the end of every major release cycle, `next` is merged into `main` and the ma
 
 # Versions
 
-FluidFramework packages conform to semantic versioning (semver) for versions `1.0.0` and later.  Major versions are expected to be breaking, minor versions are expected to contain non-breaking incremental changes, and patch versions are expected to contain only bug fixes, security fixes, and other implementation-only changes.  Versions prior to `1.0.0` follow a modified semver using virtual patch versioning.
+FluidFramework packages conform to semantic versioning (semver) for versions `1.0.0` and later.  Major versions are expected to be breaking, minor versions are expected to contain non-breaking incremental changes, and patch versions are expected to contain only bug fixes, security fixes, and other implementation-only changes.  Versions prior to `1.0.0` follow a modified semver using virtual patch versioning. 
 
-## Virtual patches
+# Alpha/Dev Releases
 
-In order to facilitate the transition to the expected developer workflows of version `1.0.0`, FluidFramework adopted a virtual patch versioning scheme which combines the minor and patch components into the third version part.  The beta versioning scheme where the first version part is `0` (e.g. `0.51.0`) does not provide enough resolution to represent the three typical change types.  Virtual patch versioning addresses this by representing minor (incremental) versions with `1000` increments to the third version part.  Major versions are represented with the second version part, and patch versions continue to be represented with a `1` increment to the third version part.  To avoid confusion with number of digits, a new major version starts with a third component of `1000` rather than `0`, e.g. `0.58.1000`.  
+Every 2 weeks, an alpha release branch is created from which packages are published to npmjs. The semantics of alpha releases is [major.minor.patch]-internal-*, and you will see them published on npmjs. [major.minor.patch] in this context indicate the next production release that will contain features published in the given alpha release.
 
-## Reactive versioning
+As a general guideline:
+- Alpha releases should not be used in production environment.
+- Alpha features are not documented on ff.com.
+- Alpha features likely contain APIs that may significantly change before next production release.
 
-FluidFramework is in the progress of transitioning to a reactive versioning system.  Under this system, the developer that makes a change that would require a version change is also responsible for making that version change in that same PR.  This contrasts with the old pre-bump system used by FluidFramework (where package versions are preemptively bumped following a release) and with other systems where a package version is set as part of the release process.  There is automation (work in progress) to alert developers of the need to also bump a package version.
+To facilitate more streamlined development cycle, we still try to distinguish between minor (coming from main branch) and major (coming from next branch) alpha releases - however all of them should still be considered alpha releases in terms of promises they are conveying.
 
-# Releases
+# Production/LTS Releases
 
-Every 2 weeks, a release branch is created from which packages are published to npmjs.  Release branches may be for major or minor releases depending on the schedule, and patch releases may be made from either branch after the initial release on demand to address bugs or security issues.
+Every (approximately) 12-18 months, Fluid Framework will release production release that is intended for general consumption. 
 
-## Schedule and cadence
+In contrast to alpha releases:
+- Production releases are intended for production environment.
+- Features are documented on ff.com.
+- Production releases are following strict semver and minor/major breaking rules.
+- We offer long term support on any production release and 36 month retirement announcement.
 
-### Before `1.0.0`
-
-Prior to the release of `1.0.0`, major releases are expected every 4 weeks.  This means each major release is also expected to have one additional minor release.  Version `0.58.1000` is the first major version to follow this schedule, and 2 major releases are expected under this system before reaching `1.0.0`.  I.e. the releases expected before `1.0.0` are: `0.58.1000`, `0.58.2000`, `0.59.1000`, and `0.59.2000`.
-
-### `1.0.0` and onward
-
-With the release of `1.0.0` onward, major releases are initially expected every 6 weeks and minor releases will continue every 2 weeks when there isn't a major release.  This means each major release is also expected to have two additional minor releases.  As FluidFramework matures further, the major release cadence is expected to lengthen beyond 6 weeks.  The minor release cadence is subject to change as well (though there are currently no existing plans).
-
-### Exceptions: "3P" packages, server packages
-
-"3P" packages targeted primarily at external consumers (e.g. `azure-client`, `fluidframework`) along with server packages will reach `1.0.0` on a separate timeline.  Until that point they will also follow the virtual patch version system described above.
+Current LTS FF release is 1.x. The dates for 2.0 release have not been announced yet.
