@@ -43,10 +43,7 @@ This is useful because it breaks change tracking into two steps:
 
 ## Changesets and CI
 
-Changesets are not fully automated yet. For now, **PRs that need changesets are manually identified and labeled with the `changeset-required` label.**
-
-- If the PR is labeled `changeset-required` (only added manually at this point), then it will be checked for a changeset. If one is missing, then a comment will be added to the PR saying that a changeset is needed.
-- If a PR is labeled `changeset-required` and has a changeset, it will be labeled `changeset-present`.
+Changesets are not fully automated yet. For now, **PRs that need changesets are manually identified and labeled with the `changeset-required` label.** If the PR is labeled `changeset-required` (only added manually at this point), then it will be checked for a changeset. If one is missing, then a comment will be added to the PR saying that a changeset is needed.
 
 ## A note about tools
 
