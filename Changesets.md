@@ -1,6 +1,6 @@
 # Changesets
 
-_Last updated April 19 2023_
+_Last updated June 7 2023_
 
 We use a modified version of the [changesets][] workflow to track changes that we want to communicate to customers or partners.
 
@@ -43,11 +43,11 @@ This is useful because it breaks change tracking into two steps:
 
 ## Changesets and CI
 
-Changesets are not fully automated yet. For now, **PRs that need changesets are manually identified and labeled with the `changeset-required` label.** If the PR is labeled `changeset-required` (only added manually at this point), then it will be checked for a changeset. If one is missing, then a comment will be added to the PR saying that a changeset is needed.
+Changesets are not fully automated yet. For now, **PRs that need changesets are manually identified and labeled with the `changeset-required` label.** If the PR is labeled `changeset-required` (only added manually at this point), then it will be checked for a changeset. If one is missing, then a comment will be added to the PR saying that a changeset is needed, including a link to this documentation.
 
 ## A note about tools
 
-We intentionally use as little custom tooling as possible in our implementation of changesets. We are re-using the changesets CLI and the schema they defined, even though it does not match our needs fully. This is an intentional choice motivated by two things: (1) developing and maintaining custom tooling is costly and (2) our needs remain quite dynamic, and it is foolish to believe we know enough about our needs to invest heavily in custom tools and "get it right." Rather, we are using the tools as they are so that we can more quickly learn.
+We intentionally use as little custom tooling as possible in our implementation of changesets. We are re-using some of the changesets CLI and the schema they defined, even though it does not match our needs fully. This is an intentional choice motivated by two things: (1) developing and maintaining custom tooling is costly and (2) our needs remain quite dynamic, and it is foolish to believe we know enough about our needs to invest heavily in custom tools and "get it right." Rather, we are using the tools as they are so that we can more quickly learn.
 
 You should not read this, though, as a reason to not complain about friction with the tools! We need to know what works and what doesn't so we can make better decisions about what customizations we _should_ invest in. So please share your feedback about those rough edges with us!
 
@@ -55,11 +55,11 @@ You should not read this, though, as a reason to not complain about friction wit
 
 Note: the following only applies to the client release group. For independent packages or other release groups, contact @tylerbutler.
 
-You can add a changeset to your PRs manually or using the `pnpm changeset` command.
+You can add a changeset to your PRs manually or by using the `pnpm flub changeset add` command.
 
-### Adding a changeset using `pnpm changeset`
+### Adding a changeset using `pnpm flub changeset add`
 
-To add a changeset, run `pnpm changeset` from the root of the repo. You will be prompted to select the affected packages and their bump types. By default the CLI will show what packages have changed relative to `main` to make it easier to select affected packages. The output is completely editable after the CLI is used so don't worry about "getting it right." You can always fix it up!
+To add a changeset, run `pnpm flub changeset add` from the root of the repo. You will be prompted to select the affected packages and their bump types. By default the CLI will show what packages have changed relative to `main` to make it easier to select affected packages, but you can compare with any branch by passing the `--branch <BRANCH>` flag (e.g. `--branch next`. The output is completely editable after the CLI is used so don't worry about "getting it right." You can always fix it up!
 
 ### Manually adding a changeset
 
@@ -67,7 +67,7 @@ To manually add a changeset, add a randomly named markdown file to the `.changes
 
 ### Adding an empty changeset
 
-You can add an empty changeset using the command `pnpm changeset --empty`. Make sure to add details about the change, including the metadata about what packages are affected!
+You can add an empty changeset using the command `pnpm flub changeset add --empty`. Remember to add details about the change, including the metadata about what packages are affected!
 
 ### How do I know what packages to include in the changeset?
 
