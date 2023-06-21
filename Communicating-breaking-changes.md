@@ -1,3 +1,5 @@
+_**Update June 21 2023**_: BREAKING.md and the processes described below are being replaced by [Changesets](https://github.com/microsoft/FluidFramework/wiki/Changesets).
+
 # How do we communicate breaking changes?
 
 In order to inform our users of breaking changes in FluidFramework, we utilize the `BREAKING.md` file located in the root of the repository. For each breaking change, there should a corresponding note explaining the change. These notes fall into two categories: **Breaking Changes** and **Upcoming Changes**.
