@@ -6,7 +6,7 @@ With every commit pushed to an open PR branch, the following CI checks are queue
 - `repo-policy-check` - Ensure certain policies around file metadata, naming sorting, etc are adhered to
 - Various `Build - ...` checks - Depending on which directories are touched, the corresponding build/test tasks will be run
 
-If a check failed, click the "details" link for the checks. This will take you to a page on GitHub with a bit more information, and a link to the Azure Dev Ops portal where the checks were executed (this is where only Microsoft employees currently have access).
+If a check failed, click the "details" link for the checks. This will take you to a page on GitHub with a bit more information, and a link to the Azure Dev Ops portal where the checks were executed.
 
 ### Repo Policy Check
 
