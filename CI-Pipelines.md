@@ -1,5 +1,3 @@
-_For now, we use a private instance of Azure Dev Ops to run our Continuous Integration pipelines, accessible only to Microsoft employees.  Some details of the CI loop will not be visible to contributors outside the company until we migrate to a publicly accessible instance._
-
 ## CI Pipeline for PR Validation
 
 With every commit pushed to an open PR branch, the following CI checks are queued:
