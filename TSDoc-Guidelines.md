@@ -690,10 +690,10 @@ public get clicked(): Event {
 Release tags can be used to explicitly denote the classification of release an annotated API is intended to be included with.
 
 -   [@public](https://api-extractor.com/pages/tsdoc/tag_public/)
--   [@internal](https://api-extractor.com/pages/tsdoc/tag_alpha/)
+-   [@internal](https://api-extractor.com/pages/tsdoc/tag_internal/)
     -   Also see [@preapproved](https://api-extractor.com/pages/tsdoc/tag_preapproved/)
 -   [@beta](https://api-extractor.com/pages/tsdoc/tag_beta/)
--   [@alpha](https://api-extractor.com/pages/tsdoc/alpha/)
+-   [@alpha](https://api-extractor.com/pages/tsdoc/tag_alpha/)
 
 Notes:
 
