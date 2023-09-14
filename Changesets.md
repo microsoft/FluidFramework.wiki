@@ -59,7 +59,7 @@ You can add a changeset to your PRs manually or by using the `pnpm flub changese
 
 ### Adding a changeset using `pnpm flub changeset add`
 
-To add a changeset, run `pnpm flub changeset add` from the root of the repo. You will be prompted to select the affected packages and their bump types. By default the CLI will show what packages have changed relative to `main` to make it easier to select affected packages, but you can compare with any branch by passing the `--branch <BRANCH>` flag (e.g. `--branch next`. The output is completely editable after the CLI is used so don't worry about "getting it right." You can always fix it up!
+To add a changeset, run `pnpm flub changeset add` from the root of the repo. You will be prompted to select the affected packages. By default the CLI will show what packages have changed relative to `main` to make it easier to select affected packages, but you can compare with any branch by passing the `--branch <BRANCH>` flag (e.g. `--branch next`. The output is completely editable after the CLI is used so don't worry about "getting it right." You can always fix it up!
 
 ### Manually adding a changeset
 
