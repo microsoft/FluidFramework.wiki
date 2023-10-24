@@ -509,7 +509,7 @@ See [here](https://tsdoc.org/pages/spec/tag_kinds/#modifier-tags) for an overvie
 `Modifier tags` stand alone, and are not expected to be accompanied by any documentation content.
 
 Note: We recommend placing `Modifier tags` at the **end** of a TSDoc comment.
-Doing so helps them stand out better from the other semantic documentation.
+Doing so helps them stand out better [inline tags](#inline-tags), etc.
 
 #### \@sealed
 
@@ -667,12 +667,12 @@ export * from ...
 
 See <https://api-extractor.com/pages/tsdoc/tag_eventproperty/>
 
-#### \@eventProperty Guidance
+##### \@eventProperty Guidance
 
 Properties whose values are event objects should be annotated with this tag.
 It is a useful signal to the consumer as to how the property should be used.
 
-#### \@eventProperty Example
+##### \@eventProperty Example
 
 ```typescript
 /**
@@ -689,16 +689,38 @@ public get clicked(): Event {
 
 Release tags can be used to explicitly denote the classification of release an annotated API is intended to be included with.
 
--   [@public](https://api-extractor.com/pages/tsdoc/tag_public/)
--   [@internal](https://api-extractor.com/pages/tsdoc/tag_internal/)
-    -   Also see [@preapproved](https://api-extractor.com/pages/tsdoc/tag_preapproved/)
--   [@beta](https://api-extractor.com/pages/tsdoc/tag_beta/)
--   [@alpha](https://api-extractor.com/pages/tsdoc/tag_alpha/)
+Note: at most one release tag may appear within a single TSDoc comment.
 
-Notes:
+##### \@public
 
--   At most one release tag may appear within a single TSDoc comment.
--   Aside from `public`, we do not yet have explicit guidelines for the use of release tags within the Fluid Framework.
+See <https://api-extractor.com/pages/tsdoc/tag_public/>
+
+###### \@public Guidance
+
+APIs should be marked as `@public` if they are intended for general use.
+Modifications to _public_ APIs are subject to our standard stability guarantees.
+
+-   See [Breaking vs Non-breaking Changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes) for more details about our stability guarantees.
+
+##### \@beta
+
+See <https://api-extractor.com/pages/tsdoc/tag_beta/>
+
+###### \@beta Guidance
+
+_Guidance for_ beta _APIs is forthcoming. Check back soon._
+
+##### \@alpha
+
+See <https://api-extractor.com/pages/tsdoc/tag_alpha/>
+
+###### \@alpha Guidance
+
+_Guidance for_ alpha _APIs is forthcoming. Check back soon._
+
+##### \@internal
+
+See <https://api-extractor.com/pages/tsdoc/tag_internal/>
 
 ### Inline Tags
 
