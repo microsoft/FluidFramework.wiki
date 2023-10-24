@@ -722,6 +722,16 @@ _Guidance for_ alpha _APIs is forthcoming. Check back soon._
 
 See <https://api-extractor.com/pages/tsdoc/tag_internal/>
 
+###### \@internal Guidance
+
+APIs should be marked as `@internal` if they **are not** intended for use outside of our repository.
+
+When considering if an API should be surfaced as _internal_ consider the following:
+
+-   Does it really need to be exposed at all?
+    Do multiple packages in our repo need access to it?
+    If not, consider making the API private to only the package that needs it.
+
 ### Inline Tags
 
 The following tags are meant to be used _inline_, i.e. within documentation blocks potentially associated with other tags.
