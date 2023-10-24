@@ -432,6 +432,7 @@ export function squareRoot(value: number): number {
 
 You may also add a title to your example(s), which will appear in the generated API documentation we publish.
 
+````typescript
 /**
  * Calculates and returns the square root of the provided value.
  *
