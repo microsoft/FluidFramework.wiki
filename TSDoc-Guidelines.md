@@ -397,13 +397,20 @@ See: <https://api-extractor.com/pages/tsdoc/tag_example/>
 This tag should be used to offer example usage of the associated API using code samples.
 
 Note that you may use this tag multiple times on the same API.
-Multiple examples should appear in separate `@example` blocks.
+Multiple examples should appear in separate `@example` blocks, rather than using a single `@example` block for multiple semantic examples.
+
+###### \@example Titles
+
+Note that the first line of an `@example` comment block is reserved for the title of an example, and influences how rendered API documentation will appear.
+If your example would benefit from a title, or if you would like to differentiate multiple examples, consider adding text to the same line as the tag to provide a title.
+If not, then you may leave the remainder of that line blank.
+All other contents should appear on subsequent lines.
 
 ##### \@example: Rationale
 
 Especially for complex APIs, it can be incredibly useful for consumers to see sample usages of the API.
 
-##### \@example: Example
+##### \@example: Simple Example
 
 The following example is a trivial one, but it illustrates the idea, and offers an example of the intended format (as supported by API-Documenter).
 
@@ -421,19 +428,16 @@ export function squareRoot(value: number): number {
 }
 ````
 
-When possible, prefer to write comments explaining examples inside the code block.
-Though API extractor gives examples containing leading non-code lines, these don't render correctly in Visual Studio Code's preview functionality.
+##### \@example: Example with a title
 
-###### \@example: Bad (Doesn't render in VSCode)
+You may also add a title to your example(s), which will appear in the generated API documentation we publish.
 
-````typescript
 /**
  * Calculates and returns the square root of the provided value.
  *
- * @example
- * Returns 2
+ * @example Negative input
  * ```typescript
- * squareRoot(4);
+ * squareRoot(-1); // Throws
  * ```
  */
 export function squareRoot(value: number): number {
