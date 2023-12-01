@@ -77,6 +77,11 @@ Each package in the changeset will have a changelog entry with the contents of t
 
 Any change that should be communicated to customers or partners should have a changeset. Stated differently, changes without a changeset are "invisible" to customers; changesets are how we track what needs to be communicated with partners and customers. We are discussing how to automate flagging some PRs, but for now it's manual.
 
+Every upgrade of a server or common package in the client release group should have a changeset to ensure clarity 
+about upgrades and prevent unexpected issues. Each changeset should detail any new functionalities, describe bugs fixed 
+in the upgrade, and identify any potential breaking changes. It should also include a link to the release notes or 
+changelog of the upgraded package for easy reference. For example, a changeset should exist when we do major updates to server or common packages.
+
 ## Do I need to add a changeset with the change, or can I add it later?
 
 You should add a changeset with every change that should be communicated, even if it is empty. The contents of the changeset can be updated at any time before release, but adding the changeset with the relevant change makes it easier to link commits to changelog entries. The presence of the changeset signals "This change contains something that should be communicated to customers. I may not know exactly what should be written yet, but I know it needs to be communicated." You can always add an empty changeset if you really don't know what to communicate to customers yet.
