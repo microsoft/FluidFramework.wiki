@@ -10,7 +10,7 @@ Note: at most one release tag may appear within a single TSDoc comment.
 APIs tagged with `@public` are APIs that are suitable for general, production use.
 We guarantee [SemVer](https://semver.org/) compliance for these APIs.
 
-## \@public Guidance
+## Guidance
 
 APIs should be marked as `@public` when we believe they are stable and ready for production use.
 Modifications to _public_ APIs are subject to [SemVer](https://semver.org/) compliance, meaning that breaking changes are strictly permitted in `major` releases.
