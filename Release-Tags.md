@@ -49,7 +49,7 @@ But for now, this tag means something special to the Fluid Framework.
 ## Guidance
 
 When considering if an API should be surfaced as `@alpha` consider the following:
-- Do any of our internal (Microsoft) partners actually need it? If not: consider either making it private to the package, or [@internal](#\@internal) instead.
+- Do any of our internal (Microsoft) partners actually need it? If not: consider either making it private to the package, or [@internal](#internal) instead.
 
 ## Stability Guarantees
 
