@@ -46,6 +46,11 @@ It is important to note that this is a deviation from the typical meaning of `al
 As we have success migrating our internal partners _off_ of these APIs, we may eventually reclaim the `@alpha` tag for its general meaning.
 But for now, this tag means something special to the Fluid Framework.
 
+## Guidance
+
+When considering if an API should be surfaced as `@alpha` consider the following:
+- Do any of our internal (Microsoft) partners actually need it? If not: consider either making it private to the package, or [@internal](#\@internal) instead.
+
 ## Stability Guarantees
 
 The agreement we have come to with our internal (Microsoft) partners is that we reserve the right to make breaking changes to our `@alpha` APIs in `minor` releases, but not in `patch` releases.
@@ -62,7 +67,7 @@ In the future, we will begin omitting these APIs from our published packages alt
 
 APIs should be marked as `@internal` if they **are not** intended for use outside of our repository.
 
-When considering if an API should be surfaced as _internal_ consider the following:
+When considering if an API should be surfaced as `@internal` consider the following:
 
 -   Does it really need to be exposed at all?
     Do multiple packages in our repo need access to it?
