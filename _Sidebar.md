@@ -33,6 +33,7 @@
   * [Fluid Terminology](https://github.com/microsoft/FluidFramework/wiki/Fluid-Terminology)
   * [Documenting TypeScript](https://github.com/microsoft/FluidFramework/wiki/Documenting-TypeScript)
     * [TSDoc Guidelines](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines)
+    * [Release Tags](https://github.com/microsoft/FluidFramework/wiki/Release-Tags)
   * [Documenting JavaScript](https://github.com/microsoft/FluidFramework/wiki/Documenting-JavaScript)
   * [Markdown Best Practices](https://github.com/microsoft/FluidFramework/wiki/Markdown-Best-Practices)
 * [CLA](https://github.com/microsoft/FluidFramework/wiki/CLA)
