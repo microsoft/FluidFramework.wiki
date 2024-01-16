@@ -13,7 +13,7 @@ We guarantee [SemVer](https://semver.org/) compliance for these APIs.
 ## Guidance
 
 APIs should be marked as `@public` when we believe they are stable and ready for production use.
-Modifications to _public_ APIs are subject to [SemVer](https://semver.org/) compliance, meaning that breaking changes are strictly permitted in `major` releases.
+Modifications to _public_ APIs are subject to [SemVer](https://semver.org/) compliance, meaning that breaking changes are only permitted in `major` releases.
 
 -   See [Breaking vs Non-breaking Changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes) for more details about these stability guarantees.
 
@@ -65,7 +65,7 @@ In the future, we will begin omitting these APIs from our published packages alt
 
 ## Guidance
 
-APIs should be marked as `@internal` if they **are not** intended for use outside of our repository.
+APIs should be marked as `@internal` if they **are not** intended for external consumption but need to be shared between packages within the Fluid Framework repository.
 
 When considering if an API should be surfaced as `@internal` consider the following:
 
