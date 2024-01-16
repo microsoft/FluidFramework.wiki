@@ -22,7 +22,7 @@
     * [Bundle Size Tests](https://github.com/microsoft/FluidFramework/wiki/Bundle-Size-Test)
   * [Debugging](https://github.com/microsoft/FluidFramework/wiki/Debugging)
   * [npm package scopes](https://github.com/microsoft/FluidFramework/wiki/npm-package-scopes)
-  * [Dev Tools Maintenance](https://github.com/microsoft/FluidFramework/wiki/Dev-Tools-Maintenance)
+  * [Developer Tools Maintenance](https://github.com/microsoft/FluidFramework/wiki/Dev-Tools-Maintenance)
   * [API Deprecation](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation)
   * [Working with the Website (fluidframework.com)](https://github.com/microsoft/FluidFramework/wiki/Working-with-the-Website)
     * [Building Documentation Locally](https://github.com/microsoft/FluidFramework/wiki/Building-documentation-locally)
