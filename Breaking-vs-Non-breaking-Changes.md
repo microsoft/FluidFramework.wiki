@@ -130,6 +130,6 @@ Breaking changes must always be merged into the `next` branch.  Runtime compatib
 
 ### Exceptions
 
-Some changes can be breaking for the packages receiving the change (it affects the package's public API) but not be breaking for the framework as a whole (the change is not exposed in the framework's public API).  Package APIs may be tagged with the [@internal release tag](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#internal) to indicate that they are for framework internal usage only.  Internal APIs may be modified in breaking ways without incurring a breaking version change.  For such changes, the developer is responsible for also verifying it does not affect runtime compatibility.
+Some changes can be breaking for the packages receiving the change (it affects the package's public API) but not be breaking for the framework as a whole (the change is not exposed in the framework's public API).  Package APIs may be tagged with the [@internal](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#internal) release tag to indicate that they are for framework internal usage only.  Internal APIs may be modified in breaking ways without incurring a breaking version change.  For such changes, the developer is responsible for also verifying it does not affect runtime compatibility.
 
 * For more details on release tags, see [Release Tags](https://github.com/microsoft/FluidFramework/wiki/Release-Tags).
