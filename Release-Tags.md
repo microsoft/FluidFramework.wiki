@@ -39,17 +39,16 @@ For this reason, they should not be used in production scenarios.
 
 # [@alpha](https://api-extractor.com/pages/tsdoc/tag_alpha/)
 
-We currently reserve the `@alpha` tag for APIs currently used by our existing internal (Microsoft) partners, which we do not want to support publicly.
-Long term, the intention is to further refine our _public_ API surface and to help our internal partners migrate to it.
+We currently reserve the `@alpha` tag for APIs that are currently in use by known partners (with previous agreement), but which we do not plan to support long term.
+The intention over time is to further refine our public API surface and to help those partners migrate to it.
 
-It is important to note that this is a deviation from the typical meaning of `alpha`.
-As we have success migrating our internal partners _off_ of these APIs, we may eventually reclaim the `@alpha` tag for its general meaning.
+It is important to note that this is a deviation from typical meanings of `alpha`.
+As we migrate partners off of these APIs, we may eventually reclaim the `@alpha` tag for a more traditional meaning.
 But for now, this tag means something special to the Fluid Framework.
 
 ## Guidance
 
-When considering if an API should be surfaced as `@alpha` consider the following:
-- Do any of our internal (Microsoft) partners actually need it? If not: consider either making it private to the package, or [@internal](#internal) instead.
+An API should generally only be marked as `@alpha` if it is referenced by an existing `@alpha` API (i.e. when `api-extractor` reports that you need to add it), or as needed to otherwise fulfill our support commitment to our partners. 
 
 ## Stability Guarantees
 
