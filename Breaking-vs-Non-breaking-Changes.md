@@ -10,7 +10,7 @@ There are three types of changes which are also reflected in the three semver ve
 Breaking changes imply that the consumer of the library is required to make some effort to adapt to the changes being made. Since the degree of correctness will depend on the users relying on our API, we list out tenets guiding our “breaking” policy:
 
 1. Given that breaking policy generally can vary, we should be explicit what is considered a breaking change, whenever possible.
-1. Regardless of its relationship to monorepos and release groups, each fluid framework package should stay true to semantic versioning (major.minor.patch) when it comes to any changes it adopts. 
+1. Regardless of its relationship to monorepos and release groups, each fluid framework package should stay true to semantic versioning (major.minor.patch) when it comes to any changes it adopts.
 1. Breaking policy should aim for optimal trade-off between Stability and New Functionality. Our development efforts are compat-first, leaning towards New Functionality. However, when in doubt if given change is a breaking change, we should lean towards Stability first.
 
 # Types of breaking changes
@@ -70,7 +70,7 @@ The driver and container runtime are expected to be **compatible back to the LTS
 
 ## Persisted data
 
-Also referred to as data-at-rest.  Persisted data breaking changes involve changing data formats that are written to disk.  Persisted data is not coupled to code versions, so code that reads or writes the data format must remain compatible with data formats from other versions. 
+Also referred to as data-at-rest.  Persisted data breaking changes involve changing data formats that are written to disk.  Persisted data is not coupled to code versions, so code that reads or writes the data format must remain compatible with data formats from other versions.
 
 ## Consuming "major" changes from other FF packages
 
@@ -94,11 +94,11 @@ Here are some examples:
 
 ## Developer determination
 
-As part of making any change, the developer should consider how the change impacts compatibility in all relevant areas.  Breaking changes are handled differently within the repo as described in [How to make a change](#how-to-make-a-change).  Most such determinations can be done without manual testing, but developers should ensure that automated validation covers their scenario were someone to make the wrong determination in this step.
+As part of making any change, the developer should consider how the change impacts compatibility in all relevant areas. Breaking changes are handled differently within the repo as described in [How to make a change](#how-to-make-a-change). Most such determinations can be done without manual testing, but developers should ensure that automated validation covers their scenario were someone to make the wrong determination in this step.
 
 ## Automated determination
 
-There is automation for detecting if API, runtime, or persisted data compatibility has been broken.  [API compatibility checks](https://github.com/microsoft/FluidFramework/wiki/API-Type-Validation) run as part of PR validation and warn the developer of a change is breaking.  Runtime compatibility checks run asynchronously in a CI pipeline as defined in the tests in `test-end-to-end-tests`.  Persisted data compatibility is checked as part of snapshot tests which run as part of PR validation.
+There is automation for detecting if API, runtime, or persisted data compatibility has been broken. [API compatibility checks](https://github.com/microsoft/FluidFramework/wiki/API-Type-Validation) run as part of PR validation and warn the developer of a change is breaking.  Runtime compatibility checks run asynchronously in a CI pipeline as defined in the tests in `test-end-to-end-tests`. Persisted data compatibility is checked as part of snapshot tests which run as part of PR validation.
 
 # How to make a change
 
@@ -106,11 +106,10 @@ There is automation for detecting if API, runtime, or persisted data compatibili
 
 Note: There is work in progress to obviate the steps in this sub-section.
 
-As an additional consideration, changes to the following packages/groups will require the developer to stage the change as described in the [Compatibility and Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning) page.  This is required independently of if the change is breaking or not.
+As an additional consideration, changes to the following packages/groups will require the developer to stage the change as described in the [Compatibility and Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning) page. This is required independently of if the change is breaking or not.
 
 - `@fluidframework/build-common`
 - `@fluidframework/eslint-config-fluid`
-- `@fluidframework/common-definitions`
 - `@fluidframework/common-utils`
 - `@fluidframework/core-interfaces`
 - `@fluidframework/protocol-definitions`
@@ -120,16 +119,16 @@ As an additional consideration, changes to the following packages/groups will re
 
 ## Non-breaking
 
-Non-breaking changes may be merged into either the `main` or `next` branches depending on your needs.  In the case that a developer attempts to merge a breaking change into `main`, either the PR validation should fail for API or snapshot validation preventing merge, or the runtime compatibility tests will fail later and the change will be backed out.
+Non-breaking changes may be merged into either the `main` or `next` branches depending on your needs. In the case that a developer attempts to merge a breaking change into `main`, either the PR validation should fail for API or snapshot validation preventing merge, or the runtime compatibility tests will fail later and the change will be backed out.
 
 Changes made to `main` will be integrated automatically to `next` in cases where a feature has both breaking and non-breaking components that need to be released separately.
 
 ## Breaking
 
-Breaking changes must always be merged into the `next` branch.  Runtime compatibility and snapshot validation will both run for changes in `next` in order to enforce version compatibility windows.  Changes made to `next` will be integrated to `main` as part of each major release before the release branch is created.
+Breaking changes must always be merged into the `next` branch. Runtime compatibility and snapshot validation will both run for changes in `next` in order to enforce version compatibility windows. Changes made to `next` will be integrated to `main` as part of each major release before the release branch is created.
 
 ### Exceptions
 
-Some changes can be breaking for the packages receiving the change (it affects the package's public API) but not be breaking for the framework as a whole (the change is not exposed in the framework's public API).  Package APIs may be tagged with the [@internal](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#internal) release tag to indicate that they are for framework internal usage only.  Internal APIs may be modified in breaking ways without incurring a breaking version change.  For such changes, the developer is responsible for also verifying it does not affect runtime compatibility.
+Some changes can be breaking for the packages receiving the change (it affects the package's public API) but not be breaking for the framework as a whole (the change is not exposed in the framework's public API). Package APIs may be tagged with the [@internal](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#internal) release tag to indicate that they are for framework internal usage only.  Internal APIs may be modified in breaking ways without incurring a breaking version change.  For such changes, the developer is responsible for also verifying it does not affect runtime compatibility.
 
 * For more details on release tags, see [Release Tags](https://github.com/microsoft/FluidFramework/wiki/Release-Tags).
