@@ -99,3 +99,27 @@ While you can technically use any tool to upgrade Fluid dependencies, we recomme
 pnpm enables us to use different versions of dependencies in different projects within the same release group (workspace in pnpm terms). While there are legitimate uses for this capability, we prefer to use the same version of dependencies across the repo whenever possible.
 
 The [pnpm dedupe](https://pnpm.io/cli/dedupe) command can be used to deduplicate dependencies in the lockfile. It will remove older versions from the lockfile if their dependency ranges can be met with a newer version.
+
+## Addressing CVE's
+CVE's (Critical Vulnerability Exploit) in our package dependencies need to be occasionally patched. You can find any outstanding CVE's affecing us by looking at a recent build of the "Build - Client Packages" pipeline under the "Component Detection" step. This step is Component Detection step is provided by Microsoft. You'll find a snippet of pipeline output looking like:
+
+![image](https://github.com/microsoft/FluidFramework/assets/105244057/2b2b0e75-43a1-4708-989c-1e6602468406)
+
+From here, the first step is to investigate the CVE itself. Lets take CVE-2021-23337 as an example. You'll want to check a few sources to gather more details:
+1. NIST: https://nvd.nist.gov/vuln/detail/cve-2021-23337
+2. Github: https://github.com/advisories/GHSA-35jh-r3h4-6jhm
+
+You'll find that the Github website will sometimes list additional dependencies affected by the CVE, using our CVE above as an example, you'll see Github lists lodash-template as being affected as well which is not noted in the output from Microsoft Component Detection.
+
+Now its time to dig into FluidFramework dependencies to track which packages are using the affected versions so we can upgrade them.
+The root pnpm-lock.yaml file allows us to trace both direct and transitive dependencies back to the actual packages in the monorepo that are using them.
+
+Using VSCodes built in search is a powerful feature for searching the pnpm-lock.yaml, if we search for `lodash.template` we'll get multiple hits giving us a starting point for determining:
+1. Which packages use this dependency?
+2. Is this dependency directly used or is it a transitive dependency (A dependency of a dependency that is directly used)?
+
+![image](https://github.com/microsoft/FluidFramework/assets/105244057/de8cfdbe-7f6f-4e12-9256-b6ddbcd1a243)
+
+For example, we see that the pnpm-lock file for the build-tools package contains lodash.template. For here, if don't see lodash template specified directly in the package.json file for the build-tools then it must be a transitive dependency. We'll have to track down which direct dependency is using lodash-template and if we can upgrade it to a newer version that uses a newer version.
+
+You can check for newer versions of an NPM package by going directly to the website NPM package and clicking on the version tab.
