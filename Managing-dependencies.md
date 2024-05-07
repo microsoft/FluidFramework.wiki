@@ -112,9 +112,17 @@ From here, the first step is to investigate the CVE itself. Lets take CVE-2021-2
 You'll find that the Github website will sometimes list additional dependencies affected by the CVE, using our CVE above as an example, you'll see Github lists lodash-template as being affected as well which is not noted in the output from Microsoft Component Detection.
 
 Now its time to dig into FluidFramework dependencies to track which packages are using the affected versions so we can upgrade them.
+
+### Finding dependencies using pnpm why
+
+[pnpm why](https://pnpm.io/cli/why) is a powerful command that can be used to determine why a dependency shows up in our repo's dependency tree. For example, by running `pnpm -r why lodash.template`, you can see where that dependency is used within the repo, its version, and which dependencies are bringing it in.
+
+### Finding dependencies manually
+
 The root pnpm-lock.yaml file allows us to trace both direct and transitive dependencies back to the actual packages in the monorepo that are using them.
 
 Using VSCodes built in search is a powerful feature for searching the pnpm-lock.yaml, if we search for `lodash.template` we'll get multiple hits giving us a starting point for determining:
+
 1. Which packages use this dependency?
 2. Is this dependency directly used or is it a transitive dependency (A dependency of a dependency that is directly used)?
 
