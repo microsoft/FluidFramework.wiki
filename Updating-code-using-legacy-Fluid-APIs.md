@@ -38,7 +38,7 @@ flub modify fluid-imports --tsconfigs tsconfig.json
 
 The flag defaults to `tsconfig.json` so it could be omitted in the example above.
 
-If you have multiple tsconfigs, for example a primary tsconfig and a test tsconfig, you can use the `--tsconfig` lag multiple times. For example:
+If you have multiple tsconfigs, for example a primary tsconfig and a test tsconfig, you can use the `--tsconfigs` flag multiple times. For example:
 
 ```shell
 flub modify fluid-imports --tsconfigs tsconfig.json --tsconfigs test/tsconfig.json
