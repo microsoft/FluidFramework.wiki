@@ -117,6 +117,9 @@ Now its time to dig into FluidFramework dependencies to track which packages are
 
 [pnpm why](https://pnpm.io/cli/why) is a powerful command that can be used to determine why a dependency shows up in our repo's dependency tree. For example, by running `pnpm -r why lodash.template`, you can see where that dependency is used within the repo, its version, and which dependencies are bringing it in.
 
+![image](https://github.com/microsoft/FluidFramework/assets/105244057/64a6598d-e8eb-4d1c-9f8a-2a6b9857d04c)
+
+
 ### Finding dependencies manually
 
 The root pnpm-lock.yaml file allows us to trace both direct and transitive dependencies back to the actual packages in the monorepo that are using them.
