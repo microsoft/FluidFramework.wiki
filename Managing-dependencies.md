@@ -131,6 +131,6 @@ Using VSCodes built in search is a powerful feature for searching the pnpm-lock.
 
 ![image](https://github.com/microsoft/FluidFramework/assets/105244057/de8cfdbe-7f6f-4e12-9256-b6ddbcd1a243)
 
-For example, we see that the pnpm-lock file for the build-tools package contains lodash.template. For here, if don't see lodash template specified directly in the package.json file for the build-tools then it must be a transitive dependency. We'll have to track down which direct dependency is using lodash-template and if we can upgrade it to a newer version that uses a newer version.
+For example, we see that the pnpm-lock file for the `build-tools` package contains lodash.template. From here, if don't see `lodash.template` specified directly in the `package.json` file for the `build-tools` package then it must be a transitive dependency. We'll have to track down which direct dependency is using lodash-template and if we can upgrade it to a newer version that uses a newer version. We can track this dependency by reading through the packages `pnpm-lock.yaml` file directly.
 
 You can check for newer versions of an NPM package by going directly to the website NPM package and clicking on the version tab.
