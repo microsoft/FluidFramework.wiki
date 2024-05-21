@@ -14,7 +14,7 @@ In version 2.0.0-rc.3.0.0 and beyond, that import statement must be updated to b
 import { ContainerRuntime } from "@fluidframework/container-rutime/legacy";
 ```
 
-The Fluid Framework provides a tool to automate the rewriting of imports in your source files. This command-line tool is distributed as part of the @fluid-tools/build-cli package.
+The Fluid Framework provides a tool to automate the rewriting of imports in your source files based on the current Fluid Framework packages installed. This command-line tool is distributed as part of the @fluid-tools/build-cli package.
 
 ## Installation
 
@@ -30,7 +30,8 @@ yarn install --global @fluid-tools/build-cli@latest
 
 ## Usage
 
-Once installed, you can rewrite the imports for a project by running `flub modify fluid-imports` and pointing it to the tsconfig.json file for your project.
+Make sure Fluid Framework packages are installed using repo's package manager (e.g. `npm install`).
+Then you can rewrite the imports for a project by running `flub modify fluid-imports` and pointing it to the tsconfig.json file for your project.
 
 ```shell
 flub modify fluid-imports --tsconfigs tsconfig.json
@@ -38,17 +39,17 @@ flub modify fluid-imports --tsconfigs tsconfig.json
 
 The flag defaults to `tsconfig.json` so it could be omitted in the example above.
 
-If you have multiple tsconfigs, for example a primary tsconfig and a test tsconfig, you can use the `--tsconfigs` flag multiple times. For example:
+If you have multiple tsconfigs, for example a primary tsconfig and a test tsconfig, you can list them all. For example:
 
 ```shell
-flub modify fluid-imports --tsconfigs tsconfig.json --tsconfigs test/tsconfig.json
+flub modify fluid-imports --tsconfigs tsconfig.json test/tsconfig.json
 ```
 
 ### Monorepo usage
 
 Using `flub modify fluid-imports` in a monorepo is straightforward. At a high level, the process is: for each package in the monorepo, run `flub modify fluid-imports` pointing at the project's tsconfig.json file.
 
-If a project has multiple tsconfigs, or if some projects in the monorepo use a different structure, you may need to manually run `flub modify fluid-imports` multiple times.
+If some projects in the monorepo use a different structure, you may list all of the possible tsconfig.json file locations. `flub modify fluid-imports` will only report an error if none of the tsconfig.json paths listed are found. Alternatively, manually run `flub modify fluid-imports` multiple times.
 
 Most monorepo workspace managers have a way to execute a command for each package in the workspace. However, an alternative is to use [manypkg](https://github.com/Thinkmill/manypkg#manypkg-exec-cli-command), which understands yarn, pnpm, and npm workspaces. To use it, install the manypkg cli globally:
 
@@ -56,10 +57,10 @@ Most monorepo workspace managers have a way to execute a command for each packag
 npm install --global @manypkg/cli
 ```
 
-Once installed, you can run a command like the following from the root of your workdspace to update the imports for multiple projects:
+Once installed, you can run a command like the following from the root of your workspace to update the imports for multiple projects:
 
 ```shell
-manypkg exec flub modify fluid-imports --tsconfigs tsconfig.json
+manypkg exec flub modify fluid-imports --tsconfigs tsconfig.json src/tsconfig.json test/tsconfig.json one-off/tsconfig.json
 ```
 
 ## Advanced options
