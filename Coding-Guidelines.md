@@ -270,6 +270,69 @@ The prevailing convention is to use `Object.keys()` when iterating or copying da
 
 Note that it is expected that private metadata attached via `symbol` keys will be elided when iterated, copied, transmitted, or persisted.
 
+### Named arguments
+
+#### ✔ PREFER ‘named arguments’ for extensible initialization/configuration APIs
+
+While JavaScript lacks direct support for "named arguments", it is possible to them by using an object literal "property bags":
+
+```typescript
+server.connect({ url: string, port: number, compression: Compression });
+```
+
+Use of the "named arguments" style is a balance between legibility/extensibility and developer convenience.
+In general, "named arguments" should be _preferred_ when...
+
+-   An API is often invoked with a large number of parameters, especially when many of those parameters share the same type(s) (e.g., `init(3, 300, 4, 7)`).
+-   An API accepts multiple optional arguments.
+-   An API is likely to benefit from future extensibility (e.g., new options).
+
+In general, "named arguments" should be _avoided_ when...
+
+-   An API accepts a small number of parameters that are believed to be fixed.
+    -   An anti-example would be use named arguments for `.slice({ start: 0, end: 10 })`.
+        For frequently used APIs with small numbers of arguments, client developers prefer a well-understood convention.
+
+Note: the use of "named arguments" can have performance implications, as it requires an object allocation for each call.
+Generally, this is not an issue for our exposed API surface, but internal APIs which are performance-critical should carefully consider if the costs of this pattern outweigh the benefits.
+
+Avoid using combinations of property bags when using this pattern.
+Prefer a single object, unless there is a clear logical division between the bags.
+The use of multiple property bags makes it confusing for a caller to understand/remember where an individual argument goes.
+
+**Bad**:
+
+```typescript
+function foo(someProps: FooProps1, moreProps: FooProps2) {...}
+```
+
+Never pass a bag on to another function.
+This may overexpose members of the bag and/or lead to coupling of the two functions.
+Prefer to destructure the bag immediately in the function to reduce this temptation and also to reduce repetition.
+
+**Good**:
+
+```typescript
+function foo(props: IFooProps) {
+	const { prop1 } = props;
+	bar(prop1);
+}
+```
+
+```typescript
+function foo({ prop1 }: IFooProps) {
+	bar(prop1);
+}
+```
+
+**Bad**:
+
+```typescript
+function foo(props: IFooProps) {
+	bar(props);
+}
+```
+
 ### Errors
 
 #### ✔ DO limit runtime error checking to non-obvious/hard to diagnose errors
