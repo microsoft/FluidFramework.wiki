@@ -7,7 +7,7 @@
 * [Submitting Bugs and Feature Requests](https://github.com/microsoft/FluidFramework/wiki/Submitting-Bugs-and-Feature-Requests)
 * [Contributing to the Repo](https://github.com/microsoft/FluidFramework/wiki/Contributing)
   * [Repo Basics](https://github.com/microsoft/FluidFramework/wiki/Repo-Basics)
-  * [Common Workflows and Patterns](https://github.com/microsoft/FluidFramework/wiki/Common-Workflows-and-Patterns)
+  * [Common Workflows and Patterns](https://github.com/microsoft/FluidFramework?tab=readme-ov-file#common-workflows-and-patterns)
   * [Managing dependencies](https://github.com/microsoft/FluidFramework/wiki/Managing-dependencies)
   * [Client Code](https://github.com/microsoft/FluidFramework/wiki/Client)
   * [Server Code](https://github.com/microsoft/FluidFramework/wiki/Server)
