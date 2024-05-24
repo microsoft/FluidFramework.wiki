@@ -37,7 +37,7 @@ Any changes to the `@fluidframeworks/protocol-definitions` package must be vette
 Any changes to the `@fluidframeworks/container-definitions` package or the `@fluidframeworks/driver-definitions` package should be made backwards compatible with the runtime both ways.
 - Changes to interfaces that are implemented by loader/container or driver objects: the implementations should satisfy the previous version's interface as well.  This helps new loader work with old runtime.
 - Changes to interfaces that are implemented by runtime objects: the implementations should satisfy the previous version's interface as well.  This helps new runtime work with old loader.
-Changes to interfaces that represent data shared between runtime and loader: code referencing these should handle both the old format and the new.  Typically this can be done at the point of first encountering that data to minimize downstream places to change.  So the producing code should create something satisfying both the old and new interfaces, and the consuming code should convert old to new if needed when first seeing this object.
+- Changes to interfaces that represent data shared between runtime and loader: code referencing these should handle both the old format and the new.  Typically this can be done at the point of first encountering that data to minimize downstream places to change.  So the producing code should create something satisfying both the old and new interfaces, and the consuming code should convert old to new if needed when first seeing this object.
 
 ### Runtime Definitions
 
