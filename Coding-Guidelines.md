@@ -155,6 +155,34 @@ This document is not intended to be a style guide, but when questions of style a
 -   Use `PascalCase` for enum values.
 -   Use `camelCase` for function, property, and variable names.
 
+#### ✘ DO NOT prefix interfaces with `I`
+
+While a common convention in some codebases, this naming convention has a few notable downsides:
+
+-   `interface`s and `type`s are often used interchangeably, and changing an existing entity between the two is common in refactoring.
+    Renaming an item each time its underlying kind changes is needlessly disruptive.
+-   `I` prefixing encourages naming an interface for its implementation, rather than deriving implementation names from their semantic contracts (i.e. interfaces).
+
+When introducing an interface with a single implementation (e.g., to hide implementation details from an API), prefer postfixing the implementation rather than prefixing the interface. E.g.,
+
+Prefer
+
+```typescript
+export interface Foo {...}
+
+class FooImplementation implements Foo {...}
+```
+
+Over
+
+```typescript
+export interface IFoo {...}
+
+class Foo implements IFoo {...}
+```
+
+This allows the public thing (the interface) to have the nice semantic name, and the private implementation detail is burdened with the more nuanced naming.
+
 #### ✔ DO optimize discoverability in IntelliSense
 
 Think hard about the first word people will try typing in the code editor when they explore the feature area.
