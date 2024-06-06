@@ -347,6 +347,48 @@ User errors should by signaled by throwing an instance of `Error`, `TypeError`, 
 
 -   See the [@fluidframework/core-interfaces](https://github.com/microsoft/FluidFramework/blob/main/packages/common/core-interfaces/src/error.ts) package for some example Error subclasses used frequently across the framework.
 
+### Events
+
+#### ✔ DO use the types and conventions shared across the framework codebase
+
+Consistency is valuable for presenting a legible API.
+Please don't reinvent the wheel.
+Wherever possible, leverage the eventing libraries exported by the [core-interfaces](https://github.com/microsoft/FluidFramework/blob/main/packages/common/core-interfaces/src/events.ts) package.
+
+When this is impractical...
+
+#### ✔ DO adopt EventEmitter’s on/off pattern for register/deregistering event listeners
+
+The prevailing convention among JavaScript frameworks is to adopt EventEmitter’s on/off pattern for register/deregistering event listeners. 
+The “on” method should be strongly typed over the events known to the emitter (e.g. via https://43081j.com/2020/11/typed-events-in-typescript).
+It should only allow registrations for known event names, and the corresponding listener functions should be required to have compatible parameters. 
+
+#### ✘ AVOID exposing the full EventEmitter interface 
+
+While subclassing the EventEmitter type may be a convenient way to implement on/off, it also publicly exposes methods that are intended for private use by the event producer (not the consumer).
+
+The methods recommended for event consumers are: 
+-   on 
+-   off 
+-   once 
+ 
+Other capabilities, such as the ability to emit events, enumerate listeners, detect additional and removal of listeners, etc. should be privately held by the producer. 
+
+#### ✔ DO keep event listener parameters simple
+
+Include parameters that capture data which is going away (e.g. “previousValue” for a “change” event).
+Don’t include parameters that can be easily read from the emitting object itself (e.g. “newValue”).
+Likewise, don’t include the object emitting the event as a parameter in the listener (e.g. “sender”, “target”); it is easy for the consumer to capture the emitter in the event listener function if they need to. 
+ 
+#### ✘ DO NOT remove, re-order or inspect events as the emitter
+
+A subscriber of an event should be able to assume that their event remains registered until they deregister it themselves.
+Registered events should always fire in the order that they were registered.
+Though relying on the ordering is often an anti-pattern, a consistent ordering is nonetheless expected by consumers and should be preserved. 
+ 
+The emitter should not have any behavior (other than recording/removing the listener) when a listener is registered/deregistered.
+It should also avoid enumerating or counting its registered listeners. 
+
 ### Documentation
 
 We leverage TSDoc syntax for TypeScript API-level source code documentation.
