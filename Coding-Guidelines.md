@@ -163,17 +163,17 @@ While a common convention in some codebases, this naming convention has a few no
     Renaming an item each time its underlying kind changes is needlessly disruptive.
 -   `I` prefixing encourages naming an interface for its implementation, rather than deriving implementation names from their semantic contracts (i.e. interfaces).
 
-When introducing an interface with a single implementation (e.g., to hide implementation details from an API), prefer postfixing the implementation rather than prefixing the interface. E.g.,
+When introducing an interface with a single implementation (e.g., to hide implementation details from an API), prefer prefixing/postfixing the implementation rather than prefixing the interface. E.g.,
 
-Prefer
+Prefer...
 
 ```typescript
 export interface Foo {...}
 
-class FooImplementation implements Foo {...}
+class DefaultFoo implements Foo {...}
 ```
 
-Over
+instead of...
 
 ```typescript
 export interface IFoo {...}
