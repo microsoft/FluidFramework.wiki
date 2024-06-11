@@ -161,7 +161,7 @@ While a common convention in some codebases, this naming convention has a few no
 
 -   `interface`s and `type`s are often used interchangeably, and changing an existing entity between the two is common in refactoring.
     Renaming an item each time its underlying kind changes is needlessly disruptive.
--   `I` prefixing encourages naming an interface for its implementation, rather than deriving implementation names from their semantic contracts (i.e. interfaces).
+-   `I` prefixing encourages naming an interface for its implementation, rather than deriving implementation names from their semantic contracts (i.e., interfaces).
 
 When introducing an interface with a single implementation (e.g., to hide implementation details from an API), prefer prefixing/postfixing the implementation rather than prefixing the interface. E.g.,
 
@@ -242,7 +242,7 @@ Examples include:
 Packages that are versioned separately for the end user’s convenience.
 
 For example, `eslint` is versioned independently from its various plugins.
-This helps to clearly differentiate architectural changes from content (i.e. rules) changes that might affect the user.
+This helps to clearly differentiate architectural changes from content (i.e., rules) changes that might affect the user.
 
 Note that if the incentive for partitioning into multiple packages is bundle size or IntelliSense clutter, you probably have a different problem.
 
@@ -388,7 +388,7 @@ When this is impractical...
 #### ✔ DO adopt EventEmitter’s on/off pattern for register/deregistering event listeners
 
 The prevailing convention among JavaScript frameworks is to adopt EventEmitter’s on/off pattern for register/deregistering event listeners. 
-The “on” method should be strongly typed over the events known to the emitter (e.g. via https://43081j.com/2020/11/typed-events-in-typescript).
+The “on” method should be strongly typed over the events known to the emitter (e.g., via https://43081j.com/2020/11/typed-events-in-typescript).
 It should only allow registrations for known event names, and the corresponding listener functions should be required to have compatible parameters. 
 
 #### ✘ AVOID exposing the full EventEmitter interface 
@@ -404,9 +404,9 @@ Other capabilities, such as the ability to emit events, enumerate listeners, det
 
 #### ✔ DO keep event listener parameters simple
 
-Include parameters that capture data which is going away (e.g. “previousValue” for a “change” event).
-Don’t include parameters that can be easily read from the emitting object itself (e.g. “newValue”).
-Likewise, don’t include the object emitting the event as a parameter in the listener (e.g. “sender”, “target”); it is easy for the consumer to capture the emitter in the event listener function if they need to. 
+Include parameters that capture data which is going away (e.g., “previousValue” for a “change” event).
+Don’t include parameters that can be easily read from the emitting object itself (e.g., “newValue”).
+Likewise, don’t include the object emitting the event as a parameter in the listener (e.g., “sender”, “target”); it is easy for the consumer to capture the emitter in the event listener function if they need to. 
  
 #### ✘ DO NOT remove, re-order or inspect events as the emitter
 
