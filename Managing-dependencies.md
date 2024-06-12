@@ -47,7 +47,7 @@ There are a few tools we use to help manage dependencies in the repo:
 - [npm-check-updates](https://github.com/raineorshine/npm-check-updates) (ncu).
 - Our own [`flub modify lockfile` command](https://github.com/microsoft/FluidFramework/blob/main/build-tools/packages/build-cli/docs/modify.md#flub-modify-lockfile)
 
-`pnpm` can do most things, but `ncu` offers finer-grain control over the updates. Some packages also don't use pnpm, which means ncu is the better option for those packages. `flub modify lockfile` is pretty surgical, since it expects a specific dependency name and version; it's particularly useful to address CVEs that require us to update a specific dependency that is not a direct dependency of our packages, as described further down in [Upgrade transitive dependencies](#upgrading-transitive-dependencies).
+`pnpm` can do most things, but `ncu` offers finer-grain control over the updates. Some packages also don't use pnpm, which means ncu is the better option for those packages. `flub modify lockfile` is pretty surgical, since it expects a specific dependency name and version; it's particularly useful to address CVEs that require us to update a specific dependency that is not a direct dependency of our packages, as described further down in [Upgrading transitive dependencies](#upgrading-transitive-dependencies).
 
 ### "Safe"/lockfile-only upgrades
 
