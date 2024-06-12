@@ -41,7 +41,13 @@ At some point, you'll need to update dependencies in the repo to a new version. 
 
 We try to express the relative safety of an upgrade type with the dependency range we use with that dependency in package.json. For example, most of our dependencies are safe to update to new minor versions, so we use caret (`^`) dependency ranges in package.json. However, some of our dependencies, like eslint and typescript, are only safe to update to new patch versions, so we use tilde (`~`) dependency ranges for them.
 
-There are two tools we use to help manage dependencies in the repo: [pnpm](https://pnpm.io/) and [npm-check-updates](https://github.com/raineorshine/npm-check-updates) (ncu). pnpm can do most things, but ncu offers finer-grain control over the updates. Some packages also don't use pnpm, which means ncu is the better option for those packages.
+There are a few tools we use to help manage dependencies in the repo:
+
+- [pnpm](https://pnpm.io/)
+- [npm-check-updates](https://github.com/raineorshine/npm-check-updates) (ncu).
+- Our own [`flub modify lockfile` command](https://github.com/microsoft/FluidFramework/blob/main/build-tools/packages/build-cli/docs/modify.md#flub-modify-lockfile)
+
+`pnpm` can do most things, but `ncu` offers finer-grain control over the updates. Some packages also don't use pnpm, which means ncu is the better option for those packages. `flub modify lockfile` is pretty surgical, since it expects a specific dependency name and version; it's particularly useful to address CVEs that require us to update a specific dependency that is not a direct dependency of our packages, as described further down in [Upgrade transitive dependencies](#upgrade-transitive-dependencies).
 
 ### "Safe"/lockfile-only upgrades
 
@@ -89,6 +95,17 @@ pnpm update typescript -r --latest
 #### With npm-check-updates
 
 TODO
+
+### Upgrading transitive dependencies
+
+Sometimes we need to update a particular transitive dependency to a version that is already supported by the semver range dependency declared by its direct dependent package, and we want to make it a super-targeted changed that does not update anything else, to minimize risk.
+A common example of this is when we need to address a CVE by updating a transitive dependency to its lastest patch.
+
+We wrote the [`flub modify lockfile` command](https://github.com/microsoft/FluidFramework/blob/main/build-tools/packages/build-cli/docs/modify.md#flub-modify-lockfile) to help in this scenario.
+You can run `flub modify lockfile --help` (if you have installed `flub` globally; otherwise prepend `npx` to that command) to see its documentation and how to use it.
+
+Note that the way it works as of 2024-06-12, it will only be useful if the target version of the dependency we want to update is already supported by the semver range declared by the package(s) that depends on it.
+If that's not the case, we might need to look for alternatives, like a more permanent pnpm override in `package.json` or updating the parent dependency(ies).
 
 ## Upgrading Fluid dependencies
 
