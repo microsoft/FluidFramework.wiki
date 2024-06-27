@@ -220,6 +220,10 @@ or...
 type SpecialMap<Key, Value> = ...
 ```
 
+#### ✔ DO name functions using verb phrases
+Naming functions, methods, callbacks, etc. using verb phrases helps to differentiate semantic objects from semantic actions at-a-glance.
+E.g., prefer `createFoo()` over `foo()`.
+
 #### ✔ DO optimize discoverability in IntelliSense
 
 Think hard about the first word people will try typing in the code editor when they explore the feature area.
