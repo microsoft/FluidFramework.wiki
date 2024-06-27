@@ -521,11 +521,11 @@ See: <https://api-extractor.com/pages/tsdoc/tag_sealed/>
 
 ##### \@sealed: Guidance
 
-Use this to document a class or class member that is not intended to be extended by a child class.
+Use this to document a class, interface, or member that is not intended to be implemented/extended by external users.
 
 Note: the TypeScript compiler will not enforce this, and neither does API-Extractor (though they have stated they might in the future).
 
-If you wish to explicitly annotate an API as extendable, use the [@virtual](#virtual) tag.
+**Corollary**: If you wish to explicitly annotate an API member as expressly intended to be externally implemented/extended, use the [@virtual](#virtual) tag.
 
 ##### Examples
 
