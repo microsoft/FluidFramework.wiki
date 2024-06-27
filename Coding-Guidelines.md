@@ -198,7 +198,7 @@ export function sort<T>(input: T[]);
 
 But in general, if you can provide useful semantics in a type name, you should.
 
-And remember to document the parameters using a [@typeParam TSDoc comment block](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#typeparam).
+And remember to document the parameters using a [@typeParam](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#typeparam) TSDoc comment block.
 
 #### ✔ DO prefix type parameters with T
 
