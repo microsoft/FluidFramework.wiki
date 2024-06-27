@@ -198,9 +198,11 @@ export function sort<T>(input: T[]);
 
 But in general, if you can provide useful semantics in a type name, you should.
 
+And remember to document the parameters using a [@typeParam TSDoc comment block](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#typeparam).
+
 #### ✔ DO prefix type parameters with T
 
-The T prefix is industry-standard and is helpful in allowing developers to easily differentiate type parameters from other types at-a-glance.
+The `T` prefix is industry-standard and is helpful in allowing developers to easily differentiate type parameters from other types at-a-glance.
 
 Prefer...
 
@@ -221,6 +223,7 @@ type SpecialMap<Key, Value> = ...
 ```
 
 #### ✔ DO name functions using verb phrases
+
 Naming functions, methods, callbacks, etc. using verb phrases helps to differentiate semantic objects from semantic actions at-a-glance.
 E.g., prefer `createFoo()` over `foo()`.
 
