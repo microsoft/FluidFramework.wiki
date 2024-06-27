@@ -183,6 +183,43 @@ class Foo implements IFoo {...}
 
 This allows the public thing (the interface) to have the nice semantic name, and the private implementation detail is burdened with the more nuanced naming.
 
+#### ✔ DO name type parameters when non-trivial
+
+In general, give type parameters full names, rather than just typing T.
+E.g., prefer `TFoo` to `T`.
+
+In trivial cases, or when the type parameter is simply passed through to another type, `T` by itself is allowed.
+E.g.
+```typescript
+// It's clear from context that the type here corresponds to the elements of the array.
+// Using `TElement` isn't necessary.
+export function sort<T>(input: T[]);
+```
+
+But in general, if you can provide useful semantics in a type name, you should.
+
+#### ✔ DO prefix type parameters with T
+
+The T prefix is industry-standard and is helpful in allowing developers to easily differentiate type parameters from other types at-a-glance.
+
+Prefer...
+
+```typescript
+type SpecialMap<TKey, TValue> = ...
+```
+
+instead of...
+
+```typescript
+type SpecialMap<TKey, TValue> = ...
+```
+
+or...
+
+```typescript
+type SpecialMap<K, V> = ...
+```
+
 #### ✔ DO optimize discoverability in IntelliSense
 
 Think hard about the first word people will try typing in the code editor when they explore the feature area.
