@@ -3,7 +3,7 @@
 Release tags are [TSDoc Modifier tags](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#modifier-tags) that can be used to explicitly denote the stability guarantees associated with an API and who should be using it.
 Each release tag has its own associated stability guarantees that dictate when and how [breaking changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes) are permitted.
 
-Note: at most one release tag may appear within a single TSDoc comment.
+Note: at most one release tag may appear within a single TSDoc comment except where custom [@legacy](#legacy) is used that requires exactly two.
 
 # [@public](https://api-extractor.com/pages/tsdoc/tag_public/)
 
@@ -39,21 +39,46 @@ For this reason, they should not be used in production scenarios.
 
 # [@alpha](https://api-extractor.com/pages/tsdoc/tag_alpha/)
 
-We currently reserve the `@alpha` tag for APIs that are currently in use by known partners (with previous agreement), but which we do not plan to support long term.
-The intention over time is to further refine our public API surface and to help those partners migrate to it.
-
-It is important to note that this is a deviation from typical meanings of `alpha`.
-As we migrate partners off of these APIs, we may eventually reclaim the `@alpha` tag for a more traditional meaning.
-But for now, this tag means something special to the Fluid Framework.
+APIs tagged with `@alpha` are APIs for which we are actively seeking feedback. Customers are welcome to try it and provide feedback. However, a _alpha_ API should NOT be used in production, because it will likely be changed or removed in a future version.
 
 ## Guidance
 
-An API should generally only be marked as `@alpha` if it is referenced by an existing `@alpha` API (i.e. when `api-extractor` reports that you need to add it), or as needed to otherwise fulfill our support commitment to our partners. 
+An API should generally be marked as `@alpha` when part of an experiment. It should be part of an agreed-upon plan including direct customer engagement to help evaluate the API in preparation for eventual promotion to `@beta` or removal.
 
 ## Stability Guarantees
 
-The agreement we have come to with our internal (Microsoft) partners is that we reserve the right to make breaking changes to our `@alpha` APIs in `minor` releases, but not in `patch` releases.
-Our current release process has us shipping `minor` releases from regularly cut release branches, so breaking changes to `@alpha` APIs may be made directly on the `main` branch.
+We do not make an explicit stability guarantees for `@alpha` APIs.
+For this reason, they should not be used in production scenarios.
+
+# @legacy
+
+`@legacy` is a custom tag for APIs that were in use during Fluid Framework v1.x and remain supported while use is migrated away. No additional features are expected to show up under `@legacy`.
+
+There are two classes of legacy support: `+@public` and `+@alpha`
+
+## @legacy+@public
+
+These APIs are stable with the same guarantees as regular [`@public`](#public).
+
+## @legacy+@alpha
+
+We currently reserve the `@legacy+@alpha` tag combo for APIs that are currently in use by known partners (with previous agreement), but which we do not plan to support long term.
+The intention over time is to further refine our public API surface and to help those partners migrate to it.
+
+It is important to note that this is a deviation from typical meanings of `alpha`.
+
+## @legacy+@beta
+
+There is no use case for `@legacy+@beta` at this time and the combo should not be used.
+
+## Guidance
+
+An API should generally only be marked as `@legacy` if it is referenced by an existing `@legacy` API (i.e. when `api-extractor` reports that you forgot to export it), or as needed to otherwise fulfill our support commitment to our partners.
+
+## Stability Guarantees
+
+The agreement we have come to with our internal (Microsoft) partners is that we reserve the right to make breaking changes to our `@legacy+@alpha` APIs in `minor` releases, but not in `patch` releases.
+Our current release process has us shipping `minor` releases from regularly cut release branches, so breaking changes to `@legacy+@alpha` APIs may be made directly on the `main` branch.
 
 - Remember to always add a [changeset](https://github.com/microsoft/FluidFramework/wiki/Changesets) when making breaking changes!
 
