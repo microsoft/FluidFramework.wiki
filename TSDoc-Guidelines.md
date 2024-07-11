@@ -263,7 +263,7 @@ Especially for complex generic types, this can be incredibly helpful for providi
 
 In this example, we are constraining type parameter `T` to `Foo`, a type we have imported from elsewhere that is already documented.
 
-In this case, we only need the `@typeParameter` tag if there is any additional type-level context a user of the API would need to know that is not already encapsulated by `Foo`'s type documentation. If no additional context is needed, the `@typeParameter` block can be omitted!
+In this case, we only need the `@typeParam` tag if there is any additional type-level context a user of the API would need to know that is not already encapsulated by `Foo`'s type documentation. If no additional context is needed, the `@typeParam` block can be omitted!
 
 ```typescript
 /**
@@ -688,6 +688,10 @@ public get clicked(): Event {
     ...
 }
 ```
+
+#### \@experimental
+
+`@experimental` is not supported within Fluid Framework at this time and should not be used.
 
 #### Release Tags
 
