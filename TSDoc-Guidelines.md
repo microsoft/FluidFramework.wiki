@@ -549,6 +549,32 @@ export class Foo {
 }
 ```
 
+#### \@system
+
+Indicates that type is not to be directly imported from outside of Fluid Framework. It supersedes release tags' expressions of stability as it may be changed at any time.
+
+##### \@system: Guidance
+
+Use this to document an interface or type that is not intended to be referenced by external users. It may play a part in connecting two Fluid Framework APIs or be a support utility type in cases that users do not need to inspect the type. These are often collateral from api-extractor rule ["ae-forgotten-export"](https://api-extractor.com/pages/messages/ae-forgotten-export/).
+
+These are best placed within an `Internal*` namespace that itself is tagged as `@system`.
+
+##### Examples
+
+```typescript
+/**
+ * @system
+ * @public
+ */
+export namespace InternalTypes {
+	/**
+	 * @system
+	 * @public
+	 */
+	export interface DoNotLookHere {}
+}
+```
+
 #### \@virtual
 
 See: <https://api-extractor.com/pages/tsdoc/tag_virtual/>
