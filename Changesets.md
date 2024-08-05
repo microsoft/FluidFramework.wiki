@@ -27,7 +27,8 @@ This is useful because it breaks change tracking into two steps:
 1. Adding a changeset - can be done in a PR, by a contributor, while the change is fresh in their mind.
 2. Releasing/versioning - combines all changesets and writes changelogs, which can then be reviewed in aggregate.
 
-**Note**: The default changesets workflow and tools, which we are using, include the "bump type" (`major` | `minor` | `patch`) for each package in the changeset. **Within the FluidFramework repo, the bump type is determined by the branch the change is merged to.**
+> [!NOTE]
+> The default changesets workflow and tools, which we are using, include the "bump/release type" (`major` | `minor` | `patch`) for each package in the changeset. **Within the FluidFramework repo, the bump type is determined by the branch the change is merged to.** Practically speaking, this means most changesets are `minor` changes.
 
 ## Terminology
 
@@ -37,19 +38,35 @@ This is useful because it breaks change tracking into two steps:
 
 **Release** – A version of a package or release group that has been published to public npm. Importantly, our releases can contain multiple packages in the case of release groups.
 
-**Changelog** – A file that is typically included in a package that lists the changes per version of the package. Typically called CHANGELOG.md. Sometimes this is just a list of commits, but it’s more useful when organized around things customers care about: new features, major improvements, breaking changes, etc. Example changelog: https://github.com/microsoft/FluidFramework/blob/main/packages/runtime/container-runtime/CHANGELOG.md
+**(Per-package) Changelog** – A file that is typically included in a package that lists the changes per version of the package. Typically called CHANGELOG.md. Sometimes this is just a list of commits, but it’s more useful when organized around things customers care about: new features, major improvements, breaking changes, etc. Example changelog: https://github.com/microsoft/FluidFramework/blob/main/packages/runtime/container-runtime/CHANGELOG.md
 
 **Release notes** – A curated collection of all the changes in a particular release, including new features, breaking changes, and deprecations. Because we release multiple packages (dozens at a time in the case of client), we can’t expect people to read the individual changes in each package. Release notes are critical because they aggregate the changes across packages into a readable, useful format. Example release notes: https://github.com/microsoft/FluidFramework/releases/tag/client_v2.0.0-internal.3.0.0
 
 ## Changesets and CI
 
-Changesets are not fully automated yet. For now, **PRs that need changesets are manually identified and labeled with the `changeset-required` label.** If the PR is labeled `changeset-required` (only added manually at this point), then it will be checked for a changeset. If one is missing, then a comment will be added to the PR saying that a changeset is needed, including a link to this documentation.
+Changesets are not fully automated yet. ~~For now, **PRs that need changesets are manually identified and labeled with the `changeset-required` label.** If the PR is labeled `changeset-required` (only added manually at this point), then it will be checked for a changeset. If one is missing, then a comment will be added to the PR saying that a changeset is needed, including a link to this documentation.~~
 
-## A note about tools
+## Additional metadata
 
-We intentionally use as little custom tooling as possible in our implementation of changesets. We are re-using some of the changesets CLI and the schema they defined, even though it does not match our needs fully. This is an intentional choice motivated by two things: (1) developing and maintaining custom tooling is costly and (2) our needs remain quite dynamic, and it is foolish to believe we know enough about our needs to invest heavily in custom tools and "get it right." Rather, we are using the tools as they are so that we can more quickly learn.
+We support additional metadata in our changesets. This is not supported by any changeset-ecosystem tools; it is a custom addition that we use in our own tooling. The additional metadata is provided in a _second front matter section_ under the first. For example:
 
-You should not read this, though, as a reason to not complain about friction with the tools! We need to know what works and what doesn't so we can make better decisions about what customizations we _should_ invest in. So please share your feedback about those rough edges with us!
+```md
+---
+"@myproject/cli": minor
+"@myproject/core": minor
+---
+---
+section: fix
+includeInReleaseNotes: false
+highlight: true
+---
+
+Change all the things
+
+More exposition.
+```
+
+All of this metadata is optional, and only some of it will be automatically provided by the tools. This metadata is primarily intended to help with the generation of release notes.
 
 ## Adding a changeset to a PR
 
