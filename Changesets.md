@@ -1,6 +1,6 @@
 # Changesets
 
-_Last updated June 7 2023_
+_Last updated August 5 2024_
 
 We use a modified version of the [changesets][] workflow to track changes that we want to communicate to customers or partners.
 
