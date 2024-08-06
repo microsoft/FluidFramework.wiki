@@ -28,7 +28,7 @@ This is useful because it breaks change tracking into two steps:
 2. Releasing/versioning - combines all changesets and writes changelogs, which can then be reviewed in aggregate.
 
 > [!NOTE]
-> The default changesets workflow and tools, which we are using, include the "bump/release type" (`major` | `minor` | `patch`) for each package in the changeset. **Within the FluidFramework repo, the bump type is determined by the branch the change is merged to.** Practically speaking, this means most changesets are `minor` changes.
+> The default changesets workflow and tools, which we are using, include the "bump/release type" (`major` | `minor` | `patch`) for each package in the changeset. **Within the FluidFramework repo, the bump type is determined by the branch the change is merged to.** Practically speaking, this means most changesets are `minor` changes. **If you use the tools we provide, this metadata will be filled out for you automatically.**
 
 ## Terminology
 
@@ -67,6 +67,10 @@ More exposition.
 ```
 
 All of this metadata is optional, and only some of it will be automatically provided by the tools. This metadata is primarily intended to help with the generation of release notes.
+
+### Release note sections
+
+The release note sections are configured [in fluidBuild.config.cjs](https://github.com/microsoft/FluidFramework/blob/main/fluidBuild.config.cjs#L555-L563) in the root of the repo. The sections may change release-to-release as our needs change.
 
 ## Adding a changeset to a PR
 
