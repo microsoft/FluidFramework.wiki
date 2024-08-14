@@ -41,4 +41,4 @@ Check policy does not handle:
 
 # Example
 
-PR [#21725: feat(client): JsonSerializable and JsonDeserialized](https://github.com/microsoft/FluidFramework/pull/21725/files#diff-a2e4223bcc57842511dab9c50e5ef1b49b7d192c7d4c2871118ca6f65f7ae033) shows how "./beta" support is added to `@fluidframework/core-interfaces` that has legacy support. "./beta" was added to "package.json" and "mainEntryPointFilePath" was updated in "api-extractor/api-extractor.current.json" manually. Other API support changes made to "README.md", "package.json", and "api-extractor/api-extractor-lint-beta*" files were made by policy check and full build.
+PR [#22208: build(client): add @beta support to core-interfaces](https://github.com/microsoft/FluidFramework/pull/22208/files) shows how "./beta" support is added to `@fluidframework/core-interfaces` that has legacy support. "./beta" was added to "package.json" and "mainEntryPointFilePath" was updated in "api-extractor/api-extractor.current.json" manually. Other API support changes made to "README.md", "package.json", and "api-extractor/api-extractor-lint-beta*" files were made by policy check and `build:readme` (both part of full build).
