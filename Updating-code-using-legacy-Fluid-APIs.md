@@ -68,3 +68,11 @@ manypkg exec flub modify fluid-imports --tsconfigs tsconfig.json src/tsconfig.js
 ## Advanced options
 
 You may want to update imports from only some Fluid Framework packages. To do this, use the `--packageRegex` flag. Only packages matching the expression will have their imports updated.
+
+## Limitations
+
+There are handful of things that tool will not handle:
+
+- Unnamed "all" imports. For example, `import * from "fluid-framework"`.
+- Re-exports. For example, `export { Tree } from "fluid-framework"`.
+- Matching source formatting. After running the tool, use any formatter like `Prettier` to update any modifications to conform.
