@@ -14,7 +14,7 @@ In version 2.0.0-rc.3.0.0 and beyond, that import statement should be updated to
 import { ContainerRuntime } from "@fluidframework/container-rutime/legacy";
 ```
 
-_Note: The `./legacy` entry point was added in version 2.0.0-rc.3.0.0, but all exports are still available via the default entry point. Starting in version 2.0.0-rc.4.0.0, the exports are removed from the default entry point. This means you can upgrade to the latest patch release of RC3 - 2.0.0-rc.3.0.7 as of this writing - without any import changes, then update imports any time before updating to 2.0.0-rc.4.0.0._
+_Note: The `./legacy` entry point was added in version 2.0.0-rc.3.0.0, but all exports were still available via the default entry point. This means you can upgrade to the latest patch release of RC3 thru RC5 - without any import changes, then update imports any time before updating to 2.0.0 that requires use of additional path specification. (In early versions of RC4, 2.0.0-rc.4.0.x, and RC5, 2.0.0-rc.5.0.x, the exports were removed from the default entry point. In the latest RC4 and RC5 patches all exports were restored to the default entry point.)_
 
 The Fluid Framework provides a tool to automate the rewriting of imports in your source files based on the current Fluid Framework packages installed. This command-line tool is distributed as part of the @fluid-tools/build-cli package.
 
@@ -75,4 +75,5 @@ There are handful of things that tool will not handle:
 
 - Unnamed "all" imports. For example, `import * from "fluid-framework"`.
 - Re-exports. For example, `export { Tree } from "fluid-framework"`.
+- Dynamic import or require. For example, `import("fluid-framework")`.
 - Matching source formatting. After running the tool, use any formatter like `Prettier` to update any modifications to conform.
