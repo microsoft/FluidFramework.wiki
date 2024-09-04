@@ -6,7 +6,7 @@ There are two implementations of the Fluid Service we use for development, and t
 
 The only pre-requisite for building and running Tinylicious is:
 
-* [Node v14.x](https://nodejs.org/en/download/)
+* [Node.js](https://nodejs.org/en/download/) (version 18 or higher is required)
   * We recommend using nvm (for [Windows](https://github.com/coreybutler/nvm-windows) or
 [MacOS/Linux](https://github.com/nvm-sh/nvm)) to install Node.js, in case you find yourself needing to install different
 versions of Node.js side-by-side.
