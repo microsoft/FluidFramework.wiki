@@ -119,7 +119,7 @@ function move(xOffset: number, yOffset: number) {
 
 ### Line Breaks
 
-Because source-code comments are frequently line-broken based on some maximal line length, TSDoc comments are parsed as follows by API-Documenter:
+Because source-code comments are frequently line-broken based on some maximal line length, TSDoc comments are parsed as follows:
 
 -   Adjacent lines (lines separated by exactly 1 newline) are rendered on **the same line**
 -   Lines separated by 2 or more newlines are rendered as separate paragraphs (with a break between them)
