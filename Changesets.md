@@ -46,9 +46,9 @@ This is useful because it breaks change tracking into two steps:
 
 Changesets are not fully automated yet. ~~For now, **PRs that need changesets are manually identified and labeled with the `changeset-required` label.** If the PR is labeled `changeset-required` (only added manually at this point), then it will be checked for a changeset. If one is missing, then a comment will be added to the PR saying that a changeset is needed, including a link to this documentation.~~
 
-## Additional metadata
+## Custom metadata
 
-We support additional metadata in our changesets. This is not supported by any changeset-ecosystem tools; it is a custom addition that we use in our own tooling. The additional metadata is provided in a _second front matter section_ under the first. For example:
+We support additional custom metadata in our changesets. **This is not supported by any changeset-ecosystem tools;** it is a custom addition that we use in our own tooling. The additional metadata is provided in a _second front matter section_ under the first. For example:
 
 ```md
 ---
@@ -71,6 +71,22 @@ All of this metadata is optional, and only some of it will be automatically prov
 ### Release note sections
 
 The release note sections are configured [in fluidBuild.config.cjs](https://github.com/microsoft/FluidFramework/blob/main/fluidBuild.config.cjs#L555-L563) in the root of the repo. The sections may change release-to-release as our needs change.
+
+## Changesets that apply to no packages
+
+Sometimes we have information that needs to be in the release notes but doesn't apply to any packages. An example of this is when you delete a package. The package is deleted, so there's no package to associate the changeset with. However, such changes are likely relevant for the release notes so customers know the packages were deleted. To accomodate this, we support changesets with an empty metadata section:
+
+```md
+---
+---
+---
+section: other
+---
+
+This changeset will be included in the release notes...
+
+...but not the per-package changelogs.
+```
 
 ## Adding a changeset to a PR
 
