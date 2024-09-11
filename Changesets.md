@@ -1,6 +1,6 @@
 # Changesets
 
-_Last updated September 10 2024_
+_Last updated September 11 2024_
 
 We use a modified version of the [changesets][] workflow to track changes that we want to communicate to customers or partners.
 
@@ -48,7 +48,7 @@ Changesets are not fully automated yet. ~~For now, **PRs that need changesets ar
 
 ## Custom metadata
 
-We support additional custom metadata in our changesets. **This is not supported by any changeset-ecosystem tools;** it is a custom addition that we use in our own tooling. The additional metadata is provided in a _second front matter section_ under the first. For example:
+We support additional custom metadata in our changesets. **This is not supported by any changeset-ecosystem tools, including [@changesets/cli](https://www.npmjs.com/package/@changesets/cli);** it is a custom addition that we use in our own tools. The additional metadata is provided in a _second front matter section_ under the first. For example:
 
 ```md
 ---
@@ -67,6 +67,11 @@ More exposition.
 ```
 
 All of this metadata is optional, and only some of it will be automatically provided by the tools. This metadata is primarily intended to help with the generation of release notes.
+
+> [!IMPORTANT]
+> **Our custom metadata is not supported by standard changeset tools, including [@changesets/cli](https://www.npmjs.com/package/@changesets/cli),** which is the core changesets package.
+> Because of this, some of our tools such as `flub generate:changelog` strip the changesets of this metadata before invoking commands like `changeset version`.
+> If the custom metadata is not removed, then it ends up in the changelogs, which messes with the changelog formatting and is also confusing.
 
 ### Release note sections
 
@@ -87,6 +92,9 @@ This changeset will be included in the release notes...
 
 ...but not the per-package changelogs.
 ```
+
+> [!TIP]
+> Standard changeset tools such as [@changesets/cli](https://www.npmjs.com/package/@changesets/cli), which is the core changesets package, silently ignore changesets that apply to no packages (as of version 2.27.8, possibly earlier). This is OK since such changesets are intended to be put into the release notes only, not the per-package changelogs.
 
 ## Adding a changeset to a PR
 
@@ -122,10 +130,6 @@ changelog of the upgraded package for easy reference. For example, a changeset s
 ## Do I need to add a changeset with the change, or can I add it later?
 
 You should add a changeset with every change that should be communicated, even if it is empty. The contents of the changeset can be updated at any time before release, but adding the changeset with the relevant change makes it easier to link commits to changelog entries. The presence of the changeset signals "This change contains something that should be communicated to customers. I may not know exactly what should be written yet, but I know it needs to be communicated." You can always add an empty changeset if you really don't know what to communicate to customers yet.
-
-## When will we release a version using the changesets?
-
-We are aiming for the **2.0.0-internal.5.0.0** major release.
 
 ## More questions?
 
