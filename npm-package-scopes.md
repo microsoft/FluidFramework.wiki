@@ -19,7 +19,7 @@ Packages containing libraries meant **only for use between packages within the F
 @fluid-private
 ----------------
 
-Private packages (i.e. should NOT be published) used internally within the Fluid Framework repo. These packages contain infrastructure that can only be used by the Fluid Framework team. This carries with it a lower commitment to stable APIs because breaking changes can only affect the FluidFramework repository. These packages are not published at all, even internally, except for some exceptions to facilitate validation pipelines.
+Private packages (i.e. should NOT be published) used internally within the Fluid Framework repo. These packages contain infrastructure that can only be used by the Fluid Framework team. This carries with it a lower commitment to stable APIs because breaking changes can only affect the FluidFramework repository. These packages are not published by default, even internally, except for some exceptions to facilitate validation pipelines.
 
 **Historical note:** This scope was formerly @fluid-internal. Yes, it is confusing, but in the past we called our private, never-published packages "internal." We now know that was a mistake. 😄 
 
