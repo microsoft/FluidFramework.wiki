@@ -5,3 +5,7 @@
 1. Navigate to wherever you want the file to go. Typically this is static/images.
 1. Upload the file.
 1. Select it and click "Copy URL" in the toolbar to get the URL. It should be of the form: https://fluidframework.blob.core.windows.net/static/images/IMAGE.png
+1. Use the same path, but replace the hostname of the URL with `storage.fluidframework.com` to get the form:
+https://storage.fluidframework.com/static/images/IMAGE.png
+
+> Using storage.fluidframework.com ensures the image is served from our CDN rather than directly from blob storage.
