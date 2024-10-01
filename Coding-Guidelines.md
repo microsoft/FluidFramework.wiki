@@ -140,6 +140,46 @@ from<TType, TIn extends Copyable<TType>, TOut extends Copied<TType>>(
     }, thisArg?: any): TOut[];
 ```
 
+#### ✘ AVOID unnecessary use of generics
+
+Generic parameters are one of the most common sources of the "advanced" or "complex" types cautioned against just above.
+In general, generics should be used with prudence and only if they truly serve a purpose that can't be accomplished another way.
+
+Here is an example of an appropriate use of a generic parameter:
+
+```typescript
+/** Add a label to an object */
+function label<T extends object>(obj: T, label: string): T & { label: string } {
+  Object.defineProperty(obj, label, {value: label})
+  return obj as T & { label: string };
+}
+```
+
+In this case, the function _receives_ an object of an unknown type from the user and also _returns_ that object back to the user.
+This is a proper use of generics - to preserve output types from input types.
+The same applies to class members.
+
+Here is an example of an unnecessary use of a generic parameter:
+
+```typescript
+/** Returns true if and only if the given object has a label */
+function hasLabel<T extends object>(obj: T): boolean {
+  return (obj as { label?: string }).label !== undefined;
+}
+```
+
+The generic type `T` is _only_ used as an input type - the type that it captures is never re-used later as output.
+Therefore, the function can be written equivalently as follows:
+
+```typescript
+/** Returns true if and only if the given object has a label */
+function hasLabel(obj: object): boolean {
+  return (obj as { label?: string }).label !== undefined;
+}
+```
+
+Always double check that each generic parameter you introduce has a meaningful and distinct purpose that can't be accomplished any other way.
+
 #### ✔ DO use function overloading
 
 Because [function overloading](https://www.typescriptlang.org/docs/handbook/2/functions.html#function-overloads) is inconvenient to implement in the JavaScript language, framework engineers often avoid it.
