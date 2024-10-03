@@ -517,7 +517,14 @@ Doing so helps them stand out better [inline tags](#inline-tags), etc.
 
 #### \@sealed
 
-See: <https://api-extractor.com/pages/tsdoc/tag_sealed/>
+We use it to indicate a type must not be implemented outside of the of the code that it is versioned with.
+This has the consequence that from a semantic versioning perspective it is a non-breaking change to make the `@sealed` type provide more information.
+For example, a `@sealed` interface could have a member that was `number | string` be types more specifically as `number`, or add new property (even a required property).
+Generally, any change to a @sealed` type which where instances of the new type will be usable where instances of the old type worked can be considered nonbreaking.
+
+Our TypeTests understand this, and relax the testing of `@sealed` types so that compatibility is only tested in one direction (using the new type in code written based off the old one).
+
+These semantics are a generalization of how `@sealed` is [defined by API-Extractor](https://api-extractor.com/pages/tsdoc/tag_sealed/).
 
 ##### \@sealed: Guidance
 
@@ -526,6 +533,13 @@ Use this to document a class, interface, or member that is not intended to be im
 Note: the TypeScript compiler will not enforce this, and neither does API-Extractor (though they have stated they might in the future).
 
 **Corollary**: If you wish to explicitly annotate an API member as expressly intended to be externally implemented/extended, use the [@virtual](#virtual) tag.
+
+##### \@sealed: Guidance For User Code
+
+User code (defined to mean code not versioned with the type in question), must comply with some restrictions to avoid being broken by what we will document as non-breaking changes to `@sealed` types.
+
+Abstractly, this amounts to ensuring the code will not be broken when members are added, or types become more specific.
+More concretely this means never implementing or extending `@sealed` types, and never making assumptions about their set of keys using features like `keyof` or iterating over the object's properties.
 
 ##### Examples
 
