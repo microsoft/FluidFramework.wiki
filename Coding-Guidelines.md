@@ -382,7 +382,29 @@ The prevailing convention is to use `Object.keys()` when iterating or copying da
 
 Note that it is expected that private metadata attached via `symbol` keys will be elided when iterated, copied, transmitted, or persisted.
 
-### Named arguments
+### Arguments
+
+#### ✔ PREFER required parameters over optional parameters for **private** functions.
+
+Providing defaults for optional parameters is a powerful tool that can make APIs convenient and pleasant for end users.
+However, when loosely employed for private functions that are only used by developers internally, it can become an antipattern.
+
+Consider the following function signature:
+
+```typescript
+function createHandle(id: string, onDispose?: () => void): Handle;
+```
+
+It is tempting to make the `onDispose` parameter be optional, perhaps because it is not required to get a working `Handle`.
+Were this a public API, that might very well be the right call - perhaps most users do not care about when their handles are disposed and we don't want to burden them with additional concepts.
+But as an internal API, making the parameter required forces the next developer who uses the function to think about disposal rather than ignoring it.
+This may be the difference between checking in a bug or not - perhaps there is some internal code that ought to be run whenever a handle is disposed.
+
+```typescript
+function createHandle(id: string, onDispose: () => void): Handle;
+```
+
+Whether or not to make a parameter optional is always a judgment call, and there are many times when it is warranted for internal code (for example, a helper that is called many times over in a test suite). However, for many functions that are only called a handful of times or fewer, it can payoff to choose awareness over simple convenience.
 
 #### ✔ PREFER ‘named arguments’ for extensible initialization/configuration APIs
 
