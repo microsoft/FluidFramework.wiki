@@ -445,6 +445,43 @@ function foo(props: IFooProps) {
 }
 ```
 
+#### ✘ AVOID mixing user-defined property bags with system-defined property bags
+
+Sometimes it is useful to provide users with a place to store custom/arbitrary data, e.g. to be retrieved from the system at a later point.
+The object that holds the user data should not also hold system properties.
+
+Consider this API, where we want a user to store some data in addition to a built-in system property (which the user also sets and reads):
+
+```typescript
+interface SystemData {
+  _id: string;
+}
+
+interface DataStorage<T extends SystemData> {
+  getData(): T;
+  setData(data: T): void;
+}
+```
+
+Here, the user is allowed to specify the type of their custom data, but we've stuck our system property (`_id`) into it too.
+This is undesirable because our system property could collide with a user property if the user is trying to store an object which already has an `_id` property.
+We've prefixed the property with an underscore to reduce the chance of this happening, but it's still not perfect.
+Instead, simply move the user data one level down to where it is completely self-contained:
+
+```typescript
+interface SystemData<T> {
+  id: string;
+  userData: T; // There's no problem if something in here is named `id`
+}
+
+interface DataStorage<T> {
+  getData(): SystemData<T>;
+  setUserData(data: SystemData<T>): void;
+}
+```
+
+Now there is no chance of collision with a predefined user property.
+
 ### Errors
 
 #### ✔ DO limit runtime error checking to non-obvious/hard to diagnose errors
