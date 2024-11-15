@@ -545,6 +545,36 @@ The methods recommended for event consumers are:
  
 Other capabilities, such as the ability to emit events, enumerate listeners, detect additional and removal of listeners, etc. should be privately held by the producer. 
 
+#### ✔ PREFER composition over inheritance
+
+```typescript
+class MyClass {
+  private _events: EventEmitter<MyEvents>;
+  public events: Listenable<MyEvents>;
+}
+```
+
+is preferable to
+
+```typescript
+class MyClass implements Listenable<MyEvents> {
+  private events: EventEmitter<MyEvents>;
+
+  public on<K extends keyof MyEvents>(key: K, listener: (/*...*/) => void) {
+    this.events.on(key, listener);
+  }
+
+  public off<K extends keyof MyEvents>(key: K, listener: (/*...*/) => void) {
+    this.events.off(key, listener);
+  }
+}
+```
+
+because it reduces boilerplate and it groups all event-related behavior under a single property per object.
+It also means that any updates to the EventEmitter/Listenable interface will not require changes to your class.
+
+Users interact with your events by doing `foo.events.on(...)` rather than `foo.on(...)`.
+
 #### ✔ DO keep event listener parameters simple
 
 Include parameters that capture data which is going away (e.g., “previousValue” for a “change” event).
