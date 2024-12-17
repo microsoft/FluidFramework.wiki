@@ -3,7 +3,11 @@
 Release tags are [TSDoc Modifier tags](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#modifier-tags) that can be used to explicitly denote the stability guarantees associated with an API and who should be using it.
 Each release tag has its own associated stability guarantees that dictate when and how [breaking changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes) are permitted.
 
-Note: at most one release tag may appear within a single TSDoc comment except where custom [@legacy](#legacy) is used that requires exactly two.
+Each exported API has exactly one release tag, _unless_ it has the [@legacy](#legacy) tag, which is always paired with `@public` or `@alpha`. 
+
+> Important: there are [other `@*` tags used in exported APIs](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines) which are not "release tags" but which communicate important information to the consumer of the API. 
+  Some of these (for example `@sealed` and `@system`) express additional restrictions or expectations around how an API will be used and how it might change across versions.
+  Please ensure you have examined and understand all the tags present on an API before using it.
 
 # [@public](https://api-extractor.com/pages/tsdoc/tag_public/)
 
