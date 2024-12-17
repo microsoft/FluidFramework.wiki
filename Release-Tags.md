@@ -12,14 +12,14 @@ Each exported API has exactly one release tag, _unless_ it has the [@legacy](#le
 # [@public](https://api-extractor.com/pages/tsdoc/tag_public/)
 
 APIs tagged with `@public` are APIs that are suitable for general, production use.
-We guarantee [SemVer](https://semver.org/) compliance for these APIs.
+We guarantee full [SemVer](https://semver.org/) compliance for these APIs, unless they are also tagged with [`@sealed`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#sealed) or [`@system`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#system), in which case there are additional restrictions around their use.
 
 ## Guidance
 
 APIs should be marked as `@public` when we believe they are stable and ready for production use.
 Modifications to _public_ APIs are subject to [SemVer](https://semver.org/) compliance, meaning that breaking changes are only permitted in `major` releases.
 
--   See [Breaking vs Non-breaking Changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes) for more details about these stability guarantees.
+> See [Breaking vs Non-breaking Changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes) for more details about these stability guarantees.
 
 Pull requests (PRs) adding or modifying existing _public_ APIs, as well as PRs promoting APIs from another release tag to `@public` are subject to extra review scrutiny.
 
@@ -30,7 +30,9 @@ Any deviation from this is a bug.
 
 # [@beta](https://api-extractor.com/pages/tsdoc/tag_beta/)
 
-APIs tagged with `@beta` are APIs for which we are actively seeking feedback. Customers are encouraged to try it and provide feedback. However, a _beta_ API should NOT be used in production, because it may be changed or removed in a future version.
+APIs tagged with `@beta` are APIs for which we are actively seeking feedback.
+Customers are encouraged to try it and provide feedback.
+However, a _beta_ API should NOT be used in production, because it may be changed or removed in a future version.
 
 ## Guidance
 
@@ -38,25 +40,29 @@ An API should generally only be marked as `@beta` as a part of an agreed-upon pr
 
 ## Stability Guarantees
 
-We do not make an explicit stability guarantees for `@beta` APIs.
+We do not make any explicit stability guarantees for `@beta` APIs.
 For this reason, they should not be used in production scenarios.
 
 # [@alpha](https://api-extractor.com/pages/tsdoc/tag_alpha/)
 
-APIs tagged with `@alpha` are APIs for which we are actively seeking feedback. Customers are welcome to try it and provide feedback. However, a _alpha_ API should NOT be used in production, because it will likely be changed or removed in a future version.
+APIs tagged with `@alpha` are APIs for which we are actively seeking feedback.
+Customers are welcome to try it and provide feedback.
+However, a _alpha_ API should NOT be used in production, because it will likely be changed or removed in a future version.
 
 ## Guidance
 
-An API should generally be marked as `@alpha` when part of an experiment. It should be part of an agreed-upon plan including direct customer engagement to help evaluate the API in preparation for eventual promotion to `@beta` or removal.
+An API should generally be marked as `@alpha` when part of an experiment. 
+It should be part of an agreed-upon plan including direct customer engagement to help evaluate the API in preparation for eventual promotion to `@beta` or removal.
 
 ## Stability Guarantees
 
-We do not make an explicit stability guarantees for `@alpha` APIs.
+We do not make any explicit stability guarantees for `@alpha` APIs.
 For this reason, they should not be used in production scenarios.
 
 # @legacy
 
-`@legacy` is a custom tag for APIs that were in use during Fluid Framework v1.x and remain supported while use is migrated away. No additional features are expected to show up under `@legacy`.
+`@legacy` is a custom tag for APIs that were in use during Fluid Framework v1.x and remain supported while use is migrated away.
+No additional features are expected to show up under `@legacy`.
 
 There are two classes of legacy support: `+@public` and `+@alpha`
 
