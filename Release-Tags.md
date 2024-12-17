@@ -5,7 +5,7 @@ Each release tag has its own associated stability guarantees that dictate when a
 
 Each exported API has exactly one release tag, _unless_ it has the [@legacy](#legacy) tag, which is always paired with `@public` or `@alpha`. 
 
-> Important: there are [other `@*` tags used in exported APIs](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines) which are not "release tags" but which communicate important information to the consumer of the API. 
+> Important: there are [other modifier tags used in exported APIs](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#modifier-tags) which are not "release tags" but which communicate important information to the consumer of the API. 
   Some of these (for example `@sealed` and `@system`) express additional restrictions or expectations around how an API will be used and how it might change across versions.
   Please ensure you have examined and understand all the tags present on an API before using it.
 
