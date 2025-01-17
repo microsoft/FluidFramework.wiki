@@ -6,7 +6,7 @@ Some increase in bundle size can be reasonable depending on the change.  It's up
 
 ## Run the bundle analysis locally
 
-After [building the client packages](./Client.md#building-client-code) locally, run `npm run bundle-analysis:collect` at the root of the repo.  The bundle size result can be found in `artifacts/bundleAnalysis/@fluid-example/bundle-size-tests` at the repo root.
+After [building the client packages](https://github.com/microsoft/FluidFramework/wiki/Client#building-client-code) locally, run `npm run bundle-analysis:collect` at the root of the repo.  The bundle size result can be found in `artifacts/bundleAnalysis/@fluid-example/bundle-size-tests` at the repo root.
 
 - `report.html` can be opened in a browser to examine module composition to see what has grown in size.
 - `report.json` are the bundle stats, and used to compare the before and after to detect improvement or regressions.
