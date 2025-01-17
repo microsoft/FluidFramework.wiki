@@ -1,8 +1,9 @@
 # What are breaking and compatible changes?
 
 There are three types of changes which are also reflected in the three semver version parts:
+
 1. Breaking (major): These changes break compatibility in some way with previous major versions. We list out types of breaking changes in subsequent sections.
-1. Incremental (minor): These changes are incremental over previous minor versions of the same major version.  They affect the API, runtime, or persisted data but in a compatible way.
+1. Incremental (minor): These changes are incremental over previous minor versions of the same major version. They affect the API, runtime, or persisted data but in a compatible way.
 1. Implementation only/bug fixes (patch): These changes may affect functionality or behavior, but do not have any compatibility considerations for API, runtime, or persisted data compatibility.
 
 # Breaking changes tenets
@@ -17,13 +18,15 @@ Breaking changes imply that the consumer of the library is required to make some
 
 ## API
 
-API breaking changes involve changing the public API of the framework in a way that may produce compile time errors for a consumer upgrading to the newer version.  For example, adding a required function parameter would be a breaking change because the consumer would need to change any API calls:
+API breaking changes involve changing the public API of the framework in a way that may produce compile time errors for a consumer upgrading to the newer version. For example, adding a required function parameter would be a breaking change because the consumer would need to change any API calls:
+
 ```diff
 -export function DoAThing(withAParameter: string): string;
 +export function DoAThing(withAParameter: string, andAnotherOne: string): string;
 ```
 
-Not all API breaks are as obvious as the previous example.  For example, transitive breaks can be difficult to identify, especially as type usages become more scattered:
+Not all API breaks are as obvious as the previous example. For example, transitive breaks can be difficult to identify, especially as type usages become more scattered:
+
 ```diff
 // @questionable/activities File1.ts
     export interface IEatCrayons {
@@ -37,23 +40,25 @@ Not all API breaks are as obvious as the previous example.  For example, transit
         public createCrayonConnoisseur(): IEatCrayons { ... }
     }
 ```
-In this case, a caller of `createCrayonConnoisseur` that makes a call to `eatCrayon` on the returned `IEatCrayons` object would experience an API break even if there was no explicit dependency on `IEatCrayons`.  `ArtisticMediaConnoisseurFactory` has received a transitive break from the `IEatCrayons` break.
+
+In this case, a caller of `createCrayonConnoisseur` that makes a call to `eatCrayon` on the returned `IEatCrayons` object would experience an API break even if there was no explicit dependency on `IEatCrayons`. `ArtisticMediaConnoisseurFactory` has received a transitive break from the `IEatCrayons` break.
 
 There are more obscure API breaks that are possible with Typescript as well, but as a heuristic FluidFramework does not consider all such cases in order to balance impact and version changes.
 
 ### Required level of compatibility
 
-API changes are expected to be **at least N/N-2 major version compatible**.  In the case of API removals, the reference version is the major version in which the API is deprecated (compatibility is not applied retroactively).
+API changes are expected to be **at least N/N-2 major version compatible**. In the case of API removals, the reference version is the major version in which the API is deprecated (compatibility is not applied retroactively).
 
-For an API deprecated in version 2.x.y, it may not be removed until version 4.0.0.  Per semver, if the API is not removed in 4.0.0, it may not be removed in a later minor or patch release of 4.x.y, and must then wait until version 5.0.0.
+For an API deprecated in version 2.x.y, it may not be removed until version 4.0.0. Per semver, if the API is not removed in 4.0.0, it may not be removed in a later minor or patch release of 4.x.y, and must then wait until version 5.0.0.
 
 ## Runtime
 
 "Runtime" as used here encompasses the loader, driver, container runtime, and data store.
 
-Runtime breaking changes involve changing object compatibility at runtime for cross-version scenarios.  Due to its architecture, different parts of a Fluid application may be running on different versions, and versions within a certain window are expected to remain compatible.  For example, adding an API in one part and using it in another part as part of the same release may be considered incremental from an API perspective, but may be considered breaking from a runtime perspective.  This is because if the calling code calls the new API from an older version where it does not exist, it will lead to a runtime break.  Such a change would need to be staged according to processes described in [Compatibility and Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning).
+Runtime breaking changes involve changing object compatibility at runtime for cross-version scenarios. Due to its architecture, different parts of a Fluid application may be running on different versions, and versions within a certain window are expected to remain compatible. For example, adding an API in one part and using it in another part as part of the same release may be considered incremental from an API perspective, but may be considered breaking from a runtime perspective. This is because if the calling code calls the new API from an older version where it does not exist, it will lead to a runtime break. Such a change would need to be staged according to processes described in [Compatibility and Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning).
 
 The four parts of the runtime create the following interfaces:
+
 1. Container runtime ⇔ data store
 2. Loader ⇔ driver
 3. Loader ⇔ container runtime
@@ -66,29 +71,31 @@ Container runtime and data stores are expected to be **at least N/N-2 major vers
 
 #### Loader ⇔ driver & Loader ⇔ container runtime
 
-The driver and container runtime are expected to be **compatible back to the LTS (long-term support) version** of the loader.  Currently there is no fixed schedule for loader LTS designation.  As of April 2022, the current LTS version of the loader is 0.45.
+The driver and container runtime are expected to be **compatible back to the LTS (long-term support) version** of the loader. Currently there is no fixed schedule for loader LTS designation. As of April 2022, the current LTS version of the loader is 0.45.
 
 ## Persisted data
 
-Also referred to as data-at-rest.  Persisted data breaking changes involve changing data formats that are written to disk.  Persisted data is not coupled to code versions, so code that reads or writes the data format must remain compatible with data formats from other versions.
+Also referred to as data-at-rest. Persisted data breaking changes involve changing data formats that are written to disk. Persisted data is not coupled to code versions, so code that reads or writes the data format must remain compatible with data formats from other versions.
 
 ## Consuming "major" changes from other FF packages
 
 We call this out explicitly, as consuming "major" changes can lead to:
-* Absorbing semantic changes that consumer may not be aware of.
-* Deduping failures if dependency is also directly consumed by a parent package.
-* Indirectly breaking API contracts due to re-export of various definitions.
+
+- Absorbing semantic changes that consumer may not be aware of.
+- Deduping failures if dependency is also directly consumed by a parent package.
+- Indirectly breaking API contracts due to re-export of various definitions.
 
 ## Additional considerations
 
 Sometimes, it may not be obvious if we are making a breaking change. In such cases, strive towards Stability (as our tenets state) and follow breaking-change workflow unless you have explicit reason not do so.
 
 Here are some examples:
-* Introducing new resources that have relationships with old resources.
-* Semantic changes.
-* Bug fixes that force consumer to adapt to the changes being made.
-* Optimizations (or other under-the-hood changes) that may shift programming paradigm.
-* Increased package size.
+
+- Introducing new resources that have relationships with old resources.
+- Semantic changes.
+- Bug fixes that force consumer to adapt to the changes being made.
+- Optimizations (or other under-the-hood changes) that may shift programming paradigm.
+- Increased package size.
 
 # Determination of breaking changes
 
@@ -98,7 +105,7 @@ As part of making any change, the developer should consider how the change impac
 
 ## Automated determination
 
-There is automation for detecting if API, runtime, or persisted data compatibility has been broken. [API compatibility checks](https://github.com/microsoft/FluidFramework/wiki/API-Type-Validation) run as part of PR validation and warn the developer of a change is breaking.  Runtime compatibility checks run asynchronously in a CI pipeline as defined in the tests in `test-end-to-end-tests`. Persisted data compatibility is checked as part of snapshot tests which run as part of PR validation.
+There is automation for detecting if API, runtime, or persisted data compatibility has been broken. [API compatibility checks](https://github.com/microsoft/FluidFramework/wiki/API-Type-Validation) run as part of PR validation and warn the developer of a change is breaking. Runtime compatibility checks run asynchronously in a CI pipeline as defined in the tests in `test-end-to-end-tests`. Persisted data compatibility is checked as part of snapshot tests which run as part of PR validation.
 
 # How to make a change
 

@@ -35,7 +35,7 @@ Configuring `api-extactor` grows linearly with number of API levels supported. [
 
 Check policy does not handle:
 
-1. `"api-extractor:*"` (generates entrypoints; to be renamed), `"build:api-reports"`, `"c:build:api-reports"`, `"check:are-the-types-wrong"` setup. Follow pattern seen in other packages and note [Configuration](#Configuration) #2.
+1. `"api-extractor:*"` (generates entrypoints; to be renamed), `"build:api-reports"`, `"ci:build:api-reports"`, `"check:are-the-types-wrong"` setup. Follow pattern seen in other packages and note [Configuration](#Configuration) #2.
 
 1. Removal of checks and configuration files for no longer used API levels must be done manually.
 
