@@ -22,7 +22,3 @@ Editing the summary or packages that are affected is safe. You can even write ch
 ## Can I manually delete changesets?
 
 You can, but you should be aware this will remove the intent to release communicated by the changeset, so should be done with caution.
-
-## I've made a deprecation in main. Should I add a new changeset when removing the deprecated things in next?
-
-Yes! You should add a new changeset, because the deprecation changeset will be consumed and removed in main when doing the next minor release. The deletion will eventually get merged into next, so you want to have a separate changeset that describes the removal of the deprecated stuff. That is a separate change from the deprecation.

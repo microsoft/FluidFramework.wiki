@@ -75,7 +75,7 @@ All of this metadata is optional, and only some of it will be automatically prov
 
 ### Release note sections
 
-The release note sections are configured [in fluidBuild.config.cjs](https://github.com/microsoft/FluidFramework/blob/main/fluidBuild.config.cjs#L555-L563) in the root of the repo. The sections may change release-to-release as our needs change.
+The release note sections are configured [in fluidBuild.config.cjs](https://github.com/microsoft/FluidFramework/blob/main/fluidBuild.config.cjs#L626-L635) in the root of the repo. The sections may change release-to-release as our needs change.
 
 ## Changesets that apply to no packages
 
@@ -104,7 +104,7 @@ You can add a changeset to your PRs manually or by using the `pnpm flub changese
 
 ### Adding a changeset using `pnpm flub changeset add --releaseGroup <releaseGroup>`
 
-To add a changeset, run `pnpm flub changeset add --releaseGroup <releaseGroup>` from the root of the release group. You will be prompted to select the affected packages. By default the CLI will show what packages have changed relative to `main` to make it easier to select affected packages, but you can compare with any branch by passing the `--branch <BRANCH>` flag (e.g. `--branch next`. The output is completely editable after the CLI is used so don't worry about "getting it right." You can always fix it up!
+To add a changeset, run `pnpm flub changeset add --releaseGroup <releaseGroup>` from the root of the release group. You will be prompted to select the affected packages. By default the CLI will show what packages have changed relative to `main` to make it easier to select affected packages, but you can compare with any branch by passing the `--branch <BRANCH>` flag. The output is completely editable after the CLI is used so don't worry about "getting it right." You can always fix it up!
 
 ### Manually adding a changeset
 

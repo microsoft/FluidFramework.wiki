@@ -3,11 +3,11 @@
 Release tags are [TSDoc Modifier tags](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#modifier-tags) that can be used to explicitly denote the stability guarantees associated with an API and who should be using it.
 Each release tag has its own associated stability guarantees that dictate when and how [breaking changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes) are permitted.
 
-Each exported API has exactly one release tag, _unless_ it has the [@legacy](#legacy) tag, which is always paired with `@public` or `@alpha`. 
+Each exported API has exactly one release tag, _unless_ it has the [@legacy](#legacy) tag, which is always paired with `@public` or `@alpha`.
 
-> Important: there are [other modifier tags used in exported APIs](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#modifier-tags) which are not "release tags" but which communicate important information to the consumer of the API. 
-  Some of these (for example [`@sealed`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#sealed) and [`@system`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#system)) express additional restrictions or expectations around how an API will be used and how it might change across versions.
-  Please ensure you have examined and understand all the tags present on an API before using it.
+> Important: there are [other modifier tags used in exported APIs](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#modifier-tags) which are not "release tags" but which communicate important information to the consumer of the API.
+> Some of these (for example [`@sealed`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#sealed) and [`@system`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#system)) express additional restrictions or expectations around how an API will be used and how it might change across versions.
+> Please ensure you have examined and understand all the tags present on an API before using it.
 
 # [@public](https://api-extractor.com/pages/tsdoc/tag_public/)
 
@@ -51,7 +51,7 @@ However, a _alpha_ API should NOT be used in production, because it will likely 
 
 ## Guidance
 
-An API should generally be marked as `@alpha` when part of an experiment. 
+An API should generally be marked as `@alpha` when part of an experiment.
 It should be part of an agreed-upon plan including direct customer engagement to help evaluate the API in preparation for eventual promotion to `@beta` or removal.
 
 ## Stability Guarantees
@@ -87,8 +87,8 @@ An API should generally only be marked as `@legacy` if it is referenced by an ex
 
 ## Stability Guarantees
 
-The agreement we have come to with our internal (Microsoft) partners is that we reserve the right to make breaking changes to our `@legacy+@alpha` APIs in `minor` releases, but not in `patch` releases.
-Our current release process has us shipping `minor` releases from regularly cut release branches, so breaking changes to `@legacy+@alpha` APIs may be made directly on the `main` branch.
+The agreement we have come to with our internal (Microsoft) partners is that we reserve the right to make breaking changes to our `@legacy+@alpha` APIs in select `minor` releases, but not in `patch` releases.
+Our current release process has us shipping `minor` releases from regularly cut release branches, so breaking changes to `@legacy+@alpha` APIs may be made directly on the `main` branch during legacy break windows. See [API deprecation](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation) and [@legacy+@alpha break process](https://github.com/microsoft/FluidFramework/wiki/Legacy-Alpha-Break-Process) for details.
 
 - Remember to always add a [changeset](https://github.com/microsoft/FluidFramework/wiki/Changesets) when making breaking changes!
 
@@ -103,10 +103,10 @@ APIs should be marked as `@internal` if they **are not** intended for external c
 
 When considering if an API should be surfaced as `@internal` consider the following:
 
--   Does it really need to be exposed at all?
-    Do multiple packages in our repo need access to it?
-    If not, consider making the API private to only the package that needs it.
+- Does it really need to be exposed at all?
+  Do multiple packages in our repo need access to it?
+  If not, consider making the API private to only the package that needs it.
 
 ## Stability Guarantees
 
-We make no stability guarantees whatsoever for `@internal` API members.
+We make no stability guarantees whatsoever for `@internal` or untagged API members.

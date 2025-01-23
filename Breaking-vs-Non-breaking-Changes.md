@@ -126,16 +126,18 @@ As an additional consideration, changes to the following packages/groups will re
 
 ## Non-breaking
 
-Non-breaking changes may be merged into either the `main` or `next` branches depending on your needs. In the case that a developer attempts to merge a breaking change into `main`, either the PR validation should fail for API or snapshot validation preventing merge, or the runtime compatibility tests will fail later and the change will be backed out.
-
-Changes made to `main` will be integrated automatically to `next` in cases where a feature has both breaking and non-breaking components that need to be released separately.
+Non-breaking changes may be merged into the `main` branch at anytime. In the case that a developer attempts to merge a breaking change into `main`, either the PR validation should fail for API or snapshot validation preventing merge, or the runtime compatibility tests will fail later and the change will be backed out.
 
 ## Breaking
 
-Breaking changes must always be merged into the `next` branch. Runtime compatibility and snapshot validation will both run for changes in `next` in order to enforce version compatibility windows. Changes made to `next` will be integrated to `main` as part of each major release before the release branch is created.
+Breaking changes may only be merged into the `main` branch at designated times (normally prior to a major release). Runtime compatibility and snapshot validation will both run for changes in order to enforce version compatibility windows.
 
 ### Exceptions
 
-Some changes can be breaking for the packages receiving the change (it affects the package's public API) but not be breaking for the framework as a whole (the change is not exposed in the framework's public API). Package APIs may be tagged with the [@internal](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#internal) release tag to indicate that they are for framework internal usage only.  Internal APIs may be modified in breaking ways without incurring a breaking version change.  For such changes, the developer is responsible for also verifying it does not affect runtime compatibility.
+Some changes can be breaking for the packages receiving the change (it affects the package's public API) but not be breaking for the framework as a whole (the change is not exposed in the framework's public API). Package APIs may be tagged with the [@internal](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#internal) release tag to indicate that they are for framework internal usage only. Some APIs that can't be tagged `@internal`, but are not to be directly consumed externally may be tagged with the [@system](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#system) modifier. Internal and system APIs may be modified in breaking ways without incurring a breaking version change. For such changes, the developer is responsible for also verifying it does not affect runtime compatibility.
 
-* For more details on release tags, see [Release Tags](https://github.com/microsoft/FluidFramework/wiki/Release-Tags).
+- For more details on release tags, see [Release Tags](https://github.com/microsoft/FluidFramework/wiki/Release-Tags).
+
+#### [@legacy+@alpha](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#legacyalpha) APIs
+
+APIs tagged with [@legacy+@alpha](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#legacyalpha) may be broken during during legacy breaking minor releases when certain criteria are met. See [API deprecation](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation) and [@legacy-@alpha break process](https://github.com/microsoft/FluidFramework/wiki/Legacy-Alpha-Break-Process) for details.
