@@ -6,7 +6,7 @@ This is a collection of some patterns that can be used to manage changes that wi
 
 Deprecating an API in order to change it to be `@internal` may be handled without the internal usages appearing deprecated (requiring `no-deprecated` lint disables). Since standard API separation is generated from a single file, a split is required with a re-tagged API to make this work.
 
-1. Apply the `@deprecation` tag to the original API. It is important to keep the original tags in place to make it clear that API is externally exposed.
+1. Apply the `@deprecated` tag to the original API. It is important to keep the original tags in place to make it clear that API is externally exposed.
 1. Create a new `internal.ts` source next to `index.ts` that re-exports everything: `export * from "./index.js";`.
 1. Add a new named export copying the API. Import original renamed and exported as copy.
 1. Change package.json export for `/internal` to `internal.*` instead of `index.*`.
