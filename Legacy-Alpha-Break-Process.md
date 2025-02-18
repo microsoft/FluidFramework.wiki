@@ -12,9 +12,9 @@ If the API deprecation does not have an issue per [API Deprecation](https://gith
 
    | Context                                                                                             | Tracking Issue                                                                                                            |
    | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-   | 2.30 (unused deprecations merged before 2.22 branch)                                                | [Client 2.30 Legacy-Alpha Breaking Changes · Issue #22886](https://github.com/microsoft/FluidFramework/issues/22886)      |
-   | 2.40 (used deprecations merged before 2.22 branch or unused deprecations merged before 2.32 branch) | [Client 2.40 Legacy-Alpha Breaking Changes · Issue #23594](https://github.com/microsoft/FluidFramework/issues/23594)      |
-   | 2.50 (otherwise (used deprecations merged before 2.32 branch))                                      | [Client 2.50 Legacy-Alpha Breaking Changes · Issue #<not yet filed>](https://github.com/microsoft/FluidFramework/issues/) |
+   | 2.40 (unused deprecations merged before 2.32 branch)                                                | [Client 2.40 Legacy-Alpha Breaking Changes · Issue #23594](https://github.com/microsoft/FluidFramework/issues/23594)      |
+   | 2.50 (used deprecations merged before 2.32 branch or unused deprecations merged before 2.42 branch) | [Client 2.50 Legacy-Alpha Breaking Changes · Issue #23868](https://github.com/microsoft/FluidFramework/issues/23868)      |
+   | 2.60 (otherwise (used deprecations merged before 2.42 branch))                                      | [Client 2.60 Legacy-Alpha Breaking Changes · Issue #<not yet filed>](https://github.com/microsoft/FluidFramework/issues/) |
 
    When in doubt if an API or pattern is in use, assume that it is in use and allow three months (12 weeks) before breaking.
 
