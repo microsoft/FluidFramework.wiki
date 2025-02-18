@@ -132,6 +132,10 @@ Non-breaking changes may be merged into the `main` branch at anytime. In the cas
 
 Breaking changes may only be merged into the `main` branch at designated times (normally prior to a major release). Runtime compatibility and snapshot validation will both run for changes in order to enforce version compatibility windows.
 
+### Staging
+
+Some breaking changes can be staged in a way that allows changes to move forward while preserving compatibility. See [Change Recipes](https://github.com/microsoft/FluidFramework/wiki/Change-Recipes) for some options.
+
 ### Exceptions
 
 Some changes can be breaking for the packages receiving the change (it affects the package's public API) but not be breaking for the framework as a whole (the change is not exposed in the framework's public API). Package APIs may be tagged with the [@internal](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#internal) release tag to indicate that they are for framework internal usage only. Some APIs that can't be tagged `@internal`, but are not to be directly consumed externally may be tagged with the [@system](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#system) modifier. Internal and system APIs may be modified in breaking ways without incurring a breaking version change. For such changes, the developer is responsible for also verifying it does not affect runtime compatibility.
