@@ -36,11 +36,14 @@ Example: TODO - use jason-ha's pending core-interfaces reorg for Presence infras
 
 ## Converting a Class to an Interface-Constructor Pair
 
-Classes exposed outside of a package often lead to undesired maintenance burdens complicating change and evolution. When a class does not have _protected_ members including transitive ones from `extends` specification, then a type equivalent interface and new function may be substituted.
+Classes exposed outside of a package often lead to undesired maintenance burdens complicating change and evolution. When a class does not have _protected_ members including transitive ones from `extends` specification, then an essentially type equivalent interface and new function may be substituted.
+
+> **Warning** The replacement `interface` will not provide exact type checking protections that the original `class` afforded. If the class was not already `@sealed`, then understand if any customer may have had reason to inherit the class.
 
 1. Add replacement exported interface using original class name.
    1. `extends` the interface by all `implements` specifications.
    1. Copy declaration of all class public members not covered by `extends` (above) into the interface.
+   1. Be sure the interface is `@sealed` even if original class was not.
 1. Rename the class and extend from the interface.
 1. Add an exported `const` variable using original class name.
    1. Type as a union of
@@ -76,6 +79,7 @@ export interface A {
 }
 
 // Step 1
+/** @sealed */
 export interface B extends A {
   readonly id: string;
 }
