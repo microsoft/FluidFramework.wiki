@@ -920,3 +920,36 @@ function CreateFoo(): Foo {
 ```
 
 If `CreateFoo` does not have a doc comment, the file-level comment will be interpreted as being associated with the function.
+
+## Documenting Function with Overloads
+
+When documenting functions with overloads, note that users will only see documentation for the overload signatures.
+They will never see documentation on the underlying implementation.
+For this reason, all overload signatures should be completely documented.
+
+And since the implementation's docs will never be seen by users, it's fine to leave them undocumented.
+Or, if you can prefer, you can just leave a note that it is the implementation (to hint that docs can be found elsewhere).
+
+Note that [release tags](#release-tags) may still be required for the implementation.
+
+### Example
+
+```typescript
+/**
+ * Creates a Foo from a Bar.
+ * @param bar - ...
+ * @public
+ */
+export function createFoo(bar: Bar): Foo;
+/**
+ * Creates a Foo from a Baz.
+ * @param baz - ...
+ * @public
+ * 
+ */
+export function createFoo(baz: Baz): Foo;
+/** @public */
+export function createFoo(barOrBaz: Bar | Baz): Foo {
+    ...
+}
+``` 
