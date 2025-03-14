@@ -12,7 +12,7 @@ When deprecating APIs, we must clearly communicate why the API is deprecated, wh
 
 You should discuss the plan to deprecate and remove an API **before** committing the change. This should be done in the corresponding GitHub issues/PRs. If an API is marked as deprecated without a clear plan, then it can become difficult to cleanup in the future. Additionally, there are many cases where the additional discussion and planning will determine that the API should not have been deprecated in the first place.
 
-Search both the FluidFramework and partner repositories to understand impact and identify partners to inform/consult.
+Search both the FluidFramework and partner repositories to understand impact and identify partners to inform/consult. See [partner info](https://eng.ms/docs/experiences-devices/opg/office-shared/fluid-framework/fluid-framework-internal/fluid-framework/docs/dev/partnerinfo/partner-info) (Microsoft internal). (Fluid Framework team member can perform search for non-Msft contributors.)
 
 ### Compatibility and Versioning
 

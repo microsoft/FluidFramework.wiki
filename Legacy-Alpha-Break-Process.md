@@ -6,7 +6,7 @@ Legacy+Alpha APIs are both used in production by partners and not settled/finali
 
 If the API deprecation does not have an issue per [API Deprecation](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation) (preferred), use these steps to track without duplicating a lot of information.
 
-1. Search partner repositories yourself or have Fluid Framework team member do so.
+1. Search partner repositories yourself or have Fluid Framework team member do so. See [partner info](https://eng.ms/docs/experiences-devices/opg/office-shared/fluid-framework/fluid-framework-internal/fluid-framework/docs/dev/partnerinfo/partner-info) (Microsoft internal).
 
 1. Go to applicable issue from table:
 
