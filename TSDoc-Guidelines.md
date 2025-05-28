@@ -563,6 +563,51 @@ export class Foo {
 }
 ```
 
+#### \@input
+
+We use it to indicate a type must not be read outside of the of the code that it is versioned with.
+This has the consequence that from a semantic versioning perspective it is a non-breaking change to make the `@input` type less strict as long as properties are not removed.
+For example, a `@input` interface could have a member that was `number` be typed more generally as `number | string`, or add new optional property.
+Generally, any change to an `@input` type where instances of the old type will be usable as instances of the new type worked can be considered nonbreaking.
+
+Our TypeTests understand this, and relax the testing of `@input` types so that compatibility is only tested in one direction (using the old type in code written based off the new one).
+
+##### \@input: Guidance
+
+Use this to mark an interface or type that is only intended to be implemented but never read by external users.
+The main use-case for this in inputs to an API, such as property bags.
+
+Note: the TypeScript compiler will not enforce this, and neither does API-Extractor.
+
+##### \@input: Guidance For User Code
+
+User code (defined to mean code not versioned with the type in question), must comply with some restrictions to avoid being broken by what we will document as non-breaking changes to `@input` types.
+
+Abstractly, this amounts to ensuring the code will not be broken when optional members are added, or member types become more general (including made optional).
+More concretely this means never reading properties from `@input` types, and never making assumptions about their set of keys using features like `keyof` or iterating over the object's properties.
+Spreading an input into another value of the same type is valid.
+
+##### Examples
+
+```typescript
+/**
+ * @input This type may be implemented, but must not read from.
+ */
+export interface Options { enable: boolean, name?: string }
+
+function foo(options: Options) {
+    // ...
+}
+
+// Valid Ussage
+const options: Options = { enable: true };
+const extendedOptions: Options = { ...options, name: "Name" };
+
+// Invalid Use:
+// This breaks if "enable" is made optional, or modified to allow non-booelan values.
+const enabled: boolean = extendedOptions.enable;
+```
+
 #### \@system
 
 Indicates that type is not to be directly imported from outside of Fluid Framework. It supersedes release tags' expressions of stability as it may be changed at any time.
