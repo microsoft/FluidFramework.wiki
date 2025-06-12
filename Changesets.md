@@ -140,8 +140,7 @@ You should add a changeset with every change that should be communicated, even i
   ```md
   Foo has been deprecated
   
-  `Foo` has been deprecated.
-  `Bar` should be used instead.
+  `Foo` has been deprecated; `Bar` should be used instead.
   ```
 - The title/heading should be succinct and focused on the benefit of the change or why it matters to customers vs. the change itself.
 - The title/heading should not have any sentence punctuation (e.g. no period/full stop at the end).
