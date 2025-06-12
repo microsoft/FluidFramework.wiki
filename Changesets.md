@@ -131,6 +131,30 @@ changelog of the upgraded package for easy reference. For example, a changeset s
 
 You should add a changeset with every change that should be communicated, even if it is empty. The contents of the changeset can be updated at any time before release, but adding the changeset with the relevant change makes it easier to link commits to changelog entries. The presence of the changeset signals "This change contains something that should be communicated to customers. I may not know exactly what should be written yet, but I know it needs to be communicated." You can always add an empty changeset if you really don't know what to communicate to customers yet.
 
+## Changeset Best Practices
+
+### Formatting
+
+- Make sure each changeset has at least two lines.
+  The first is the title/heading, and the second is the body of the changeset.
+- The title/heading should be succinct and focused on the benefit of the change or why it matters to customers vs. the change itself.
+- The title/heading should not have any sentence punctuation (e.g. no period/full stop at the end).
+- The title/heading should not contain code formatting.
+  The reasoning is that "too much" code formatting in headings becomes unreadable, but there is no good way to measure "too much," so for simplicity we just avoid code formatting in headings altogether.
+- Changeset content may include Markdown headings. If included, they should start at level 4, because the first three heading levels are used in the release-notes structure already.
+
+### Content
+
+- Changesets should be written in the present ("is") or present perfect ("has been") tense.
+  We use the present tense because we are describing changes that are in the current release.
+  A rule of thumb that is useful is to mentally prefix the heading with "In this release," and try to ensure it reads well.
+- Avoid referring to package names in headings unless it adds clarity.
+  All changes include a "packages affected" section in the release notes that will list all packages affected by a change.
+- Try to include links to relevant documentation or other useful resources where possible.
+  This includes API documentation on `fluidframework.com`, as appropriate.
+- A changeset should not just be a link to an issue or PR.
+  The changeset should always include a brief summary of the change with links to issues etc. for more detail where needed.
+
 ## More questions?
 
 Our [changesets FAQ][FAQ] may answer them. If not, contact @tylerbutler.
