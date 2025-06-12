@@ -137,6 +137,12 @@ You should add a changeset with every change that should be communicated, even i
 
 - Make sure each changeset has at least two lines.
   The first is the title/heading, and the second is the body of the changeset.
+  ```md
+  Foo has been deprecated
+  
+  `Foo` has been deprecated.
+  `Bar` should be used instead.
+  ```
 - The title/heading should be succinct and focused on the benefit of the change or why it matters to customers vs. the change itself.
 - The title/heading should not have any sentence punctuation (e.g. no period/full stop at the end).
 - The title/heading should not contain code formatting.
