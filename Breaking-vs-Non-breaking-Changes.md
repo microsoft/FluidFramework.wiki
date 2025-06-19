@@ -142,6 +142,6 @@ Some changes can be breaking for the packages receiving the change (it affects t
 
 - For more details on release tags, see [Release Tags](https://github.com/microsoft/FluidFramework/wiki/Release-Tags).
 
-#### [@legacy+@alpha](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#legacyalpha) APIs
+#### [@beta](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#beta) | [@legacy](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#legacyalpha) APIs
 
-APIs tagged with [@legacy+@alpha](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#legacyalpha) may be broken during during legacy breaking minor releases when certain criteria are met. See [API deprecation](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation) and [@legacy-@alpha break process](https://github.com/microsoft/FluidFramework/wiki/Legacy-Alpha-Break-Process) for details.
+APIs tagged with [@beta](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#beta) or [@legacy](https://github.com/microsoft/FluidFramework/wiki/Release-Tags#legacyalpha) may be broken during during beta / legacy breaking minor releases when certain criteria are met. See [API deprecation](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation) and [@beta break process](https://github.com/microsoft/FluidFramework/wiki/Beta-Break-Process) for details.

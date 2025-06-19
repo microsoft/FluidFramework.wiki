@@ -20,14 +20,14 @@ Whenever you make a change to an API, you need to consider the implications for 
 
 ### Communication
 
-When you deprecate a public or legacy+alpha API:
+When you deprecate a public or beta (including legacy) API:
 
 1. You should create a GitHub issue to track the cleanup of the API.
 1. You _must_ introduce a [changeset](https://github.com/microsoft/FluidFramework/wiki/Changesets) calling attention to the change (see also [changeset FAQ](https://github.com/microsoft/FluidFramework/wiki/Changesets-FAQ)). If an issue was filed, you may keep changeset light and reference the issue. Otherwise, add details to the changeset.
 
 #### Creating a GitHub Issue
 
-For public client API, issue should be created as sub-issue of next major breaking changes issue, currently [Client 3.0 Breaking Changes](https://github.com/microsoft/FluidFramework/issues/23271). For legacy+alpha client APIs, find parent issue using table in [Legacy+Alpha Break Process](https://github.com/microsoft/FluidFramework/wiki/Legacy-Alpha-Break-Process).
+For public client API, issue should be created as sub-issue of next major breaking changes issue, currently [Client 3.0 Breaking Changes](https://github.com/microsoft/FluidFramework/issues/23271). For beta (including legacy) client APIs, find parent issue using table in [Beta Break Process](https://github.com/microsoft/FluidFramework/wiki/Beta-Break-Process).
 
 ![Use "Create sub-issue" button at bottom of description](./contributing/create-sub-issue.png)
 
@@ -71,11 +71,11 @@ To cleanup a deprecated API, your starting point should be the GitHub issue ment
 
 As most affected code will have already been updated during deprecation or shortly after, the changes to remove the API should generally be relatively small.
 
-### Legacy / Beta staging
+### Beta / Legacy staging
 
-For legacy and beta API removals have special considerations due to accelerated time frame that impact will happen.
+For beta and legacy API removals have special considerations due to accelerated time frame that impact will happen.
 
-1. Create branch under test/legacy-breaks/client/#.#0/ (use target version in place of #.#0) in microsoft/FluidFramework (fork is not preferred).
+1. Create branch under test/breaks/client/#.#0/ (use target version in place of #.#0) in microsoft/FluidFramework (fork is not preferred).
    This enables a test build to be produced and integration testing with partner repositories.
 1. Create PR to main and reference the tracking issue
 1. Reference to PR can be added to issue using the gear icon in Development section

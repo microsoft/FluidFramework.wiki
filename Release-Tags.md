@@ -88,7 +88,7 @@ An API should generally only be marked as `@legacy` if it is referenced by an ex
 ## Stability Guarantees
 
 The agreement we have come to with our internal (Microsoft) partners is that we reserve the right to make breaking changes to our `@legacy+@alpha` APIs in select `minor` releases, but not in `patch` releases.
-Our current release process has us shipping `minor` releases from regularly cut release branches, so breaking changes to `@legacy+@alpha` APIs may be made directly on the `main` branch during legacy break windows. See [API deprecation](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation) and [@legacy+@alpha break process](https://github.com/microsoft/FluidFramework/wiki/Legacy-Alpha-Break-Process) for details.
+Our current release process has us shipping `minor` releases from regularly cut release branches, so breaking changes to `@legacy+@alpha` APIs may be made directly on the `main` branch during legacy break windows. See [API deprecation](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation) and [@legacy+@alpha break process](https://github.com/microsoft/FluidFramework/wiki/Beta-Break-Process) for details.
 
 - Remember to always add a [changeset](https://github.com/microsoft/FluidFramework/wiki/Changesets) when making breaking changes!
 
