@@ -71,16 +71,18 @@ To cleanup a deprecated API, your starting point should be the GitHub issue ment
 
 As most affected code will have already been updated during deprecation or shortly after, the changes to remove the API should generally be relatively small.
 
-### Legacy+Alpha staging
+### Legacy / Beta staging
 
-For legacy+alpha API removals have special considerations due to accelerated time frame that impact will happen.
+For legacy and beta API removals have special considerations due to accelerated time frame that impact will happen.
 
-1. Create branch under test/legacy-breaks/client/#.#0/ (use target version in place of #.#0) in microsoft/FluidFramework (fork is not preferred). This enables a test build to be produced and integration testing with partner repositories.
+1. Create branch under test/legacy-breaks/client/#.#0/ (use target version in place of #.#0) in microsoft/FluidFramework (fork is not preferred).
+   This enables a test build to be produced and integration testing with partner repositories.
 1. Create PR to main and reference the tracking issue
 1. Reference to PR can be added to issue using the gear icon in Development section
 1. (optional) Get approvals from reviewers (expect FF API CR will be needed)
-1. Hold the PR (DO NOT MERGE) until legacy break window is open (packages at target #.#0 version)
+1. Hold the PR (DO NOT MERGE) until legacy / beta break window is open (packages at target #.#0 version)
 
 ### Communication
 
-When removing an API, be sure to create a [changeset](https://github.com/microsoft/FluidFramework/wiki/Changesets) with noting the removed API. Refer to the issue or release notes that contains the details of the API change.
+When removing an API, be sure to create a [changeset](https://github.com/microsoft/FluidFramework/wiki/Changesets) with noting the removed API.
+Refer to the issue or release notes that contains the details of the API change.
