@@ -30,24 +30,28 @@ Any deviation from this is a bug.
 
 # [@beta](https://api-extractor.com/pages/tsdoc/tag_beta/)
 
-APIs tagged with `@beta` are APIs for which we are actively seeking feedback.
+APIs tagged with `@beta` are APIs for which we are actively seeking feedback, and for which we believe there is a path towards public availability.
 Customers are encouraged to try it and provide feedback.
-However, a _beta_ API should NOT be used in production, because it may be changed or removed in a future version.
+_Beta_ APIs may be used in production scenarios, but with caution.
+See our stability guarantees below.
 
 ## Guidance
 
 An API should generally only be marked as `@beta` as a part of an agreed-upon product plan including direct customer engagement to help evaluate the API in preparation for eventual promotion to `@public`.
+Modifications to _beta_ APIs are subject to a custom support guarantee we have made that breaking changes are only permitted in `minor` releases that are an increment of 10.
+
+> See [Breaking vs Non-breaking Changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes) for more details about these stability guarantees.
 
 ## Stability Guarantees
 
-We do not make any explicit stability guarantees for `@beta` APIs.
-For this reason, they should not be used in production scenarios.
+We guarantee that we will not introduce _beta_ API breaking changes except in `major` version increments, and `minor` version increments that are an increment of 10.
+For this reason, users should either pin associate package dependencies (e.g. `"fluid-framework": "2.0.0"`) or bind them to a range that ensures they will not accidentally pick up breaking changes (e.g., `"fluid-framework": ">=2.0.0 <2.1.0"`).
 
 # [@alpha](https://api-extractor.com/pages/tsdoc/tag_alpha/)
 
-APIs tagged with `@alpha` are APIs for which we are actively seeking feedback.
+APIs tagged with `@alpha` are APIs for which we are actively seeking early feedback.
 Customers are welcome to try it and provide feedback.
-However, a _alpha_ API should NOT be used in production, because it will likely be changed or removed in a future version.
+However, _alpha_ APIs should NOT be used in production, because they will likely be changed and may even be removed in a future version.
 
 ## Guidance
 
@@ -56,7 +60,7 @@ It should be part of an agreed-upon plan including direct customer engagement to
 
 ## Stability Guarantees
 
-We do not make any explicit stability guarantees for `@alpha` APIs.
+We do not make any stability guarantees for `@alpha` APIs.
 For this reason, they should not be used in production scenarios.
 
 # @legacy
