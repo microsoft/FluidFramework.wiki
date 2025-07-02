@@ -272,12 +272,16 @@ E.g., prefer `createFoo()` over `foo()`.
 Think hard about the first word people will try typing in the code editor when they explore the feature area.
 Try to make the first response in IntelliSense the correct entry point to the corresponding feature.
 
-#### ✘ AVOID using uncommon abbreviations in API names and documentation
+#### ✘ AVOID using uncommon abbreviations
 
 Abbreviations can create ambiguity and can prove to be an accessibility issue.
 Prefer complete English terms except for *very* common abbreviations.
 
 E.g. prefer "column" over "col", "current" over "cur", "if and only if" over "iff", etc.
+
+Remember to think in terms of accessibility.
+- Would a someone who is not a native English speaker understand the abbreviation?
+- Would someone outside of Microsoft understand it?
 
 #### ✔ DO use concise names for frequently used APIs
 
@@ -286,13 +290,6 @@ In the JavaScript community, developers assume the shorter the name the more imp
 Long multi-word names are assumed to be rarely used or semi-internal.
 
 -   Remember to document any aspects that are not captured by the short name in the API documentation!
-
-Make use of well-known abbreviations (but _only_ well-known abbreviations).
-A good rule of thumb is to use the abbreviated form if it's what you would say out loud (HTML, JSON, min/max, etc.).
-
--   Remember to think in terms of accessibility.
-    Would a someone who is not a native English speaker understand the abbreviation?
-    Would someone outside of Microsoft understand it?
 
 A good example is EventEmitter’s `on()` and `off()` pattern, which has largely become the de-facto standard among frameworks.
 An anti-example is the DOM’s built-in `addEventListener()` and `removeEventListener()`, which frameworks rarely emulate.
