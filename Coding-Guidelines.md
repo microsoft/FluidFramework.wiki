@@ -272,7 +272,7 @@ E.g., prefer `createFoo()` over `foo()`.
 Think hard about the first word people will try typing in the code editor when they explore the feature area.
 Try to make the first response in IntelliSense the correct entry point to the corresponding feature.
 
-#### ✘ AVOID using uncommon abbreviations
+#### ✘ AVOID using abbreviations
 
 Abbreviations can create ambiguity and can prove to be an accessibility issue.
 Prefer complete English terms except for *very* common abbreviations.
@@ -282,6 +282,8 @@ E.g. prefer "column" over "col", "current" over "cur", "if and only if" over "if
 Remember to think in terms of accessibility.
 - Would a someone who is not a native English speaker understand the abbreviation?
 - Would someone outside of Microsoft understand it?
+
+Examples of common abbreviations that are appropriate for use include "HTML", "JSON", etc.
 
 #### ✔ DO use concise names for frequently used APIs
 
