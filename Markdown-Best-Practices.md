@@ -3,6 +3,8 @@ The following outlines best-practices, as well as tips and tricks for writing Ma
 These guidelines are specifically in terms [Github-flavored Markdown](https://github.github.com/gfm/).
 They may or may not be appropriate in other Markdown documentation systems.
 
+As a baseline, please refer to Markdown's own best practices outlined in their [syntax documentation](https://www.markdownguide.org/basic-syntax/).
+
 ## Line-breaks along sentence boundaries
 
 Just like code, it is useful to consider Markdown documentation in terms of raw legibility (i.e. in its pre-rendered state), as well as longer term maintenance.
