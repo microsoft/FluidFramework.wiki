@@ -20,6 +20,7 @@
     - [Change Recipes](https://github.com/microsoft/FluidFramework/wiki/Change-Recipes)
     - [Communicating Breaking Changes](https://github.com/microsoft/FluidFramework/wiki/Communicating-breaking-changes)
     - [Changesets](https://github.com/microsoft/FluidFramework/wiki/Changesets)
+    - [Cross-Client Compatibility](https://github.com/microsoft/FluidFramework/wiki/Cross%E2%80%90Client-Compatibility)
   - [Branches, Versions, and Releases](https://github.com/microsoft/FluidFramework/wiki/Branches,-Versions,-and-Releases)
   - [Compatibility & Versioning](https://github.com/microsoft/FluidFramework/wiki/Compatibility-and-Versioning)
   - [Testing](https://github.com/microsoft/FluidFramework/wiki/Testing)
