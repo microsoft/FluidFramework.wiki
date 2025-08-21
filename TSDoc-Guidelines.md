@@ -144,7 +144,7 @@ Whereas the comment:
 ```typescript
 /**
  * Hello world!
-
+ *
  * Hello again, world!
  */
 ```
