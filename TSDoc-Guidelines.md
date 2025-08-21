@@ -126,56 +126,33 @@ Because source-code comments are frequently line-broken based on some maximal li
 
 If you wish for line breaks to appear in the generated API documentation, be sure to add an extra line between your content.
 
-Note that this includes things like lists.
-If you wish to include a bulleted or numbered list in your documentation, you will need to add extra lines between the list items.
-
-### Line Breaks Example: Bad
+For example, the comment:
 
 ```typescript
 /**
- * Updates the contents by applying the following steps in sequence:
- *
- * 1. clears obsolete content
- * 2. appends new content
- * 3. invokes provided callback for content element
+ * Hello world!
+ * Hello again, world!
  */
-function update(callback: Callback) {
-	...
-}
 ```
 
-This will produce Markdown like the following:
+Will be rendered as:
 
-> Updates the contents by applying the following steps in sequence:
->
-> 1. clears obsolete content 2. appends new content 3. invokes provided callback for content element
+> Hello world! Hello again, world!
 
-### Line Breaks Example: Good
+Whereas the comment:
 
 ```typescript
 /**
- * Updates the contents by applying the following steps in sequence:
- *
- * 1. clears obsolete content
- *
- * 2. appends new content
- *
- * 3. invokes provided callback for content element
+ * Hello world!
+
+ * Hello again, world!
  */
-function update(callback: Callback) {
-	...
-}
 ```
 
-This will produce Markdown like the following:
+Will be rendered as:
 
-> Updates the contents by applying the following steps in sequence:
->
-> 1. clears obsolete content
->
-> 2. appends new content
->
-> 3. invokes provided callback for content element
+> Hello world!
+> Hello again, world!
 
 ## TSDoc Tags
 
