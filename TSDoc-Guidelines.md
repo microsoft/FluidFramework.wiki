@@ -152,6 +152,7 @@ Whereas the comment:
 Will be rendered as:
 
 > Hello world!
+>
 > Hello again, world!
 
 ## TSDoc Tags
