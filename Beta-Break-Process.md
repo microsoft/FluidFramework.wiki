@@ -10,13 +10,13 @@ If the API deprecation does not have an issue per [API Deprecation](https://gith
 
 1. Go to applicable issue from table:
 
-   | Version | Conditions                                                                                | Tracking Issue                                                                                                            |
-   | --------|------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-   | 2.60    | - non-`@legacy` deprecations merging before 2.52 branch OR<br> - **unused** `+@legacy` deprecations merging before 2.52 branch | [Client 2.60 Beta \| Legacy Breaking Changes · Issue #24412](https://github.com/microsoft/FluidFramework/issues/24412)     |
-   | 2.70    | - non-`@legacy` deprecations (merge before 2.62 branch) OR<br> - used `+@legacy` deprecations merged before 2.52 branch OR<br> - **unused** `+@legacy` deprecations merging before 2.62 branch | [Client 2.70 Beta \| Legacy Breaking Changes · Issue #24878](https://github.com/microsoft/FluidFramework/issues/24878)      |
-   | 2.80    | otherwise (used `+@legacy` deprecations merging before 2.62 branch)                        | [Client 2.80 Beta \| Legacy Breaking Changes · Issue #<not yet filed>](https://github.com/microsoft/FluidFramework/issues/) |
+   | Version | Conditions                                                                                                | Tracking Issue                                                                                                              |
+   | ------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+   | 2.70    | **unused** deprecations merging before 2.62 branch                                                        | [Client 2.70 Beta \| Legacy Breaking Changes · Issue #24878](https://github.com/microsoft/FluidFramework/issues/24878)      |
+   | 2.80    | - used deprecations merged before 2.62 branch OR<br> - **unused** deprecations merging before 2.72 branch | [Client 2.80 Beta \| Legacy Breaking Changes · Issue #25322](https://github.com/microsoft/FluidFramework/issues/25322)      |
+   | 2.90    | otherwise (used deprecations merging before 2.72 branch)                                                  | [Client 2.90 Beta \| Legacy Breaking Changes · Issue #<not yet filed>](https://github.com/microsoft/FluidFramework/issues/) |
 
-   When in doubt if a `@legacy` API or pattern is in use, assume that it is in use and allow three months (12 weeks) before breaking.
+   When in doubt if a `@beta` (including `@beta+@legacy`) API or pattern is in use, assume that it is in use and allow three months (12 weeks) before breaking.
 
 1. Add sub-issue
 
