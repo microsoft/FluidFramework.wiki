@@ -1,6 +1,6 @@
 # Changesets
 
-_Last updated September 11 2024_
+_Last updated December 15 2025_
 
 We use a modified version of the [changesets][] workflow to track changes that we want to communicate to customers or partners.
 
@@ -44,21 +44,19 @@ This is useful because it breaks change tracking into two steps:
 
 ## Changesets and CI
 
-Changesets are not fully automated yet. ~~For now, **PRs that need changesets are manually identified and labeled with the `changeset-required` label.** If the PR is labeled `changeset-required` (only added manually at this point), then it will be checked for a changeset. If one is missing, then a comment will be added to the PR saying that a changeset is needed, including a link to this documentation.~~
+There is no automation specifically related to 
 
 ## Custom metadata
 
-We support additional custom metadata in our changesets. **This is not supported by any changeset-ecosystem tools, including [@changesets/cli](https://www.npmjs.com/package/@changesets/cli);** it is a custom addition that we use in our own tools. The additional metadata is provided in a _second front matter section_ under the first. For example:
+We support additional custom metadata in our changesets. **This is not supported by any changeset-ecosystem tools, including [@changesets/cli](https://www.npmjs.com/package/@changesets/cli);** it is a custom addition that we use in our own tools. The additional metadata is provided via special properties that begin with a double underscore `__`. For example:
 
 ```md
 ---
 "@myproject/cli": minor
 "@myproject/core": minor
----
----
-section: fix
-includeInReleaseNotes: false
-highlight: true
+__section: fix
+__includeInReleaseNotes: false
+__highlight: true
 ---
 
 Change all the things
@@ -79,13 +77,11 @@ The release note sections are configured [in fluidBuild.config.cjs](https://gith
 
 ## Changesets that apply to no packages
 
-Sometimes we have information that needs to be in the release notes but doesn't apply to any packages. An example of this is when you delete a package. The package is deleted, so there's no package to associate the changeset with. However, such changes are likely relevant for the release notes so customers know the packages were deleted. To accomodate this, we support changesets with an empty metadata section:
+Sometimes we have information that needs to be in the release notes but doesn't apply to any packages. An example of this is when you delete a package. The package is deleted, so there's no package to associate the changeset with. However, such changes are likely relevant for the release notes so customers know the packages were deleted. To accomodate this, we support changesets that don't apply to any package. Just use other metadata in the front-matter section and omit the package name:
 
 ```md
 ---
----
----
-section: other
+__section: other
 ---
 
 This changeset will be included in the release notes...
