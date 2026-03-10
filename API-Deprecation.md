@@ -33,7 +33,7 @@ For public client API, issue should be created as sub-issue of next major breaki
 
 Use the "**Deprecated API**" template and fill in each of the categories listed in the template. Additionally, remember to assign the issue to whoever will own the cleanup of the API. If unsure, assign it to yourself.
 
-The complexity and scope of an API will often determine the approach you may take when creating the corresponding GitHub issue. When an API is relatively simple and isolate, you may take a more **tactical** approach where the plan is clearly defined out. However, when handling a complex API with a larger scope, you may need a **strategical** approach, where more planning and discussion is required.
+The complexity and scope of an API will often determine the approach you may take when creating the corresponding GitHub issue. When an API is relatively simple and isolate, you may take a more **tactical** approach where the plan is clearly defined out. However, when handling a complex API with a larger scope, you may need a **strategic** approach, where more planning and discussion is required.
 
 #### Examples
 
