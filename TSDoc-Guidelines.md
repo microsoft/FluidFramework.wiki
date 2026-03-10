@@ -341,8 +341,9 @@ See: <https://api-extractor.com/pages/tsdoc/tag_privateremarks/>
 
 This tag should be used to offer context that is not needed by consumers of the API, but would be useful to developers working on the API itself.
 
-Note: `privateRemarks` comments **are not** included in generated API documentation.
-They are strictly there for additional comments useful to developers working with the code.
+> **Note**
+> `privateRemarks` comments **are not** included in generated API documentation.
+> They are strictly there for additional comments useful to developers working with the code.
 
 ##### \@privateRemarks: Rationale
 
@@ -490,8 +491,9 @@ See [here](https://tsdoc.org/pages/spec/tag_kinds/#modifier-tags) for an overvie
 
 `Modifier tags` stand alone, and are not expected to be accompanied by any documentation content.
 
-Note: We recommend placing `Modifier tags` at the **end** of a TSDoc comment.
-Doing so helps them stand out better [inline tags](#inline-tags), etc.
+> **Note**
+> We recommend placing `Modifier tags` at the **end** of a TSDoc comment.
+> Doing so helps them stand out better [inline tags](#inline-tags), etc.
 
 #### \@sealed
 
@@ -500,7 +502,7 @@ This has the consequence that from a semantic versioning perspective it is a non
 For example, a `@sealed` interface could have a member that was `number | string` be types more specifically as `number`, or add new property (even a required property).
 Generally, any change to a @sealed` type which where instances of the new type will be usable where instances of the old type worked can be considered nonbreaking.
 
-Our TypeTests understand this, and relax the testing of `@sealed` types so that compatibility is only tested in one direction (using the new type in code written based off the old one).
+Our Type Tests understand this and relax the testing of `@sealed` types so that compatibility is only tested in one direction (using the new type in code written based off the old one).
 
 These semantics are a generalization of how `@sealed` is [defined by API-Extractor](https://api-extractor.com/pages/tsdoc/tag_sealed/).
 
@@ -508,9 +510,11 @@ These semantics are a generalization of how `@sealed` is [defined by API-Extract
 
 Use this to document a class, interface, or member that is not intended to be implemented/extended by external users.
 
-Note: the TypeScript compiler will not enforce this, and neither does API-Extractor (though they have stated they might in the future).
+> **Note**
+> The TypeScript compiler will not enforce this, and neither does API-Extractor (though they have stated they might in the future).
 
-**Corollary**: If you wish to explicitly annotate an API member as expressly intended to be externally implemented/extended, use the [@virtual](#virtual) tag.
+> **Corollary**
+> If you wish to explicitly annotate an API member as expressly intended to be externally implemented/extended, use the [@virtual](#virtual) tag.
 
 ##### \@sealed: Guidance For User Code
 
@@ -555,7 +559,8 @@ Our TypeTests understand this, and relax the testing of `@input` types so that c
 Use this to mark an interface or type that is only intended to be implemented but never read by external users.
 The main use-case for this in inputs to an API, such as property bags.
 
-Note: the TypeScript compiler will not enforce this, and neither does API-Extractor.
+> **Note**
+> The TypeScript compiler will not enforce this, and neither does API-Extractor.
 
 ##### \@input: Guidance For User Code
 
@@ -620,8 +625,9 @@ See: <https://api-extractor.com/pages/tsdoc/tag_virtual/>
 
 Use the `@virtual` tag to mark a class member as being extendable by consumers.
 
-Note: unless a member is explicitly marked as `@sealed`, it is assumed that consumers may extend it.
-That said, this tag can be useful to indicate to the user that the type is _intended_ to be used in that manner.
+> **Note** 
+> Unless a member is explicitly marked as `@sealed`, it is assumed that consumers may extend it.
+> That said, this tag can be useful to indicate to the user that the type is _intended_ to be used in that manner.
 
 It is recommended that any subclass which extends a member annotated with `@virtual` tag use the [@override](#override) tag.
 
@@ -774,8 +780,9 @@ See [here](https://tsdoc.org/pages/spec/tag_kinds/#inline-tags) for an overview 
 
 See: <https://api-extractor.com/pages/tsdoc/tag_link/>
 
-Note: there are some current limitations to {\@link}.
-The concept of [declaration references](https://github.com/microsoft/tsdoc/issues/9) is only partially complete.
+> **Note**
+> There are some current limitations to {\@link}.
+> The concept of [declaration references](https://github.com/microsoft/tsdoc/issues/9) is only partially complete.
 
 If you are having trouble adding a reference tag, take a look at the following articles:
 
