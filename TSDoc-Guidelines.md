@@ -876,7 +876,7 @@ export interface Logger {
  * {@inheritDoc Logger.log}
  */
 export function log(logger: Logger, data: unknown): void {
-    ...
+    logger.log(data);
 }
 ```
 
@@ -888,15 +888,10 @@ Because the global function `log` doesn't inherit from `Logger.log`, but we woul
 import { Logger } from 'telemetry';
 
 /**
- * ...
+ * {@inheritDoc telemetry#Logger.log}
  */
-export class ConsoleLogger extends Logger {
-	/**
-	 * {@inheritDoc telemetry#Logger.log}
-	 */
-	public log(data: any) {
-		...
-	}
+export function log(logger: Logger, data: unknown): void {
+    logger.log(data);
 }
 ```
 
