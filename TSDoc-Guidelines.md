@@ -491,7 +491,7 @@ See [here](https://tsdoc.org/pages/spec/tag_kinds/#modifier-tags) for an overvie
 
 `Modifier tags` stand alone, and are not expected to be accompanied by any documentation content.
 
-> **Note**
+> [!NOTE]
 > We recommend placing `Modifier tags` at the **end** of a TSDoc comment.
 > Doing so helps them stand out better [inline tags](#inline-tags), etc.
 
@@ -510,10 +510,10 @@ These semantics are a generalization of how `@sealed` is [defined by API-Extract
 
 Use this to document a class, interface, or member that is not intended to be implemented/extended by external users.
 
-> **Note**
+> [!NOTE]
 > The TypeScript compiler will not enforce this, and neither does API-Extractor (though they have stated they might in the future).
 
-> **Corollary**
+> [!TIP]
 > If you wish to explicitly annotate an API member as expressly intended to be externally implemented/extended, use the [@virtual](#virtual) tag.
 
 ##### \@sealed: Guidance For User Code
@@ -559,7 +559,7 @@ Our TypeTests understand this, and relax the testing of `@input` types so that c
 Use this to mark an interface or type that is only intended to be implemented but never read by external users.
 The main use-case for this in inputs to an API, such as property bags.
 
-> **Note**
+> [!NOTE]
 > The TypeScript compiler will not enforce this, and neither does API-Extractor.
 
 ##### \@input: Guidance For User Code
@@ -625,7 +625,7 @@ See: <https://api-extractor.com/pages/tsdoc/tag_virtual/>
 
 Use the `@virtual` tag to mark a class member as being extendable by consumers.
 
-> **Note** 
+> [!NOTE]
 > Unless a member is explicitly marked as `@sealed`, it is assumed that consumers may extend it.
 > That said, this tag can be useful to indicate to the user that the type is _intended_ to be used in that manner.
 
@@ -657,7 +657,7 @@ The `@override` tag may be used on any class member which is overriding the base
 When possible, we recommend using the `override` keyword over the `@override` tag.
 And for simplicity, we recommend against using both.
 
-> **Note**
+> [!NOTE]
 > API-Extractor does not currently guard against the use of `override` on the member of a class which is marked as `sealed` in the parent class.
 > Though they have said they might add support for that in the future.
 
@@ -780,7 +780,7 @@ See [here](https://tsdoc.org/pages/spec/tag_kinds/#inline-tags) for an overview 
 
 See: <https://api-extractor.com/pages/tsdoc/tag_link/>
 
-> **Note**
+> [!NOTE]
 > There are some current limitations to {\@link}.
 > The concept of [declaration references](https://github.com/microsoft/tsdoc/issues/9) is only partially complete.
 
