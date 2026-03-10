@@ -840,6 +840,14 @@ See: <https://api-extractor.com/pages/tsdoc/tag_inheritdoc/>
 
 Use the `@inheritDoc` tag to indicate that the associated member's documentation is the same as some other API member.
 
+> [!IMPORTANT]
+> Do not use the `@inheritDoc` tag when documenting an API member the inherits from some base type.
+>
+> While API-Extractor does not currently support automatic documentation inheritance like this, most other tools do (including IntelliSense).
+>
+> We have decided that it is generally preferrable for IntelliSense to work well over our generated API docs in this case.
+> Users of our API docs can still navigate to base definitions to read the docs as needed.
+
 ##### \@inheritDoc: Rationale
 
 This can be extremely useful in reducing duplicated documentation - especially when implementing an interface, or overriding members of a parent class.
@@ -859,23 +867,20 @@ Fortunately, for repositories using API-Extractor and API-Documenter, the 2 tool
  */
 export interface Logger {
 	/**
-	 * ...
+	 * Logs the provided data.
 	 */
-	public log(data: any);
+	public log(data: unknown);
 }
 
 /**
- * ...
+ * {@inheritDoc Logger.log}
  */
-export class ConsoleLogger extends Logger {
-	/**
-	 * {@inheritDoc Logger.log}
-	 */
-	public log(data: any) {
-		...
-	}
+export function log(logger: Logger, data: unknown): void {
+    ...
 }
 ```
+
+Because the global function `log` doesn't inherit from `Logger.log`, but we would like to reuse the documentation, `@inheritDoc` is a good candidate.
 
 ###### Inheriting documentation from an imported member from another package
 
