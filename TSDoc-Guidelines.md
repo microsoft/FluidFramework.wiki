@@ -648,29 +648,33 @@ See: <https://api-extractor.com/pages/tsdoc/tag_override/>
 
 The `@override` tag may be used on any class member which is overriding the base behavior of a parent class.
 
-Note: API-Extractor does not currently guard against the use of `override` on the member of a class which is marked as `sealed` in the parent class.
-Though they have said they might add support for that in the future.
+When possible, we recommend using the `override` keyword over the `@override` tag.
+And for simplicity, we recommend against using both.
 
-If there is no need for further clarifying documentation beyond the parent class's member documentation, we recommend using the [{@inheritDoc}](#inheritDoc) tag, rather than duplicating documentation.
-
-##### \@override: Rationale
-
-Clearly declaring a member as being an override of some base class member makes it significantly easier for consumers of the class to differentiating class-local members from overridden parent members.
+> **Note**
+> API-Extractor does not currently guard against the use of `override` on the member of a class which is marked as `sealed` in the parent class.
+> Though they have said they might add support for that in the future.
 
 ##### \@override: Example
 
 ```typescript
-public class Baz: Foo {
+export interface Foo {
 	/**
-	 * Creates an {@link Bar} from this.
-     *
+	 * Generates a string greeting the user.
+	 */
+	sayHello(): string;
+}
+
+export interface Bar extends Foo {
+	/**
 	 * @override
 	 */
-	public createBar(): Bar {
-		...
-	}
-};
+	sayHello(): `Hello ${string}`;
+}
 ```
+
+Because the derived interface provides stricter typing for the `sayHello` method signature, it is useful to note that it is overriding a behavior of the base interface.
+Since interface/type members do not support the `override` keyword, this is an appropriate place to leverage the `@override` tag.
 
 #### \@readonly
 
