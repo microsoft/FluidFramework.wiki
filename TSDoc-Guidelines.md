@@ -341,7 +341,7 @@ See: <https://api-extractor.com/pages/tsdoc/tag_privateremarks/>
 
 This tag should be used to offer context that is not needed by consumers of the API, but would be useful to developers working on the API itself.
 
-> **Note**
+> [!NOTE]
 > `privateRemarks` comments **are not** included in generated API documentation.
 > They are strictly there for additional comments useful to developers working with the code.
 
