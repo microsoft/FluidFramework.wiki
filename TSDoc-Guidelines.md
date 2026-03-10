@@ -4,9 +4,10 @@
 
 Use [TSDoc](https://tsdoc.org/) syntax when writing TypeScript code within the Fluid Framework.
 
-**Note**: TSDoc is still under active development / design.
-Many syntactical elements are still under active design.
-If you have questions about limitations, etc., be sure to check out their [github](https://github.com/microsoft/tsdoc/issues).
+> [!NOTE]
+> TSDoc is still under active development / design.
+> Many syntactical elements are still under active design.
+> If you have questions about limitations, etc., be sure to check out their [github](https://github.com/microsoft/tsdoc/issues).
 
 ### TSDoc Example
 
