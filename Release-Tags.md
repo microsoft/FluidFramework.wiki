@@ -42,6 +42,7 @@ See our stability guarantees below.
 An API should generally only be marked as `@beta` as a part of an agreed-upon product plan including direct customer engagement to help evaluate the API in preparation for eventual promotion to `@public`.
 Modifications to _beta_ APIs are subject to a custom support guarantee we have made that breaking changes are only permitted in `minor` releases that are an increment of 10.
 
+> [!NOTE]
 > See [Breaking vs Non-breaking Changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes) for more details about these stability guarantees.
 
 ## Stability Guarantees
