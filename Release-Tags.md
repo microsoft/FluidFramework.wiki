@@ -56,6 +56,9 @@ APIs tagged with `@alpha` are APIs for which we are actively seeking early feedb
 Customers are welcome to try it and provide feedback.
 However, _alpha_ APIs should NOT be used in production, because they will likely be changed and may even be removed in a future version.
 
+> [!WARNING]
+> We make no stability guarantees whatsoever for `@alpha` API members.
+
 ## Guidance
 
 An API should generally be marked as `@alpha` when part of an experiment.
@@ -75,18 +78,24 @@ There are two classes of legacy support: `+@public` and `+@alpha`
 
 ## @legacy+@public
 
-These APIs are stable with the same guarantees as regular [`@public`](#public).
-
-## @legacy+@alpha
-
-We currently reserve the `@legacy+@alpha` tag combo for APIs that are currently in use by known partners (with previous agreement), but which we do not plan to support long term.
-The intention over time is to further refine our public API surface and to help those partners migrate to it.
-
-It is important to note that this is a deviation from typical meanings of `alpha`.
+These APIs are stable with the same guarantees as regular [`@public`](#public), but are only intended for use by partners (with previous agreement).
 
 ## @legacy+@beta
 
-There is no use case for `@legacy+@beta` at this time and the combo should not be used.
+We currently reserve the `@legacy+@beta` tag combination for APIs that are currently in use by known partners (with previous agreement), but which we do not plan to support long term.
+The intention over time is to further refine our public API surface and to help those partners migrate to it.
+
+It is important to note that this is a deviation from typical meanings of `beta`.
+
+## @legacy+@alpha
+
+We currently reserve the `@legacy+@alpha` tag combination for experimental APIs for use by known partners (with previous agreement), for the purpose of gathering feedback.
+These APIs are expected to either be removed or be promoted to `@legacy+@beta` for longer term use by those partners.
+
+It is important to note that this is a deviation from typical meanings of `beta`.
+
+> [!WARNING]
+> We make no stability guarantees whatsoever for `@legacy+@alpha` API members.
 
 ## Guidance
 
