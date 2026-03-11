@@ -116,4 +116,5 @@ When considering if an API should be surfaced as `@internal` consider the follow
 
 ## Stability Guarantees
 
-We make no stability guarantees whatsoever for `@internal` or untagged API members.
+> [!WARNING]
+> We make no stability guarantees whatsoever for `@internal` or untagged API members.
