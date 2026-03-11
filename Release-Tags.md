@@ -20,6 +20,7 @@ We guarantee full [SemVer](https://semver.org/) compliance for these APIs, unles
 APIs should be marked as `@public` when we believe they are stable and ready for production use.
 Modifications to _public_ APIs are subject to [SemVer](https://semver.org/) compliance, meaning that breaking changes are only permitted in `major` releases.
 
+> [!NOTE]
 > See [Breaking vs Non-breaking Changes](https://github.com/microsoft/FluidFramework/wiki/Breaking-vs-Non-breaking-Changes) for more details about these stability guarantees.
 
 Pull requests (PRs) adding or modifying existing _public_ APIs, as well as PRs promoting APIs from another release tag to `@public` are subject to extra review scrutiny.
