@@ -4,7 +4,10 @@ The AI-enabled devcontainer profile provides a Codespace pre-configured with AI 
 
 ## Creating the Codespace
 
-1. Go to the repository on GitHub and open the **Create codespace** flow. **Don't just click the `+` button - that will use the Standard codespace image.** Instead, create a custom codespace. Eventually this image will replace the Standard image.
+Click this [direct link](https://github.com/codespaces/new?hide_repo_select=true&%3Bref=main&%3Brepo=203843667&%3Bskip_quickstart=true&%3Bmachine=xLargePremiumLinux&%3Bdevcontainer_path=.devcontainer%2Fai-agent%2Fdevcontainer.json&%3Bgeo=UsWest&__prettifying=true) or follow the following instructions:
+
+1. Go to the repository on GitHub and open the **Create codespace** flow. **Don't just click the `+` button - that will use the Standard codespace image.**
+1. Instead, click the `...` button then select **New with options...**, then pick from "Dev container configuration". Eventually this image will replace the Standard image.
 1. Choose your branch.
 1. Expand **Dev container configuration** and select **AI-enabled**. The profile defaults to 32 CPUs / 64 GB RAM.
 1. Create the Codespace.
