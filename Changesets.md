@@ -66,6 +66,10 @@ More exposition.
 
 All of this metadata is optional, and only some of it will be automatically provided by the tools. This metadata is primarily intended to help with the generation of release notes.
 
+- **__section** is used to indicate the section of the release notes that the changelog should appear in.
+- **__includeInReleaseNotes: false** is used to hide a changelog entry from the release notes.
+- **__highlight** is used to highlight a changelog entry within a section. This re-orders the highlighted itesm so they appear first in the release notes. Otherwise entries are sorted by commit date.
+
 > [!IMPORTANT]
 > **Our custom metadata is not supported by standard changeset tools, including [@changesets/cli](https://www.npmjs.com/package/@changesets/cli),** which is the core changesets package.
 > Because of this, some of our tools such as `flub generate:changelog` strip the changesets of this metadata before invoking commands like `changeset version`.
