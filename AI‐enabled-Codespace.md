@@ -12,6 +12,29 @@ You can use a [direct link](https://github.com/codespaces/new?hide_repo_select=t
 4. Expand **Dev container configuration** and select **AI-enabled** (defaults to 32 CPUs / 64 GB RAM)
 5. Create the Codespace
 
+## Differences from Standard Profile
+
+The AI-enabled profile includes everything in the Standard profile, plus:
+
+| Addition | Purpose |
+|----------|---------|
+| Agency CLI | Run AI agents (Claude, GitHub Copilot) from terminal |
+| Repoverlay | Overlay system for context files (agents, skills) |
+| GitHub CLI (`gh`) | Pre-installed for PR workflows and SSH access |
+| SSH daemon | Enables remote terminal connection via `gh codespace ssh` |
+| Agent aliases | Shell shortcuts for common AI commands |
+| Higher compute defaults | 32 CPUs / 64 GB RAM vs. 16 CPUs / 64 GB |
+
+## Connecting via SSH
+
+Connect to a running AI-enabled Codespace from your local terminal:
+
+```
+gh codespace ssh
+```
+
+This enables running AI agents from your local terminal while the Codespace provides compute and repository context.
+
 ## Getting Started
 
-Once your Codespace is running, see [GETTING_STARTED.md](https://github.com/microsoft/FluidFramework/blob/main/.devcontainer/ai-agent/GETTING_STARTED.md) for setup instructions, available aliases, custom MCP server usage, and SSH access.
+Once your Codespace is running, see [GETTING_STARTED.md](https://github.com/microsoft/FluidFramework/blob/main/.devcontainer/ai-agent/GETTING_STARTED.md) for setup instructions, available aliases, custom MCP server usage, and more.
