@@ -2,7 +2,7 @@ Claude Code and Github Copilot CLI have different but similar built-in slash-com
 
 ## Claude Code --> Github Copilot CLI
 
-- `/btw` --> `/ask`
-- `/simplify` — `/review` — not as effective in my experience, but similar in intent
-- Plan mode — `/plan <type your plan>`
-- `/insights` — `/chronicle`
+- `/btw` -> `/ask`
+- `/simplify` -> `/review` — not as effective in my experience, but similar in intent
+- Plan mode -> `/plan <type your plan>`
+- `/insights` -> `/chronicle`
