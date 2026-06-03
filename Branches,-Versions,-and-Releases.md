@@ -25,7 +25,7 @@ Every 2-3 weeks, a client release branch is created from which packages are publ
 Tentatively every (approximately) 6-9 months, Fluid Framework will release new major version with some breaking changes.
 
 Current long-term supported FF release is 2.x.
-The tentative release date for 3.0 is week of 2026-08-24 and 4.0 will be released in 2027,
+The tentative release date for 3.0 is week of 2026-08-24 and 4.0 will be released in 2027.
 See [Client 3.0 Breaking Changes](https://github.com/microsoft/FluidFramework/issues/23271) and [Client 4.0 Breaking Changes](https://github.com/microsoft/FluidFramework/issues/27453) for notable planned changes.
 
 ## Support Levels
