@@ -27,7 +27,7 @@ When you deprecate a public or beta (including legacy) API:
 
 #### Creating a GitHub Issue
 
-For public client API, issue should be created as sub-issue of next major breaking changes issue, currently [Client 3.0 Breaking Changes](https://github.com/microsoft/FluidFramework/issues/23271). For beta (including legacy) client APIs, find parent issue using table in [Beta Break Process](https://github.com/microsoft/FluidFramework/wiki/Beta-Break-Process).
+For public client API, issue should be created as sub-issue of next major breaking changes issue, currently [Client 4.0 Breaking Changes](https://github.com/microsoft/FluidFramework/issues/27453). For beta (including legacy) client APIs, find parent issue using table in [Beta Break Process](https://github.com/microsoft/FluidFramework/wiki/Beta-Break-Process).
 
 ![Use "Create sub-issue" button at bottom of description](./contributing/create-sub-issue.png)
 

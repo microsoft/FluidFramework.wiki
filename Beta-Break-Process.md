@@ -12,9 +12,9 @@ Beta and Legacy+Beta APIs are both used in production by partners and not settle
 
    | Version | Conditions                                                                                                    | Tracking Issue                                                                                                                |
    | ------- | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-   | 2.110   | **unused** deprecations merging before 2.102 branch                                                           | [Client 2.110 Beta \| Legacy Breaking Changes · Issue #26499](https://github.com/microsoft/FluidFramework/issues/26499)       |
-   | 3.0     | - used deprecations merged before 2.102 branch OR<br> - **unused** deprecations merging before 2.112 branch   | [Client 3.0 Beta \| Legacy Breaking Changes · Issue #26500](https://github.com/microsoft/FluidFramework/issues/26500)         |
-   | 3.10    | otherwise (used deprecations merging before 2.112 branch)                                                     | [Client 3.10 Beta \| Legacy Breaking Changes · Issue #\<not yet filed\>](https://github.com/microsoft/FluidFramework/issues/) |
+   | 3.0     | **unused** deprecations merging before 2.112 branch                                                           | [Client 3.0 Beta \| Legacy Breaking Changes · Issue #26500](https://github.com/microsoft/FluidFramework/issues/26500)         |
+   | 3.10    | - used deprecations merged before 2.112 branch OR<br> - **unused** deprecations merging before 3.02 branch    | [Client 3.10 Beta \| Legacy Breaking Changes · Issue #27471](https://github.com/microsoft/FluidFramework/issues/27471)        |
+   | 3.20    | otherwise (used deprecations merging before 3.02 branch)                                                      | [Client 3.20 Beta \| Legacy Breaking Changes · Issue #\<not yet filed\>](https://github.com/microsoft/FluidFramework/issues/) |
 
    When in doubt if a `@beta` (including `@beta+@legacy`) API or pattern is in use, assume that it is in use and allow three months (12 weeks) before breaking.
 
