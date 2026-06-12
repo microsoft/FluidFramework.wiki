@@ -23,7 +23,8 @@ Whenever you make a change to an API, you need to consider the implications for 
 When you deprecate a public or beta (including legacy) API:
 
 1. You should create a GitHub issue to track the cleanup of the API.
-1. You _must_ introduce a [changeset](https://github.com/microsoft/FluidFramework/wiki/Changesets) calling attention to the change (see also [changeset FAQ](https://github.com/microsoft/FluidFramework/wiki/Changesets-FAQ)). If an issue was filed, you may keep changeset light and reference the issue. Otherwise, add details to the changeset.
+1. You _must_ introduce a [changeset](https://github.com/microsoft/FluidFramework/wiki/Changesets) calling attention to the change (see also [changeset FAQ](https://github.com/microsoft/FluidFramework/wiki/Changesets-FAQ)). If an issue was filed, you may keep changeset light and reference the issue.
+Otherwise, add details to the changeset.
 
 #### Creating a GitHub Issue
 
