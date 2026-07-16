@@ -7,13 +7,14 @@ Each exported API has exactly one release tag, optionally paired with the [@lega
 
 > [!IMPORTANT]
 > There are [other modifier tags used in exported APIs](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#modifier-tags) which are not "release tags" but which communicate important information to the consumer of the API.
-> Some of these (for example [`@sealed`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#sealed) and [`@system`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#system)) express additional restrictions or expectations around how an API will be used and how it might change across versions.
+> Some of these (for example [`@sealed`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#sealed), [`@input`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#input), and [`@system`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#system)) express additional restrictions or expectations around how an API will be used and how it might change across versions.
+
 > Please ensure you have examined and understand all the tags present on an API before using it.
 
 # [@public](https://api-extractor.com/pages/tsdoc/tag_public/)
 
 APIs tagged with `@public` are APIs that are suitable for general, production use.
-We guarantee full [SemVer](https://semver.org/) compliance for these APIs, unless they are also tagged with [`@sealed`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#sealed) or [`@system`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#system), in which case there are additional restrictions around their use.
+We guarantee full [SemVer](https://semver.org/) compliance for these APIs, unless they are also tagged with [`@sealed`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#sealed), [`@input`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#input), or [`@system`](https://github.com/microsoft/FluidFramework/wiki/TSDoc-Guidelines#system), in which case there are additional restrictions around their use.
 
 ## Guidance
 
@@ -48,7 +49,7 @@ Modifications to _beta_ APIs are subject to a custom support guarantee we have m
 ## Stability Guarantees
 
 We guarantee that we will not introduce _beta_ API breaking changes except in `major` version increments, and `minor` version increments that are an increment of 10.
-For this reason, users should either pin associate package dependencies (e.g. `"fluid-framework": "2.0.0"`) or bind them to a range that ensures they will not accidentally pick up breaking changes (e.g., `"fluid-framework": ">=2.0.0 <2.1.0"`).
+For this reason, users of these APIs should either pin associate package dependencies (e.g. `"fluid-framework": "2.0.0"`) or bind them to a range that ensures they will not accidentally pick up breaking changes (e.g., `"fluid-framework": ">=2.0.0 <2.1.0"`).
 
 # [@alpha](https://api-extractor.com/pages/tsdoc/tag_alpha/)
 
@@ -72,41 +73,10 @@ For this reason, they should not be used in production scenarios.
 # @legacy
 
 `@legacy` is a custom tag for APIs that were in use during Fluid Framework v1.x and remain supported while use is migrated away.
-No additional features are expected to show up under `@legacy`.
-
-There are two classes of legacy support: `+@public` and `+@alpha`
-
-## @legacy+@public
-
-These APIs are stable with the same guarantees as regular [`@public`](#public), but are only intended for use by partners (with previous agreement).
-
-## @legacy+@beta
-
-We currently reserve the `@legacy+@beta` tag combination for APIs that are currently in use by known partners (with previous agreement), but which we do not plan to support long term.
-The intention over time is to further refine our public API surface and to help those partners migrate to it.
-
-It is important to note that this is a deviation from typical meanings of `beta`.
-
-## @legacy+@alpha
-
-We currently reserve the `@legacy+@alpha` tag combination for experimental APIs for use by known partners (with previous agreement), for the purpose of gathering feedback.
-These APIs are expected to either be removed or be promoted to `@legacy+@beta` for longer term use by those partners.
-
-It is important to note that this is a deviation from typical meanings of `beta`.
-
-> [!WARNING]
-> We make no stability guarantees whatsoever for `@legacy+@alpha` API members.
 
 ## Guidance
 
 An API should generally only be marked as `@legacy` if it is referenced by an existing `@legacy` API (i.e. when `api-extractor` reports that you forgot to export it), or as needed to otherwise fulfill our support commitment to our partners.
-
-## Stability Guarantees
-
-The agreement we have come to with our internal (Microsoft) partners is that we reserve the right to make breaking changes to our `@legacy+@alpha` APIs in select `minor` releases, but not in `patch` releases.
-Our current release process has us shipping `minor` releases from regularly cut release branches, so breaking changes to `@legacy+@alpha` APIs may be made directly on the `main` branch during legacy break windows. See [API deprecation](https://github.com/microsoft/FluidFramework/wiki/API-Deprecation) and [@legacy+@alpha break process](https://github.com/microsoft/FluidFramework/wiki/Beta-Break-Process) for details.
-
-- Remember to always add a [changeset](https://github.com/microsoft/FluidFramework/wiki/Changesets) when making breaking changes!
 
 # [@internal](https://api-extractor.com/pages/tsdoc/tag_internal/)
 
@@ -127,3 +97,4 @@ When considering if an API should be surfaced as `@internal` consider the follow
 
 > [!WARNING]
 > We make no stability guarantees whatsoever for `@internal` or untagged API members.
+> Such APIs should never be used outside of the Fluid Framework repository.
