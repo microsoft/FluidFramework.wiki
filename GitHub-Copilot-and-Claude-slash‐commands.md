@@ -1,8 +1,5 @@
-Claude Code and Github Copilot CLI have different but similar built-in slash-commands. If you are coming to Copilot from Claude, this mapping might be helpful. Note that the commands are similar but not the same in all cases.
-
-## Claude Code --> Github Copilot CLI
-
-- `/btw` -> `/ask`
-- `/simplify` -> `/review` — not as effective in my experience, but similar in intent
-- Plan mode -> `/plan <type your plan>`
-- `/insights` -> `/chronicle`
+> [!NOTE]
+> The contents of this wiki have moved!
+> Fluid Framework developer documentation has been moved into [the repository itself](https://github.com/microsoft/FluidFramework/blob/main/docs/content/Home.md).
+>
+> This document can now be found [here](https://github.com/microsoft/FluidFramework/blob/main/docs/content/Development-Environment/Copilot-and-Claude-Slash-Commands.md).
