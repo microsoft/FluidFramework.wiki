@@ -1,1 +1,1 @@
-[Fluid Framework developer documentation](https://github.com/microsoft/FluidFramework/tree/main/docs)
+[Fluid Framework developer documentation](https://github.com/microsoft/FluidFramework/blob/main/docs/content/Home.md)
