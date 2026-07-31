@@ -1,4 +1,3 @@
-Upcoming community calls:
-
-* Tree Data Structures Roadmap and Usability - November 29, 2022, 8:00 PST (join here: [https://aka.ms/fluid/call](https://aka.ms/fluid/call))
-* Fluid Framework and Tree Data Structures - April 4, 2022, 8:00 PDT (join here: [https://aka.ms/fluid/call](https://aka.ms/fluid/call))
+> [!NOTE]
+> The contents of this wiki have moved!
+> Fluid Framework developer documentation has been moved into [the repository itself](https://github.com/microsoft/FluidFramework/blob/main/docs/content/Home.md).
