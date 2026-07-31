@@ -1,25 +1,5 @@
-Like any framework introducing new concepts / paradigms, the Fluid Framework has a set of native terminology that we use frequently.
-
-To lower the barrier to entry, and generally make our documentation more accessible, it is important that we are consistent in the ways we refer to our concepts.
-This document outlines common dos and don'ts regarding our terminology.
-
-## Terminology
-
--   "Fluid" and "Fluid Framework" are a proper nouns and should be capitalized, but these are not:
-    -   "container"
-    -   "service"
-    -   "object"
-    -   "driver"
-    -   "runtime"
-    -   "host"
-
--   "Fluid service", not "Fluid server"
-
-## Casing
-
--   "Container code" - not "Container Code"
--   "URL" - not "url" or "Url"
--   "JavaScript" - not "Jypescript" or "javascript"
--   "TypeScript" - not "Typescript" or "typescript"
--   "Node.js" - not "node" or "nodejs", etc.
--   "npm" (always lower-case)
+> [!NOTE]
+> The contents of this wiki have moved!
+> Fluid Framework developer documentation has been moved into [the repository itself](https://github.com/microsoft/FluidFramework/blob/main/docs/content/Home.md).
+>
+> This document can now be found [here](https://github.com/microsoft/FluidFramework/blob/main/docs/content/Guidelines/Documentation-Guidelines/Fluid-Terminology.md).
