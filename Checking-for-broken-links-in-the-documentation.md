@@ -1,8 +1,3 @@
-To check for broken links in the documentation, do the following steps:
-
-1. Switch to the docs folder: `cd docs` 
-1. Run `pnpm i` to install dependencies.
-1. Run `pnpm build` to build the docs.
-1. Run `pnpm ci:linkcheck` to run a link check.
-
-Fix any broken links found.
+> [!NOTE]
+> The contents of this wiki have moved!
+> Fluid Framework developer documentation has been moved into [the repository itself](https://github.com/microsoft/FluidFramework/blob/main/docs/content/Home.md).
