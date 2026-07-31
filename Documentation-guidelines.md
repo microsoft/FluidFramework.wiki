@@ -1,12 +1,5 @@
-The Fluid Framework is an open-source project that has production customers.
-As such, it is imperative that it has quality documentation.
-
-The following documents outline best practices for writing documentation for the Fluid Framework, to ensure our documentation is consistent and of high quality.
-
-- [Documentation Dos and Don'ts](https://github.com/microsoft/FluidFramework/wiki/Documentation-Dos-and-Don'ts)
-- [Fluid Terminology](https://github.com/microsoft/FluidFramework/wiki/Documentation/Fluid-Terminology)
-
-## Source-Code Documentation Guidelines
-
-- [TypeScript Documentation Guidelines](https://github.com/microsoft/FluidFramework/wiki/Documenting-TypeScript)
-- [JavaScript Documentation Guidelines](https://github.com/microsoft/FluidFramework/wiki/Documenting-JavaScript)
+> [!NOTE]
+> The contents of this wiki have moved!
+> Fluid Framework developer documentation has been moved into [the repository itself](https://github.com/microsoft/FluidFramework/blob/main/docs/content/Home.md).
+>
+> This document can now be found [here](https://github.com/microsoft/FluidFramework/blob/main/docs/content/Guidelines/Documentation-Guidelines.md).
